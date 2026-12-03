@@ -1,0 +1,9 @@
+[package]
+name = "laravel-rust-bench"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+laravel-rust = { version = "0.1.5", default-features = false, features = ["minijinja", "database-sqlite"] }
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = ["rt-multi-thread"] }
