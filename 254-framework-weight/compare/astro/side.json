@@ -1,0 +1,12 @@
+{
+  "name": "Astro",
+  "version": "7.4.14",
+  "language": "TypeScript",
+  "starter": "npx create-astro@5.3.3 astro --yes --no-git --no-ai --skip-houston --add node",
+  "counter": "client",
+  "build": ["npm ci", "npm run build"],
+  "start": "node dist/server/entry.mjs",
+  "env": { "NODE_ENV": "production", "HOST": "127.0.0.1" },
+  "files": ["src/layouts/Layout.astro", "src/pages/index.astro", "src/pages/counter.astro", "src/components/Counter.astro"],
+  "notes": "Astro 7.4.14 from create-astro's default template (basics), with the Node adapter @astrojs/node 11.1.15 in standalone mode, as `astro add node` writes it, so there is a production server: `node dist/server/entry.mjs`, which reads HOST and PORT. Astro's default output is static: both pages are prerendered at build time and the standalone server sends the files from dist/client. No UI framework is added. The counter is a <script> in the .astro component (querySelector, addEventListener), which is how Astro's own docs add client interactivity without a framework: it is Astro's idiom, and it is hand-written DOM code, not component state. Astro bundles that script and, small as it is, writes it into the page; / carries no JavaScript at all. The text of both pages is in the HTML. Removed: the Welcome component, src/assets (the SVGs), the favicons and their links, the layout's <style>, .vscode. The layout keeps the starter's viewport and generator meta tags."
+}

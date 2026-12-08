@@ -1,0 +1,139 @@
+{
+ "side": "laravel",
+ "name": "Laravel + Livewire",
+ "version": "13.46.0 + Livewire 4.4.12",
+ "language": "PHP",
+ "counterKind": "server",
+ "when": "2026-12-08T20:09:15.169Z",
+ "startMs": 621,
+ "idle": 59146240,
+ "idleProcesses": 5,
+ "helloShows": true,
+ "hello": {
+  "requests": 1,
+  "js": 0,
+  "jsWire": 0,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 217,
+  "htmlWire": 228,
+  "css": 0,
+  "other": 0,
+  "all": 217,
+  "allWire": 228,
+  "files": [],
+  "code": 0,
+  "sockets": []
+ },
+ "helloTitle": "Hello",
+ "counterShows": true,
+ "counter": {
+  "requests": 2,
+  "js": 262250,
+  "jsWire": 262250,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 2794,
+  "htmlWire": 2806,
+  "css": 0,
+  "other": 0,
+  "all": 265044,
+  "allWire": 265056,
+  "files": [
+   [
+    "/livewire-54ac54c5/livewire.min.js?id=030a0116",
+    262250,
+    262250
+   ]
+  ],
+  "code": 262250,
+  "sockets": []
+ },
+ "counterWorks": true,
+ "threeClicksMs": 286,
+ "counterAfter": {
+  "requests": 5,
+  "js": 262250,
+  "jsWire": 262250,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 2794,
+  "htmlWire": 2806,
+  "css": 0,
+  "other": 2031,
+  "all": 267075,
+  "allWire": 267123,
+  "files": [
+   [
+    "/livewire-54ac54c5/livewire.min.js?id=030a0116",
+    262250,
+    262250
+   ]
+  ],
+  "code": 262250,
+  "sockets": []
+ },
+ "clickRequests": [
+  "200 other /livewire-54ac54c5/update 677",
+  "200 other /livewire-54ac54c5/update 677",
+  "200 other /livewire-54ac54c5/update 677"
+ ],
+ "clickFrames": 0,
+ "nojs": {
+  "hello": true,
+  "counterShows": true,
+  "button": true,
+  "counterWorks": false,
+  "text": "Counter Count: 0 +1"
+ },
+ "afterBrowser": 78364672,
+ "load": {
+  "rounds": [
+   {
+    "rps": 670.5,
+    "requests": 6771,
+    "bad": 0,
+    "errs": "",
+    "latency": "95.80ms",
+    "cpuSeconds": 22.58,
+    "cores": 2.23,
+    "cpuMsPer1000": 3334.8,
+    "peak": 149569536,
+    "load": 56.49609375
+   },
+   {
+    "rps": 576.31,
+    "requests": 5819,
+    "bad": 0,
+    "errs": "",
+    "latency": "111.41ms",
+    "cpuSeconds": 23.46,
+    "cores": 2.31,
+    "cpuMsPer1000": 4031.6,
+    "peak": 143065088,
+    "load": 57.36376953125
+   },
+   {
+    "rps": 518.99,
+    "requests": 5245,
+    "bad": 0,
+    "errs": "",
+    "latency": "125.59ms",
+    "cpuSeconds": 23.99,
+    "cores": 2.37,
+    "cpuMsPer1000": 4573.9,
+    "peak": 143867904,
+    "load": 57.69482421875
+   }
+  ],
+  "rps": 576.31,
+  "cores": 2.31,
+  "cpuMsPer1000": 4031.6,
+  "peak": 149569536,
+  "bad": 0,
+  "processes": 8
+ }
+}

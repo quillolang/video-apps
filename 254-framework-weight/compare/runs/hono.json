@@ -1,0 +1,135 @@
+{
+ "side": "hono",
+ "name": "Hono",
+ "version": "5.0.0",
+ "language": "TypeScript",
+ "counterKind": "client",
+ "when": "2026-12-08T20:08:26.451Z",
+ "startMs": 107,
+ "idle": 59899904,
+ "idleProcesses": 1,
+ "helloShows": true,
+ "hello": {
+  "requests": 1,
+  "js": 0,
+  "jsWire": 0,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 144,
+  "htmlWire": 144,
+  "css": 0,
+  "other": 0,
+  "all": 144,
+  "allWire": 144,
+  "files": [],
+  "code": 0,
+  "sockets": []
+ },
+ "helloTitle": "Hello",
+ "counterShows": true,
+ "counter": {
+  "requests": 2,
+  "js": 30123,
+  "jsWire": 30123,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 186,
+  "htmlWire": 186,
+  "css": 0,
+  "other": 0,
+  "all": 30309,
+  "allWire": 30309,
+  "files": [
+   [
+    "/static/client.js",
+    30123,
+    30123
+   ]
+  ],
+  "code": 30123,
+  "sockets": []
+ },
+ "counterWorks": true,
+ "threeClicksMs": 152,
+ "counterAfter": {
+  "requests": 2,
+  "js": 30123,
+  "jsWire": 30123,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 186,
+  "htmlWire": 186,
+  "css": 0,
+  "other": 0,
+  "all": 30309,
+  "allWire": 30309,
+  "files": [
+   [
+    "/static/client.js",
+    30123,
+    30123
+   ]
+  ],
+  "code": 30123,
+  "sockets": []
+ },
+ "clickRequests": [],
+ "clickFrames": 0,
+ "nojs": {
+  "hello": true,
+  "counterShows": false,
+  "button": false,
+  "counterWorks": false,
+  "text": "Counter"
+ },
+ "afterBrowser": 53051392,
+ "load": {
+  "rounds": [
+   {
+    "rps": 12882.52,
+    "requests": 129618,
+    "bad": 0,
+    "errs": "",
+    "latency": "8.82ms",
+    "cpuSeconds": 4.49,
+    "cores": 0.45,
+    "cpuMsPer1000": 34.6,
+    "peak": 88244224,
+    "load": 44.56494140625
+   },
+   {
+    "rps": 12587.59,
+    "requests": 126863,
+    "bad": 0,
+    "errs": "",
+    "latency": "7.36ms",
+    "cpuSeconds": 4.51,
+    "cores": 0.45,
+    "cpuMsPer1000": 35.6,
+    "peak": 96780288,
+    "load": 44.66357421875
+   },
+   {
+    "rps": 13670.82,
+    "requests": 137640,
+    "bad": 0,
+    "errs": "",
+    "latency": "7.17ms",
+    "cpuSeconds": 4.73,
+    "cores": 0.47,
+    "cpuMsPer1000": 34.4,
+    "peak": 89407488,
+    "load": 45.1865234375
+   }
+  ],
+  "rps": 12882.52,
+  "cores": 0.45,
+  "cpuMsPer1000": 34.6,
+  "peak": 96780288,
+  "bad": 0,
+  "processes": 1
+ }
+}

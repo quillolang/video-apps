@@ -1,0 +1,139 @@
+{
+ "side": "datastar",
+ "name": "Datastar",
+ "version": "1.0.5",
+ "language": "Go",
+ "counterKind": "server",
+ "when": "2026-12-08T20:04:31.727Z",
+ "startMs": 56,
+ "idle": 11157504,
+ "idleProcesses": 1,
+ "helloShows": true,
+ "hello": {
+  "requests": 1,
+  "js": 0,
+  "jsWire": 0,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 169,
+  "htmlWire": 169,
+  "css": 0,
+  "other": 0,
+  "all": 169,
+  "allWire": 169,
+  "files": [],
+  "code": 0,
+  "sockets": []
+ },
+ "helloTitle": "Hello",
+ "counterShows": true,
+ "counter": {
+  "requests": 2,
+  "js": 35673,
+  "jsWire": 35673,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 320,
+  "htmlWire": 320,
+  "css": 0,
+  "other": 0,
+  "all": 35993,
+  "allWire": 35993,
+  "files": [
+   [
+    "/static/datastar.js",
+    35673,
+    35673
+   ]
+  ],
+  "code": 35673,
+  "sockets": []
+ },
+ "counterWorks": true,
+ "threeClicksMs": 173,
+ "counterAfter": {
+  "requests": 5,
+  "js": 35673,
+  "jsWire": 35673,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 320,
+  "htmlWire": 320,
+  "css": 0,
+  "other": 174,
+  "all": 36167,
+  "allWire": 36200,
+  "files": [
+   [
+    "/static/datastar.js",
+    35673,
+    35673
+   ]
+  ],
+  "code": 35673,
+  "sockets": []
+ },
+ "clickRequests": [
+  "200 other /counter/add 58",
+  "200 other /counter/add 58",
+  "200 other /counter/add 58"
+ ],
+ "clickFrames": 0,
+ "nojs": {
+  "hello": true,
+  "counterShows": true,
+  "button": true,
+  "counterWorks": false,
+  "text": "Counter Count: 0 +1"
+ },
+ "afterBrowser": 13008896,
+ "load": {
+  "rounds": [
+   {
+    "rps": 182693.5,
+    "requests": 1845474,
+    "bad": 0,
+    "errs": "",
+    "latency": "302.57us",
+    "cpuSeconds": 49.68,
+    "cores": 4.92,
+    "cpuMsPer1000": 26.9,
+    "peak": 23461888,
+    "load": 10.77197265625
+   },
+   {
+    "rps": 181542.95,
+    "requests": 1834837,
+    "bad": 0,
+    "errs": "",
+    "latency": "329.55us",
+    "cpuSeconds": 44.8,
+    "cores": 4.43,
+    "cpuMsPer1000": 24.4,
+    "peak": 23363584,
+    "load": 10.8515625
+   },
+   {
+    "rps": 182374.7,
+    "requests": 1842519,
+    "bad": 0,
+    "errs": "",
+    "latency": "338.12us",
+    "cpuSeconds": 45.36,
+    "cores": 4.49,
+    "cpuMsPer1000": 24.6,
+    "peak": 21954560,
+    "load": 10.68798828125
+   }
+  ],
+  "rps": 182374.7,
+  "cores": 4.49,
+  "cpuMsPer1000": 24.6,
+  "peak": 23461888,
+  "bad": 0,
+  "processes": 1
+ }
+}

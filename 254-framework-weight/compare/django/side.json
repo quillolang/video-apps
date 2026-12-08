@@ -1,0 +1,12 @@
+{
+  "name": "Django",
+  "version": "6.1.4",
+  "language": "Python",
+  "starter": "django-admin startproject config . && python manage.py startapp pages",
+  "counter": "form",
+  "build": ["uv venv --python 3.15 .venv", "uv pip install --python .venv/bin/python -r requirements.txt"],
+  "start": "env DJANGO_SECRET_KEY=$(openssl rand -hex 32) .venv/bin/python -m gunicorn config.wsgi --bind 127.0.0.1:$PORT --no-control-socket --threads 4",
+  "env": {},
+  "files": ["pages/views.py", "pages/templates/pages/base.html", "pages/templates/pages/hello.html", "pages/templates/pages/counter.html", "config/urls.py", "config/settings.py"],
+  "notes": "Django 6.1.4 on Python 3.15, served by gunicorn 27.0.1 (the first server Django's deployment docs name) with one worker of 4 threads (--threads 4, gunicorn's gthread worker): its default sync worker closes the connection after every answer, and wrk, which measure.mjs loads with, needs connections kept alive (with the default it counted 1 request a second). startproject's settings are kept (all default apps and middleware, the SQLite DATABASES entry that nothing here opens: no db file is made); changed for production as the deployment checklist says: DEBUG = False, ALLOWED_HOSTS, SECRET_KEY from the environment (start makes a new one), plus 'pages' in INSTALLED_APPS. Removed: the admin route (it needs the database) and startapp's empty models.py, admin.py, tests.py, migrations/. The counter is a plain form post with no JavaScript; CSRF is on as by default, so the form carries {% csrf_token %} and GET /counter sets a csrftoken cookie: a POST without both is a 403. gunicorn 27 by default opens a control socket in the home folder (~/.gunicorn/gunicorn.ctl), shared by every gunicorn on the machine: --no-control-socket keeps this side inside its folder; it changes nothing about serving. The page sends no script and no stylesheet."
+}

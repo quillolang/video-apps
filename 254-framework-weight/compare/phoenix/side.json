@@ -1,0 +1,17 @@
+{
+  "name": "Phoenix LiveView",
+  "version": "1.8.17 + LiveView 1.2.15",
+  "language": "Elixir",
+  "starter": "mix phx.new phoenix --app weight --no-ecto --no-tailwind",
+  "counter": "server",
+  "build": [
+    "MIX_HOME=$ROOT/.cache/mix HEX_HOME=$ROOT/.cache/hex mix deps.get --only prod",
+    "MIX_HOME=$ROOT/.cache/mix HEX_HOME=$ROOT/.cache/hex MIX_ENV=prod mix compile",
+    "MIX_HOME=$ROOT/.cache/mix HEX_HOME=$ROOT/.cache/hex MIX_ENV=prod mix assets.setup",
+    "MIX_HOME=$ROOT/.cache/mix HEX_HOME=$ROOT/.cache/hex MIX_ENV=prod mix assets.deploy"
+  ],
+  "start": "env SECRET_KEY_BASE=$(openssl rand -hex 64) mix phx.server",
+  "env": { "MIX_HOME": "$ROOT/.cache/mix", "HEX_HOME": "$ROOT/.cache/hex", "MIX_ENV": "prod", "PHX_HOST": "127.0.0.1" },
+  "files": ["lib/weight_web/router.ex", "lib/weight_web/controllers/page_controller.ex", "lib/weight_web/controllers/page_html/hello.html.heex", "lib/weight_web/live/counter_live.ex", "lib/weight_web/components/layouts/root.html.heex"],
+  "notes": "Phoenix 1.8.17 with LiveView 1.2.15 on Elixir 1.20.5 / Erlang OTP 29, served by Bandit 1.15.0 (the starter's adapter) with MIX_ENV=prod mix phx.server, one of the two ways Phoenix's deployment guide starts production (the other is a release): one beam.smp process, schedulers = cores by default. No database (--no-ecto). Tailwind and daisyUI were left out with the generator's own --no-tailwind; the 80 KB default.css it then writes for the welcome page and the 49-byte app.css are removed with their <link>s, so no stylesheet is sent. Also removed: the welcome page, logo.svg, favicon.ico, the demo header in Layouts.app (unused here), the title suffix ' · Phoenix Framework', README, AGENTS.md, the .git folder phx.new makes. Left as generated: esbuild, topbar, gettext, Swoosh mailer, LiveDashboard (dev routes only), telemetry, dns_cluster. / is a controller page; /counter is a LiveView written like the thermostat in LiveView's welcome guide. Both pages use the root layout, so BOTH load the starter's one script, /assets/js/app-<digest>.js (153,144 bytes unpacked, 47,344 as the .gz that `mix phx.digest` writes and Plug.Static sends to browsers that accept gzip): Phoenix, LiveView and topbar. Count: 0 is in the HTML; after load the page opens a WebSocket, /live/websocket, and each click is a message on it (it also opens on /, where there is nothing live: liveSocket.connect() is unconditional in the starter's app.js). Each view sets a _weight_key session cookie. Changed for the comparison: config/runtime.exs binds 127.0.0.1 where the starter binds every interface (IPv6 any). Traps: esbuild walks up to the repository's package.json (\"type\": \"module\") and then fails on vendor/topbar.js; assets/package.json ({\"private\": true}) stops it. mix in Elixir 1.20 also listens on a random 127.0.0.1 port of its own (Mix's lock/pubsub), not the app's."
+}

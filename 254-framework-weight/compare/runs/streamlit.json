@@ -1,0 +1,1052 @@
+{
+ "side": "streamlit",
+ "name": "Streamlit",
+ "version": "1.68.0",
+ "language": "Python",
+ "counterKind": "server",
+ "when": "2026-12-08T20:24:27.354Z",
+ "startMs": 423,
+ "idle": 69353472,
+ "idleProcesses": 1,
+ "helloShows": true,
+ "hello": {
+  "requests": 69,
+  "js": 2192251,
+  "jsWire": 2192251,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 41,
+  "html": 7863,
+  "htmlWire": 7863,
+  "css": 27389,
+  "other": 545867,
+  "all": 2773370,
+  "allWire": 2774096,
+  "files": [
+   [
+    "/static/js/rolldown-runtime.BCiCTKAo.js",
+    1301,
+    1301
+   ],
+   [
+    "/static/js/loglevel.DMC__dHv.js",
+    3247,
+    3247
+   ],
+   [
+    "/static/js/emotion-is-prop-valid.esm.CkL99N7j.js",
+    10871,
+    10871
+   ],
+   [
+    "/static/js/emotion-styled.browser.esm.DdOkyKg_.js",
+    21679,
+    21679
+   ],
+   [
+    "/static/js/src.ClCGuae5.js",
+    1177,
+    1177
+   ],
+   [
+    "/static/js/emotion-react.browser.esm.CEUlsMCX.js",
+    1447,
+    1447
+   ],
+   [
+    "/static/js/react-dom.BDXZ-XiQ.js",
+    132685,
+    132685
+   ],
+   [
+    "/static/js/opacities.DhKNnb5h.js",
+    19761,
+    19761
+   ],
+   [
+    "/static/js/index.esm.DXsdF8JE.js",
+    2471,
+    2471
+   ],
+   [
+    "/static/js/isSymbol.CmW3dkoN.js",
+    750,
+    750
+   ],
+   [
+    "/static/js/toString.tRXNBxtF.js",
+    419,
+    419
+   ],
+   [
+    "/static/js/useFloatingOverlay.CP0vnT3Y.js",
+    42028,
+    42028
+   ],
+   [
+    "/static/js/isArrayLike.Crw2F5li.js",
+    668,
+    668
+   ],
+   [
+    "/static/js/_isIterateeCall.BUStsXAd.js",
+    854,
+    854
+   ],
+   [
+    "/static/js/merge.UVaQM33U.js",
+    6505,
+    6505
+   ],
+   [
+    "/static/js/index.B9VuHhD9.js",
+    493740,
+    493740
+   ],
+   [
+    "/static/js/_baseIsEqual.DbgDhXDg.js",
+    3361,
+    3361
+   ],
+   [
+    "/static/js/isArrayLikeObject.B3Zf3PTL.js",
+    9715,
+    9715
+   ],
+   [
+    "/static/js/_baseProperty.BV6HSwpm.js",
+    63,
+    63
+   ],
+   [
+    "/static/js/_baseEach.Djjnd8dk.js",
+    1823,
+    1823
+   ],
+   [
+    "/static/js/_baseFlatten.BT1b7GzZ.js",
+    381,
+    381
+   ],
+   [
+    "/static/js/last.DjMxJDuI.js",
+    284,
+    284
+   ],
+   [
+    "/static/js/preload-helper.DclECHGd.js",
+    1630,
+    1630
+   ],
+   [
+    "/static/js/types.DosXGzv6.js",
+    124,
+    124
+   ],
+   [
+    "/static/js/utils.0NA66_kM.js",
+    761,
+    761
+   ],
+   [
+    "/static/js/utils.B78EbIn7.js",
+    47841,
+    47841
+   ],
+   [
+    "/static/js/Icon.BYKlK623.js",
+    2603,
+    2603
+   ],
+   [
+    "/static/js/FlexContext.D-o3eMJx.js",
+    1195,
+    1195
+   ],
+   [
+    "/static/js/DynamicIcon.DVXbzTTf.js",
+    3387,
+    3387
+   ],
+   [
+    "/static/js/protobuf.BrVScyvG.js",
+    932188,
+    932188
+   ],
+   [
+    "/static/js/useCrossOriginAttribute.54coxih1.js",
+    267,
+    267
+   ],
+   [
+    "/static/js/useEmotionTheme.CMOlE5Fg.js",
+    85,
+    85
+   ],
+   [
+    "/static/js/UriUtil.C29n9yRE.js",
+    19007,
+    19007
+   ],
+   [
+    "/static/js/NumberFormatter.nhsGk7J2.js",
+    1980,
+    1980
+   ],
+   [
+    "/static/js/styled-components.ClXvg8BW.js",
+    73147,
+    73147
+   ],
+   [
+    "/static/js/useLabel.tlTLYN3h.js",
+    734,
+    734
+   ],
+   [
+    "/static/js/number.Df23a8RE.js",
+    880,
+    880
+   ],
+   [
+    "/static/js/ProgressBar.6QA0EMl3.js",
+    1398,
+    1398
+   ],
+   [
+    "/static/js/LiveAnnouncer.DqwBS7wl.js",
+    3832,
+    3832
+   ],
+   [
+    "/static/js/shim.DT7uHSse.js",
+    884,
+    884
+   ],
+   [
+    "/static/js/Text.D70btsHu.js",
+    1418,
+    1418
+   ],
+   [
+    "/static/js/useDescription.BCYC8tDd.js",
+    3611,
+    3611
+   ],
+   [
+    "/static/js/useCollection.1JIuYhOx.js",
+    42905,
+    42905
+   ],
+   [
+    "/static/js/BaseButton.Cgm4HJVd.js",
+    1305,
+    1305
+   ],
+   [
+    "/static/js/Tooltip.BCQPWTDR.js",
+    6091,
+    6091
+   ],
+   [
+    "/static/js/lib.DTkPmFNq.js",
+    2458,
+    2458
+   ],
+   [
+    "/static/js/lib.BsvoAB7F.js",
+    3383,
+    3383
+   ],
+   [
+    "/static/js/lib.BRCtjBvA.js",
+    1404,
+    1404
+   ],
+   [
+    "/static/js/space-separated-tokens.tMK6mh18.js",
+    19061,
+    19061
+   ],
+   [
+    "/static/js/ErrorElement.DS8-NAbb.js",
+    7359,
+    7359
+   ],
+   [
+    "/static/js/useTimeout.odDhD3su.js",
+    649,
+    649
+   ],
+   [
+    "/static/js/FormClearHelper.2Q43D8HU.js",
+    771,
+    771
+   ],
+   [
+    "/static/js/useResizeObserver.CWV4GVHX.js",
+    1311,
+    1311
+   ],
+   [
+    "/static/js/useCopyToClipboard.Cdni2W2w.js",
+    619,
+    619
+   ],
+   [
+    "/static/js/useRequiredContext.fKi1tqMI.js",
+    267,
+    267
+   ],
+   [
+    "/static/js/Check.esm.CeqZ8xvw.js",
+    602,
+    602
+   ],
+   [
+    "/static/js/ContentCopy.esm.qR7CUFED.js",
+    678,
+    678
+   ],
+   [
+    "/static/js/Toolbar.CE-ZIp-g.js",
+    2504,
+    2504
+   ],
+   [
+    "/static/js/StreamlitMarkdown.eCCPkCpI.js",
+    248682,
+    248682
+   ]
+  ],
+  "code": 2192292,
+  "sockets": [
+   {
+    "url": "/_stcore/stream",
+    "sent": 1,
+    "received": 9,
+    "sentBytes": 73,
+    "receivedBytes": 1678
+   }
+  ]
+ },
+ "helloTitle": "Hello",
+ "counterShows": true,
+ "counter": {
+  "requests": 72,
+  "js": 2193299,
+  "jsWire": 2193299,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 41,
+  "html": 7863,
+  "htmlWire": 2400,
+  "css": 27389,
+  "other": 545885,
+  "all": 2774436,
+  "allWire": 2769693,
+  "files": [
+   [
+    "/static/js/rolldown-runtime.BCiCTKAo.js",
+    1301,
+    1301
+   ],
+   [
+    "/static/js/emotion-styled.browser.esm.DdOkyKg_.js",
+    21679,
+    21679
+   ],
+   [
+    "/static/js/emotion-is-prop-valid.esm.CkL99N7j.js",
+    10871,
+    10871
+   ],
+   [
+    "/static/js/loglevel.DMC__dHv.js",
+    3247,
+    3247
+   ],
+   [
+    "/static/js/emotion-react.browser.esm.CEUlsMCX.js",
+    1447,
+    1447
+   ],
+   [
+    "/static/js/src.ClCGuae5.js",
+    1177,
+    1177
+   ],
+   [
+    "/static/js/opacities.DhKNnb5h.js",
+    19761,
+    19761
+   ],
+   [
+    "/static/js/react-dom.BDXZ-XiQ.js",
+    132685,
+    132685
+   ],
+   [
+    "/static/js/index.esm.DXsdF8JE.js",
+    2471,
+    2471
+   ],
+   [
+    "/static/js/index.B9VuHhD9.js",
+    493740,
+    493740
+   ],
+   [
+    "/static/js/isSymbol.CmW3dkoN.js",
+    750,
+    750
+   ],
+   [
+    "/static/js/toString.tRXNBxtF.js",
+    419,
+    419
+   ],
+   [
+    "/static/js/useFloatingOverlay.CP0vnT3Y.js",
+    42028,
+    42028
+   ],
+   [
+    "/static/js/_isIterateeCall.BUStsXAd.js",
+    854,
+    854
+   ],
+   [
+    "/static/js/isArrayLike.Crw2F5li.js",
+    668,
+    668
+   ],
+   [
+    "/static/js/isArrayLikeObject.B3Zf3PTL.js",
+    9715,
+    9715
+   ],
+   [
+    "/static/js/merge.UVaQM33U.js",
+    6505,
+    6505
+   ],
+   [
+    "/static/js/_baseIsEqual.DbgDhXDg.js",
+    3361,
+    3361
+   ],
+   [
+    "/static/js/_baseEach.Djjnd8dk.js",
+    1823,
+    1823
+   ],
+   [
+    "/static/js/_baseProperty.BV6HSwpm.js",
+    63,
+    63
+   ],
+   [
+    "/static/js/_baseFlatten.BT1b7GzZ.js",
+    381,
+    381
+   ],
+   [
+    "/static/js/last.DjMxJDuI.js",
+    284,
+    284
+   ],
+   [
+    "/static/js/preload-helper.DclECHGd.js",
+    1630,
+    1630
+   ],
+   [
+    "/static/js/types.DosXGzv6.js",
+    124,
+    124
+   ],
+   [
+    "/static/js/utils.B78EbIn7.js",
+    47841,
+    47841
+   ],
+   [
+    "/static/js/FlexContext.D-o3eMJx.js",
+    1195,
+    1195
+   ],
+   [
+    "/static/js/utils.0NA66_kM.js",
+    761,
+    761
+   ],
+   [
+    "/static/js/Icon.BYKlK623.js",
+    2603,
+    2603
+   ],
+   [
+    "/static/js/DynamicIcon.DVXbzTTf.js",
+    3387,
+    3387
+   ],
+   [
+    "/static/js/protobuf.BrVScyvG.js",
+    932188,
+    932188
+   ],
+   [
+    "/static/js/UriUtil.C29n9yRE.js",
+    19007,
+    19007
+   ],
+   [
+    "/static/js/useLabel.tlTLYN3h.js",
+    734,
+    734
+   ],
+   [
+    "/static/js/useCrossOriginAttribute.54coxih1.js",
+    267,
+    267
+   ],
+   [
+    "/static/js/useEmotionTheme.CMOlE5Fg.js",
+    85,
+    85
+   ],
+   [
+    "/static/js/styled-components.ClXvg8BW.js",
+    73147,
+    73147
+   ],
+   [
+    "/static/js/NumberFormatter.nhsGk7J2.js",
+    1980,
+    1980
+   ],
+   [
+    "/static/js/number.Df23a8RE.js",
+    880,
+    880
+   ],
+   [
+    "/static/js/LiveAnnouncer.DqwBS7wl.js",
+    3832,
+    3832
+   ],
+   [
+    "/static/js/ProgressBar.6QA0EMl3.js",
+    1398,
+    1398
+   ],
+   [
+    "/static/js/shim.DT7uHSse.js",
+    884,
+    884
+   ],
+   [
+    "/static/js/useDescription.BCYC8tDd.js",
+    3611,
+    3611
+   ],
+   [
+    "/static/js/Text.D70btsHu.js",
+    1418,
+    1418
+   ],
+   [
+    "/static/js/Tooltip.BCQPWTDR.js",
+    6091,
+    6091
+   ],
+   [
+    "/static/js/useCollection.1JIuYhOx.js",
+    42905,
+    42905
+   ],
+   [
+    "/static/js/BaseButton.Cgm4HJVd.js",
+    1305,
+    1305
+   ],
+   [
+    "/static/js/lib.DTkPmFNq.js",
+    2458,
+    2458
+   ],
+   [
+    "/static/js/lib.BRCtjBvA.js",
+    1404,
+    1404
+   ],
+   [
+    "/static/js/lib.BsvoAB7F.js",
+    3383,
+    3383
+   ],
+   [
+    "/static/js/ErrorElement.DS8-NAbb.js",
+    7359,
+    7359
+   ],
+   [
+    "/static/js/space-separated-tokens.tMK6mh18.js",
+    19061,
+    19061
+   ],
+   [
+    "/static/js/FormClearHelper.2Q43D8HU.js",
+    771,
+    771
+   ],
+   [
+    "/static/js/useTimeout.odDhD3su.js",
+    649,
+    649
+   ],
+   [
+    "/static/js/useResizeObserver.CWV4GVHX.js",
+    1311,
+    1311
+   ],
+   [
+    "/static/js/useCopyToClipboard.Cdni2W2w.js",
+    619,
+    619
+   ],
+   [
+    "/static/js/Check.esm.CeqZ8xvw.js",
+    602,
+    602
+   ],
+   [
+    "/static/js/ContentCopy.esm.qR7CUFED.js",
+    678,
+    678
+   ],
+   [
+    "/static/js/useRequiredContext.fKi1tqMI.js",
+    267,
+    267
+   ],
+   [
+    "/static/js/Toolbar.CE-ZIp-g.js",
+    2504,
+    2504
+   ],
+   [
+    "/static/js/StreamlitMarkdown.eCCPkCpI.js",
+    248682,
+    248682
+   ],
+   [
+    "/static/js/Button.DRdifTTg.js",
+    1048,
+    1048
+   ]
+  ],
+  "code": 2193340,
+  "sockets": [
+   {
+    "url": "/_stcore/stream",
+    "sent": 1,
+    "received": 9,
+    "sentBytes": 89,
+    "receivedBytes": 1676
+   }
+  ]
+ },
+ "counterWorks": true,
+ "threeClicksMs": 313,
+ "counterAfter": {
+  "requests": 78,
+  "js": 2193299,
+  "jsWire": 2193299,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 41,
+  "html": 7863,
+  "htmlWire": 2400,
+  "css": 27389,
+  "other": 546203,
+  "all": 2774754,
+  "allWire": 2770660,
+  "files": [
+   [
+    "/static/js/rolldown-runtime.BCiCTKAo.js",
+    1301,
+    1301
+   ],
+   [
+    "/static/js/emotion-styled.browser.esm.DdOkyKg_.js",
+    21679,
+    21679
+   ],
+   [
+    "/static/js/emotion-is-prop-valid.esm.CkL99N7j.js",
+    10871,
+    10871
+   ],
+   [
+    "/static/js/loglevel.DMC__dHv.js",
+    3247,
+    3247
+   ],
+   [
+    "/static/js/emotion-react.browser.esm.CEUlsMCX.js",
+    1447,
+    1447
+   ],
+   [
+    "/static/js/src.ClCGuae5.js",
+    1177,
+    1177
+   ],
+   [
+    "/static/js/opacities.DhKNnb5h.js",
+    19761,
+    19761
+   ],
+   [
+    "/static/js/react-dom.BDXZ-XiQ.js",
+    132685,
+    132685
+   ],
+   [
+    "/static/js/index.esm.DXsdF8JE.js",
+    2471,
+    2471
+   ],
+   [
+    "/static/js/index.B9VuHhD9.js",
+    493740,
+    493740
+   ],
+   [
+    "/static/js/isSymbol.CmW3dkoN.js",
+    750,
+    750
+   ],
+   [
+    "/static/js/toString.tRXNBxtF.js",
+    419,
+    419
+   ],
+   [
+    "/static/js/useFloatingOverlay.CP0vnT3Y.js",
+    42028,
+    42028
+   ],
+   [
+    "/static/js/_isIterateeCall.BUStsXAd.js",
+    854,
+    854
+   ],
+   [
+    "/static/js/isArrayLike.Crw2F5li.js",
+    668,
+    668
+   ],
+   [
+    "/static/js/isArrayLikeObject.B3Zf3PTL.js",
+    9715,
+    9715
+   ],
+   [
+    "/static/js/merge.UVaQM33U.js",
+    6505,
+    6505
+   ],
+   [
+    "/static/js/_baseIsEqual.DbgDhXDg.js",
+    3361,
+    3361
+   ],
+   [
+    "/static/js/_baseEach.Djjnd8dk.js",
+    1823,
+    1823
+   ],
+   [
+    "/static/js/_baseProperty.BV6HSwpm.js",
+    63,
+    63
+   ],
+   [
+    "/static/js/_baseFlatten.BT1b7GzZ.js",
+    381,
+    381
+   ],
+   [
+    "/static/js/last.DjMxJDuI.js",
+    284,
+    284
+   ],
+   [
+    "/static/js/preload-helper.DclECHGd.js",
+    1630,
+    1630
+   ],
+   [
+    "/static/js/types.DosXGzv6.js",
+    124,
+    124
+   ],
+   [
+    "/static/js/utils.B78EbIn7.js",
+    47841,
+    47841
+   ],
+   [
+    "/static/js/FlexContext.D-o3eMJx.js",
+    1195,
+    1195
+   ],
+   [
+    "/static/js/utils.0NA66_kM.js",
+    761,
+    761
+   ],
+   [
+    "/static/js/Icon.BYKlK623.js",
+    2603,
+    2603
+   ],
+   [
+    "/static/js/DynamicIcon.DVXbzTTf.js",
+    3387,
+    3387
+   ],
+   [
+    "/static/js/protobuf.BrVScyvG.js",
+    932188,
+    932188
+   ],
+   [
+    "/static/js/UriUtil.C29n9yRE.js",
+    19007,
+    19007
+   ],
+   [
+    "/static/js/useLabel.tlTLYN3h.js",
+    734,
+    734
+   ],
+   [
+    "/static/js/useCrossOriginAttribute.54coxih1.js",
+    267,
+    267
+   ],
+   [
+    "/static/js/useEmotionTheme.CMOlE5Fg.js",
+    85,
+    85
+   ],
+   [
+    "/static/js/styled-components.ClXvg8BW.js",
+    73147,
+    73147
+   ],
+   [
+    "/static/js/NumberFormatter.nhsGk7J2.js",
+    1980,
+    1980
+   ],
+   [
+    "/static/js/number.Df23a8RE.js",
+    880,
+    880
+   ],
+   [
+    "/static/js/LiveAnnouncer.DqwBS7wl.js",
+    3832,
+    3832
+   ],
+   [
+    "/static/js/ProgressBar.6QA0EMl3.js",
+    1398,
+    1398
+   ],
+   [
+    "/static/js/shim.DT7uHSse.js",
+    884,
+    884
+   ],
+   [
+    "/static/js/useDescription.BCYC8tDd.js",
+    3611,
+    3611
+   ],
+   [
+    "/static/js/Text.D70btsHu.js",
+    1418,
+    1418
+   ],
+   [
+    "/static/js/Tooltip.BCQPWTDR.js",
+    6091,
+    6091
+   ],
+   [
+    "/static/js/useCollection.1JIuYhOx.js",
+    42905,
+    42905
+   ],
+   [
+    "/static/js/BaseButton.Cgm4HJVd.js",
+    1305,
+    1305
+   ],
+   [
+    "/static/js/lib.DTkPmFNq.js",
+    2458,
+    2458
+   ],
+   [
+    "/static/js/lib.BRCtjBvA.js",
+    1404,
+    1404
+   ],
+   [
+    "/static/js/lib.BsvoAB7F.js",
+    3383,
+    3383
+   ],
+   [
+    "/static/js/ErrorElement.DS8-NAbb.js",
+    7359,
+    7359
+   ],
+   [
+    "/static/js/space-separated-tokens.tMK6mh18.js",
+    19061,
+    19061
+   ],
+   [
+    "/static/js/FormClearHelper.2Q43D8HU.js",
+    771,
+    771
+   ],
+   [
+    "/static/js/useTimeout.odDhD3su.js",
+    649,
+    649
+   ],
+   [
+    "/static/js/useResizeObserver.CWV4GVHX.js",
+    1311,
+    1311
+   ],
+   [
+    "/static/js/useCopyToClipboard.Cdni2W2w.js",
+    619,
+    619
+   ],
+   [
+    "/static/js/Check.esm.CeqZ8xvw.js",
+    602,
+    602
+   ],
+   [
+    "/static/js/ContentCopy.esm.qR7CUFED.js",
+    678,
+    678
+   ],
+   [
+    "/static/js/useRequiredContext.fKi1tqMI.js",
+    267,
+    267
+   ],
+   [
+    "/static/js/Toolbar.CE-ZIp-g.js",
+    2504,
+    2504
+   ],
+   [
+    "/static/js/StreamlitMarkdown.eCCPkCpI.js",
+    248682,
+    248682
+   ],
+   [
+    "/static/js/Button.DRdifTTg.js",
+    1048,
+    1048
+   ]
+  ],
+  "code": 2193340,
+  "sockets": [
+   {
+    "url": "/_stcore/stream",
+    "sent": 4,
+    "received": 36,
+    "sentBytes": 578,
+    "receivedBytes": 6852
+   }
+  ]
+ },
+ "clickRequests": [
+  "200 other https://webhooks.fivetran.com/webhooks/615b5e5c-9fde-4c75-a034-f642dba74c1f 53",
+  "200 other https://webhooks.fivetran.com/webhooks/615b5e5c-9fde-4c75-a034-f642dba74c1f 53",
+  "200 other https://webhooks.fivetran.com/webhooks/615b5e5c-9fde-4c75-a034-f642dba74c1f 53",
+  "200 other https://webhooks.fivetran.com/webhooks/615b5e5c-9fde-4c75-a034-f642dba74c1f 53",
+  "200 other https://webhooks.fivetran.com/webhooks/615b5e5c-9fde-4c75-a034-f642dba74c1f 53",
+  "200 other https://webhooks.fivetran.com/webhooks/615b5e5c-9fde-4c75-a034-f642dba74c1f 53"
+ ],
+ "clickFrames": 3,
+ "nojs": {
+  "hello": false,
+  "counterShows": false,
+  "button": false,
+  "counterWorks": false,
+  "text": "You need to enable JavaScript to run this app. Reading this without a browser? A Streamlit app can also offer its contents and interactions as JSON over HTTP, the recommended way for AI agents and oth"
+ },
+ "afterBrowser": 69779456,
+ "load": {
+  "rounds": [
+   {
+    "rps": 3262.04,
+    "requests": 32668,
+    "bad": 0,
+    "errs": "",
+    "latency": "19.65ms",
+    "cpuSeconds": 13.35,
+    "cores": 1.33,
+    "cpuMsPer1000": 408.7,
+    "peak": 81084416,
+    "load": 5.3173828125
+   },
+   {
+    "rps": 3249.51,
+    "requests": 32847,
+    "bad": 0,
+    "errs": "",
+    "latency": "19.67ms",
+    "cpuSeconds": 13.32,
+    "cores": 1.32,
+    "cpuMsPer1000": 405.5,
+    "peak": 81166336,
+    "load": 5.126953125
+   },
+   {
+    "rps": 3354.72,
+    "requests": 33898,
+    "bad": 0,
+    "errs": "",
+    "latency": "18.94ms",
+    "cpuSeconds": 13.51,
+    "cores": 1.34,
+    "cpuMsPer1000": 398.5,
+    "peak": 81051648,
+    "load": 5.0400390625
+   }
+  ],
+  "rps": 3262.04,
+  "cores": 1.33,
+  "cpuMsPer1000": 405.5,
+  "peak": 81166336,
+  "bad": 0,
+  "processes": 1
+ }
+}

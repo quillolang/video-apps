@@ -1,0 +1,270 @@
+{
+ "side": "nicegui",
+ "name": "NiceGUI",
+ "version": "4.1.0",
+ "language": "Python",
+ "counterKind": "server",
+ "when": "2026-12-08T20:14:07.198Z",
+ "startMs": 479,
+ "idle": 105103360,
+ "idleProcesses": 2,
+ "helloShows": true,
+ "hello": {
+  "requests": 14,
+  "js": 1175105,
+  "jsWire": 357889,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 2964,
+  "html": 9101,
+  "htmlWire": 3294,
+  "css": 308456,
+  "other": 34668,
+  "all": 1527330,
+  "allWire": 442613,
+  "files": [
+   [
+    "/_nicegui/4.1.0/components/e2b1a9c5f7643ebd1a021f50c0cf5af1/html.js",
+    586,
+    272
+   ],
+   [
+    "/_nicegui/4.1.0/static/vue.esm-browser.prod.js",
+    175436,
+    63814
+   ],
+   [
+    "/_nicegui/4.1.0/static/socket.io.min.js",
+    47295,
+    14792
+   ],
+   [
+    "/_nicegui/4.1.0/static/lang/en-US.umd.prod.js",
+    3007,
+    1467
+   ],
+   [
+    "/_nicegui/4.1.0/static/nicegui.js",
+    22703,
+    6973
+   ],
+   [
+    "/_nicegui/4.1.0/static/dompurify.mjs",
+    35356,
+    12341
+   ],
+   [
+    "/_nicegui/4.1.0/static/tailwindcss.min.js",
+    287024,
+    74953
+   ],
+   [
+    "/_nicegui/4.1.0/static/quasar.umd.prod.js",
+    603698,
+    183277
+   ]
+  ],
+  "code": 1178069,
+  "sockets": [
+   {
+    "url": "/_nicegui_ws/socket.io/?client_id=37d69a15-778f-443a-a1dc-81479312f3c4&next_message_id=0&implicit_handshake=true&document_id=6f46f136-11a4-4d38-b0a8-2a967f455ea1&tab_id=8dbfc72e-fc55-40ef-b2a6-2052d1b9124b&old_tab_id=null&EIO=4&transport=websocket",
+    "sent": 2,
+    "received": 2,
+    "sentBytes": 84,
+    "receivedBytes": 137
+   }
+  ]
+ },
+ "helloTitle": "Hello",
+ "counterShows": true,
+ "counter": {
+  "requests": 14,
+  "js": 1175105,
+  "jsWire": 357889,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 3214,
+  "html": 9353,
+  "htmlWire": 3346,
+  "css": 308456,
+  "other": 34668,
+  "all": 1527582,
+  "allWire": 442665,
+  "files": [
+   [
+    "/_nicegui/4.1.0/components/e2b1a9c5f7643ebd1a021f50c0cf5af1/html.js",
+    586,
+    272
+   ],
+   [
+    "/_nicegui/4.1.0/static/vue.esm-browser.prod.js",
+    175436,
+    63814
+   ],
+   [
+    "/_nicegui/4.1.0/static/socket.io.min.js",
+    47295,
+    14792
+   ],
+   [
+    "/_nicegui/4.1.0/static/lang/en-US.umd.prod.js",
+    3007,
+    1467
+   ],
+   [
+    "/_nicegui/4.1.0/static/nicegui.js",
+    22703,
+    6973
+   ],
+   [
+    "/_nicegui/4.1.0/static/dompurify.mjs",
+    35356,
+    12341
+   ],
+   [
+    "/_nicegui/4.1.0/static/tailwindcss.min.js",
+    287024,
+    74953
+   ],
+   [
+    "/_nicegui/4.1.0/static/quasar.umd.prod.js",
+    603698,
+    183277
+   ]
+  ],
+  "code": 1178319,
+  "sockets": [
+   {
+    "url": "/_nicegui_ws/socket.io/?client_id=43ec874a-9839-45fa-8ac6-950d9bfa7c13&next_message_id=0&implicit_handshake=true&document_id=648bfc79-0e04-4502-bef5-366ace3aa220&tab_id=63e6bd7e-04d3-4dd3-847a-e751bf37e759&old_tab_id=null&EIO=4&transport=websocket",
+    "sent": 2,
+    "received": 2,
+    "sentBytes": 84,
+    "receivedBytes": 137
+   }
+  ]
+ },
+ "counterWorks": true,
+ "threeClicksMs": 458,
+ "counterAfter": {
+  "requests": 14,
+  "js": 1175105,
+  "jsWire": 357889,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 3214,
+  "html": 9353,
+  "htmlWire": 3346,
+  "css": 308456,
+  "other": 34668,
+  "all": 1527582,
+  "allWire": 442665,
+  "files": [
+   [
+    "/_nicegui/4.1.0/components/e2b1a9c5f7643ebd1a021f50c0cf5af1/html.js",
+    586,
+    272
+   ],
+   [
+    "/_nicegui/4.1.0/static/vue.esm-browser.prod.js",
+    175436,
+    63814
+   ],
+   [
+    "/_nicegui/4.1.0/static/socket.io.min.js",
+    47295,
+    14792
+   ],
+   [
+    "/_nicegui/4.1.0/static/lang/en-US.umd.prod.js",
+    3007,
+    1467
+   ],
+   [
+    "/_nicegui/4.1.0/static/nicegui.js",
+    22703,
+    6973
+   ],
+   [
+    "/_nicegui/4.1.0/static/dompurify.mjs",
+    35356,
+    12341
+   ],
+   [
+    "/_nicegui/4.1.0/static/tailwindcss.min.js",
+    287024,
+    74953
+   ],
+   [
+    "/_nicegui/4.1.0/static/quasar.umd.prod.js",
+    603698,
+    183277
+   ]
+  ],
+  "code": 1178319,
+  "sockets": [
+   {
+    "url": "/_nicegui_ws/socket.io/?client_id=43ec874a-9839-45fa-8ac6-950d9bfa7c13&next_message_id=0&implicit_handshake=true&document_id=648bfc79-0e04-4502-bef5-366ace3aa220&tab_id=63e6bd7e-04d3-4dd3-847a-e751bf37e759&old_tab_id=null&EIO=4&transport=websocket",
+    "sent": 6,
+    "received": 7,
+    "sentBytes": 487,
+    "receivedBytes": 583
+   }
+  ]
+ },
+ "clickRequests": [],
+ "clickFrames": 4,
+ "nojs": {
+  "hello": false,
+  "counterShows": false,
+  "button": false,
+  "counterWorks": false,
+  "text": "This page needs JavaScript. Please allow scripts for this site or use a modern browser."
+ },
+ "afterBrowser": 109281280,
+ "load": {
+  "rounds": [
+   {
+    "rps": 1012.08,
+    "requests": 10218,
+    "bad": 0,
+    "errs": "",
+    "latency": "111.71ms",
+    "cpuSeconds": 10.1,
+    "cores": 1,
+    "cpuMsPer1000": 988.5,
+    "peak": 803110912,
+    "load": 7.48095703125
+   },
+   {
+    "rps": 569.1,
+    "requests": 5752,
+    "bad": 0,
+    "errs": "",
+    "latency": "193.56ms",
+    "cpuSeconds": 10.06,
+    "cores": 0.99,
+    "cpuMsPer1000": 1749,
+    "peak": 994099200,
+    "load": 6.63818359375
+   },
+   {
+    "rps": 356.19,
+    "requests": 3572,
+    "bad": 0,
+    "errs": "",
+    "latency": "261.43ms",
+    "cpuSeconds": 9.95,
+    "cores": 0.99,
+    "cpuMsPer1000": 2785.6,
+    "peak": 1125203968,
+    "load": 5.9248046875
+   }
+  ],
+  "rps": 569.1,
+  "cores": 0.99,
+  "cpuMsPer1000": 1749,
+  "peak": 1125203968,
+  "bad": 0,
+  "processes": 2
+ }
+}

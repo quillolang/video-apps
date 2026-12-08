@@ -1,0 +1,186 @@
+{
+ "side": "laravel-go",
+ "name": "Laravel for Go",
+ "version": "0.2.0",
+ "language": "Go",
+ "counterKind": "client",
+ "when": "2026-12-08T20:10:03.854Z",
+ "startMs": 97,
+ "idle": 24084480,
+ "idleProcesses": 1,
+ "helloShows": true,
+ "hello": {
+  "requests": 5,
+  "js": 358624,
+  "jsWire": 358624,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 871,
+  "htmlWire": 871,
+  "css": 0,
+  "other": 0,
+  "all": 359495,
+  "allWire": 359495,
+  "files": [
+   [
+    "/build/assets/rolldown-runtime-WkwZ5CU-.js",
+    599,
+    599
+   ],
+   [
+    "/build/assets/jsx-runtime-BZi9cxqW.js",
+    435,
+    435
+   ],
+   [
+    "/build/assets/Hello-3TFPWjWt.js",
+    227,
+    227
+   ],
+   [
+    "/build/assets/app-BF6vk4Ta.js",
+    357363,
+    357363
+   ]
+  ],
+  "code": 358624,
+  "sockets": []
+ },
+ "helloTitle": "Hello",
+ "counterShows": true,
+ "counter": {
+  "requests": 5,
+  "js": 358784,
+  "jsWire": 358784,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 886,
+  "htmlWire": 886,
+  "css": 0,
+  "other": 0,
+  "all": 359670,
+  "allWire": 359670,
+  "files": [
+   [
+    "/build/assets/rolldown-runtime-WkwZ5CU-.js",
+    599,
+    599
+   ],
+   [
+    "/build/assets/jsx-runtime-BZi9cxqW.js",
+    435,
+    435
+   ],
+   [
+    "/build/assets/Counter-BzD2yYIt.js",
+    387,
+    387
+   ],
+   [
+    "/build/assets/app-BF6vk4Ta.js",
+    357363,
+    357363
+   ]
+  ],
+  "code": 358784,
+  "sockets": []
+ },
+ "counterWorks": true,
+ "threeClicksMs": 101,
+ "counterAfter": {
+  "requests": 5,
+  "js": 358784,
+  "jsWire": 358784,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 886,
+  "htmlWire": 886,
+  "css": 0,
+  "other": 0,
+  "all": 359670,
+  "allWire": 359670,
+  "files": [
+   [
+    "/build/assets/rolldown-runtime-WkwZ5CU-.js",
+    599,
+    599
+   ],
+   [
+    "/build/assets/jsx-runtime-BZi9cxqW.js",
+    435,
+    435
+   ],
+   [
+    "/build/assets/Counter-BzD2yYIt.js",
+    387,
+    387
+   ],
+   [
+    "/build/assets/app-BF6vk4Ta.js",
+    357363,
+    357363
+   ]
+  ],
+  "code": 358784,
+  "sockets": []
+ },
+ "clickRequests": [],
+ "clickFrames": 0,
+ "nojs": {
+  "hello": false,
+  "counterShows": false,
+  "button": false,
+  "counterWorks": false,
+  "text": ""
+ },
+ "afterBrowser": 25559040,
+ "load": {
+  "rounds": [
+   {
+    "rps": 6711.22,
+    "requests": 67331,
+    "bad": 0,
+    "errs": "",
+    "latency": "22.89ms",
+    "cpuSeconds": 14.39,
+    "cores": 1.43,
+    "cpuMsPer1000": 213.7,
+    "peak": 52707328,
+    "load": 52.322265625
+   },
+   {
+    "rps": 6068,
+    "requests": 60914,
+    "bad": 0,
+    "errs": "",
+    "latency": "28.03ms",
+    "cpuSeconds": 13.29,
+    "cores": 1.32,
+    "cpuMsPer1000": 218.2,
+    "peak": 53379072,
+    "load": 44.41259765625
+   },
+   {
+    "rps": 6965.2,
+    "requests": 69954,
+    "bad": 0,
+    "errs": "",
+    "latency": "22.83ms",
+    "cpuSeconds": 15.3,
+    "cores": 1.52,
+    "cpuMsPer1000": 218.7,
+    "peak": 53772288,
+    "load": 39.291015625
+   }
+  ],
+  "rps": 6711.22,
+  "cores": 1.43,
+  "cpuMsPer1000": 218.2,
+  "peak": 53772288,
+  "bad": 0,
+  "processes": 1
+ }
+}

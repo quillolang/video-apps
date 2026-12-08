@@ -1,0 +1,12 @@
+{
+  "name": "SvelteKit",
+  "version": "3.5.2",
+  "language": "TypeScript",
+  "starter": "npx sv@1.7.1 create --template minimal --types ts --no-add-ons --install npm sveltekit",
+  "counter": "client",
+  "build": ["npm ci", "npm run build"],
+  "start": "node build",
+  "env": { "NODE_ENV": "production", "HOST": "127.0.0.1" },
+  "files": ["src/routes/+page.svelte", "src/routes/counter/+page.svelte", "src/app.html"],
+  "notes": "SvelteKit 3.5.2 with Svelte 5.60.2 and @sveltejs/adapter-node 6.0.7 (the starter's adapter-auto swapped for adapter-node, as the docs say for a Node server). Server-rendered and hydrated: both pages' text is in the HTML. Removed from the minimal starter: the welcome page, the favicon and the root layout that only linked it, robots.txt, README, .vscode. src/app.html is the starter's, unchanged (it has data-sveltekit-preload-data=\"hover\"). The counter is a $state rune in the page. adapter-node reads HOST and PORT; no form posts here, so ORIGIN is not needed."
+}

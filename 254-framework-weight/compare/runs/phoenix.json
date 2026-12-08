@@ -1,0 +1,157 @@
+{
+ "side": "phoenix",
+ "name": "Phoenix LiveView",
+ "version": "1.8.17 + LiveView 1.2.15",
+ "language": "Elixir",
+ "counterKind": "server",
+ "when": "2026-12-08T20:16:32.561Z",
+ "startMs": 524,
+ "idle": 110526464,
+ "idleProcesses": 1,
+ "helloShows": true,
+ "hello": {
+  "requests": 2,
+  "js": 153144,
+  "jsWire": 47344,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 517,
+  "htmlWire": 368,
+  "css": 0,
+  "other": 0,
+  "all": 153661,
+  "allWire": 47712,
+  "files": [
+   [
+    "/assets/js/app-c4dfb677564ef06ac1f4fd5bb373b5ee.js?vsn=d",
+    153144,
+    47344
+   ]
+  ],
+  "code": 153144,
+  "sockets": []
+ },
+ "helloTitle": "Hello",
+ "counterShows": true,
+ "counter": {
+  "requests": 2,
+  "js": 153144,
+  "jsWire": 47344,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 1191,
+  "htmlWire": 800,
+  "css": 0,
+  "other": 0,
+  "all": 154335,
+  "allWire": 48144,
+  "files": [
+   [
+    "/assets/js/app-c4dfb677564ef06ac1f4fd5bb373b5ee.js?vsn=d",
+    153144,
+    47344
+   ]
+  ],
+  "code": 153144,
+  "sockets": [
+   {
+    "url": "/live/websocket?_csrf_token=JHZvKxMtCiw_IwdlA0M5V080fxc9OwswBC8IQwbfPbVQ7uSz8Z5FxuGo&_track_static%5B0%5D=http%3A%2F%2F127.0.0.1%3A8754%2Fassets%2Fjs%2Fapp-c4dfb677564ef06ac1f4fd5bb373b5ee.js%3Fvsn%3Dd&_mounts=0&_mount_attempts=0&_live_referer=undefined&vsn=2.0.0",
+    "sent": 2,
+    "received": 2,
+    "sentBytes": 937,
+    "receivedBytes": 315
+   }
+  ]
+ },
+ "counterWorks": true,
+ "threeClicksMs": 172,
+ "counterAfter": {
+  "requests": 2,
+  "js": 153144,
+  "jsWire": 47344,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 1191,
+  "htmlWire": 800,
+  "css": 0,
+  "other": 0,
+  "all": 154335,
+  "allWire": 48144,
+  "files": [
+   [
+    "/assets/js/app-c4dfb677564ef06ac1f4fd5bb373b5ee.js?vsn=d",
+    153144,
+    47344
+   ]
+  ],
+  "code": 153144,
+  "sockets": [
+   {
+    "url": "/live/websocket?_csrf_token=JHZvKxMtCiw_IwdlA0M5V080fxc9OwswBC8IQwbfPbVQ7uSz8Z5FxuGo&_track_static%5B0%5D=http%3A%2F%2F127.0.0.1%3A8754%2Fassets%2Fjs%2Fapp-c4dfb677564ef06ac1f4fd5bb373b5ee.js%3Fvsn%3Dd&_mounts=0&_mount_attempts=0&_live_referer=undefined&vsn=2.0.0",
+    "sent": 5,
+    "received": 5,
+    "sentBytes": 1225,
+    "receivedBytes": 597
+   }
+  ]
+ },
+ "clickRequests": [],
+ "clickFrames": 3,
+ "nojs": {
+  "hello": true,
+  "counterShows": true,
+  "button": true,
+  "counterWorks": false,
+  "text": "Counter Count: 0 +1"
+ },
+ "afterBrowser": 44154880,
+ "load": {
+  "rounds": [
+   {
+    "rps": 54905.6,
+    "requests": 549528,
+    "bad": 0,
+    "errs": "",
+    "latency": "31.81ms",
+    "cpuSeconds": 48.29,
+    "cores": 4.82,
+    "cpuMsPer1000": 87.9,
+    "peak": 125337600,
+    "load": 11.5732421875
+   },
+   {
+    "rps": 67647.66,
+    "requests": 683327,
+    "bad": 0,
+    "errs": "",
+    "latency": "1.01ms",
+    "cpuSeconds": 66.9,
+    "cores": 6.62,
+    "cpuMsPer1000": 97.9,
+    "peak": 88408064,
+    "load": 11.8994140625
+   },
+   {
+    "rps": 67024.5,
+    "requests": 677492,
+    "bad": 0,
+    "errs": "",
+    "latency": "1.68ms",
+    "cpuSeconds": 64.18,
+    "cores": 6.35,
+    "cpuMsPer1000": 94.7,
+    "peak": 120422400,
+    "load": 12.57763671875
+   }
+  ],
+  "rps": 67024.5,
+  "cores": 6.35,
+  "cpuMsPer1000": 94.7,
+  "peak": 125337600,
+  "bad": 0,
+  "processes": 1
+ }
+}

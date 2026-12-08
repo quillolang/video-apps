@@ -1,0 +1,30 @@
+{
+  "name": "Laravel for Rust",
+  "version": "0.2.0",
+  "language": "Rust",
+  "starter": "laravel new --rust, which downloads github.com/laravel/rust: taken at its tag v0.2.0 with git, because the Laravel CLI is not installed here",
+  "counter": "client",
+  "build": [
+    "npm ci",
+    "npm run build",
+    "CARGO_TARGET_DIR=$BUILD CARGO_BUILD_BUILD_DIR=$BUILD cargo build --release",
+    "test -f .env || $BUILD/release/pages key:generate",
+    "APP_ENV=production $BUILD/release/pages migrate --force"
+  ],
+  "start": "$BUILD/release/pages",
+  "env": {
+    "APP_ENV": "production",
+    "APP_DEBUG": "false",
+    "APP_URL": "http://127.0.0.1:$PORT",
+    "SERVER_HOST": "127.0.0.1",
+    "SERVER_PORT": "$PORT"
+  },
+  "files": [
+    "src/routes/web.rs",
+    "resources/js/pages/Hello.tsx",
+    "resources/js/pages/Counter.tsx",
+    "resources/views/app.html",
+    "resources/js/app.tsx"
+  ],
+  "notes": "The starter's default stack: Inertia 3 with React 19, TypeScript and Vite Plus, and the web middleware group left on (encrypted cookies, sessions kept in the database, CSRF). Laravel for Rust has no client side or Livewire of its own; its docs write pages as Inertia React components, so the counter is React's useState. Inertia's server-side rendering is off by default (INERTIA_SSR=false), so the HTML carries the title and the page's name as JSON, and the browser draws the text: the text is not in the HTML. Every page loads the same app bundle (about 345 kB before compression) plus a small file per page. Each page's title comes from the route (with_head, exact_title; a plain title would read 'Hello · Laravel'). The starter needs a database (sessions, cache and queue tables): its default is PostgreSQL, and this side uses SQLite, the alternative its installation guide gives (the database-sqlite feature, and DATABASE_URL in .env.example); the redis and sqs features stay compiled in as the starter has them. Removed from the starter: the Welcome page with its artwork and images, Tailwind and resources/css/app.css, the vgpu packages, the web font links in app.html, public/favicon.ico, tests/, the agent skill files, README, LICENSE, .github. Kept: mimalloc, the users model and migrations, the api and channels routes, the example middleware, event, listener and console command. The starter's default branch is already written for an unreleased framework version (its migration does not compile with 0.2.0), so the tag v0.2.0 is the one to take. Its .cargo/config.toml sends Cargo's intermediate files to Cargo's cache folder in the home directory; CARGO_BUILD_BUILD_DIR keeps them in $BUILD. In production the server answers only the host in APP_URL (127.0.0.1 here; localhost gets 400 Bad Request). The release binary is about 50 MB. It runs from the side's folder, where it reads .env, public/build, resources/views and storage/. Every request without a session cookie gets a new session (a row in the sessions table of storage/app/database.sqlite) and two cookies, so a load test without cookies grows that file."
+}

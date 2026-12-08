@@ -1,0 +1,12 @@
+{
+  "name": "React Router",
+  "version": "8.5.3",
+  "language": "TypeScript",
+  "starter": "npx create-react-router@8.5.3 react-router --yes --no-git-init --no-agent-skills --package-manager npm",
+  "counter": "client",
+  "build": ["npm ci", "npm run build"],
+  "start": "node node_modules/@react-router/serve/bin.cjs ./build/server/index.js",
+  "env": { "NODE_ENV": "production", "HOST": "127.0.0.1" },
+  "files": ["app/root.tsx", "app/routes.ts", "app/routes/home.tsx", "app/routes/counter.tsx"],
+  "notes": "React Router 8.5.3 in framework mode (the successor of Remix; the latest stable is 8, not 7), from create-react-router's default template, with ssr: true as the template sets it. React 19.3.1, Vite 8.4.2. Served by react-router-serve, the production server the template's `npm start` runs (an Express server with compression); it reads PORT and HOST from the environment. Removed: the welcome page and its logos, app.css, Tailwind (the packages and the Vite plugin), the Google Fonts links in root.tsx, favicon.ico, the Dockerfile. root.tsx is the template's (Layout, App, ErrorBoundary) without the font links and Tailwind class names. Both pages are rendered on the server at each request and hydrated; the text is in the HTML. The counter is a component with useState in the route module."
+}

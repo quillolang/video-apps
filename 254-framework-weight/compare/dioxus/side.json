@@ -1,0 +1,12 @@
+{
+  "name": "Dioxus",
+  "version": "0.7.10",
+  "language": "Rust",
+  "starter": "dx new dioxus --name pages --subtemplate Bare-Bones -o default_platform=web -o is_fullstack=true -o is_router=true -o is_tailwind=false",
+  "counter": "client",
+  "build": ["PATH=$ROOT/.cache/rust-tools/bin:$PATH CARGO_TARGET_DIR=$BUILD dx bundle --web --release --out-dir $BUILD/bundle"],
+  "start": "$BUILD/bundle/server",
+  "env": { "IP": "127.0.0.1" },
+  "files": ["src/main.rs", "Cargo.toml", "Dioxus.toml"],
+  "notes": "Dioxus fullstack (server-side rendering with hydration) with its router, built by the dx CLI 0.7.10 (0.7.11 is the newest CLI; the dioxus crate's newest is 0.7.10). dx bundle writes the server binary and its public folder to $BUILD/bundle; the server finds public beside itself and reads IP and PORT from the environment (without IP it listens on 127.0.0.1 too, but the variable makes it certain). Both pages' text is in the HTML; every page, the plain one too, loads the hydration script, about 65 kB of JavaScript and a wasm file of about 2.1 MB before compression, with the release profile dx new gives (no size settings added). dx new's own defaults are client-only without a router; fullstack and router were chosen, Tailwind was not. Removed from the starter: the welcome page with its Hero, Blog, Navbar and Echo server function, assets/ (favicon.ico, header.svg, main.css), AGENTS.md, README.md, and the authors line in Cargo.toml."
+}

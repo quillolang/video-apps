@@ -1,0 +1,16 @@
+{
+  "name": "Laravel + Livewire",
+  "version": "13.46.0 + Livewire 4.4.12",
+  "language": "PHP",
+  "starter": "composer create-project laravel/laravel laravel && composer require livewire/livewire && php artisan livewire:layout && php artisan make:livewire pages::counter",
+  "counter": "server",
+  "build": [
+    "php $ROOT/.cache/composer/composer.phar install --no-dev --optimize-autoloader --no-interaction",
+    "[ -f .env ] || { cp .env.example .env && php artisan key:generate --force; }",
+    "php artisan optimize"
+  ],
+  "start": "./serve.sh",
+  "env": {},
+  "files": ["routes/web.php", "resources/views/hello.blade.php", "resources/views/pages/⚡counter.blade.php", "resources/views/layouts/app.blade.php"],
+  "notes": "Laravel 13.46.0 with Livewire 4.4.12 on PHP 8.6.0, served as Laravel's deployment docs do: nginx 1.31.8 in front of php-fpm (both Homebrew's), not `php artisan serve`. serve.sh writes the two configs into a temp folder and runs both in the foreground: nginx's server block is the one from Laravel's deployment page, nginx has its default single worker, and the php-fpm pool has Homebrew's default numbers (pm = dynamic, 2 workers to start, 5 at most); php.ini is Homebrew's untouched (OPcache on, no JIT). So the group is 5 processes at rest: php-fpm master + 2 workers, nginx master + 1 worker. Production as the docs say: composer install --no-dev --optimize-autoloader, APP_ENV=production, APP_DEBUG=false, and `php artisan optimize` (config, events, routes and views cached). The settings are in .env (made from .env.example by the build), not in side.json's env: php-fpm clears the environment of its workers by default. No database: .env.example has SESSION_DRIVER=file, CACHE_STORE=file, QUEUE_CONNECTION=sync where the starter has `database` (SQLite); the starter's migrations and User model are left but unused. Every page view still starts a session (a file in storage/framework/sessions and two cookies, XSRF-TOKEN and laravel-session), as the web middleware does by default. Removed from the starter: welcome.blade.php, Vite with Tailwind and the Instrument Sans font (vite.config.js, package.json, resources/css, resources/js, the layout's @vite line), favicon.ico, README, AGENTS.md/CLAUDE.md, database.sqlite. So there is no npm step. / is a plain Blade view by Route::view: no script on it. /counter is a single-file Livewire component by Route::livewire in the layout that `livewire:layout` generates; Livewire itself adds an inline <style> and one script, /livewire-<hash>/livewire.min.js (262,250 bytes unpacked, Alpine inside), which PHP serves, not nginx. Count: 0 is in the HTML; each click is a POST to /livewire-<hash>/update. Traps: php-fpm calls setsid() unless it already leads its process group, so serve.sh exec's php-fpm and starts nginx as its sibling in the background; stop it by the process group (killing only the first PID leaves nginx). php-fpm's socket path must be under 104 bytes on macOS, hence the temp folder (one small v254-laravel.* folder per start is left in $TMPDIR)."
+}

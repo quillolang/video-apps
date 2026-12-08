@@ -1,0 +1,12 @@
+{
+  "name": "Blazor",
+  "version": "11.0.0",
+  "language": "C#",
+  "starter": "dotnet new blazor --empty -n Weight -o blazor",
+  "counter": "server",
+  "build": ["DOTNET_ROOT=$ROOT/.cache/dotnet DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1 $ROOT/.cache/dotnet/dotnet publish -c Release -o out"],
+  "start": "env -C out $ROOT/.cache/dotnet/dotnet Weight.dll --urls http://127.0.0.1:$PORT",
+  "env": { "DOTNET_ROOT": "$ROOT/.cache/dotnet", "DOTNET_CLI_TELEMETRY_OPTOUT": "1", "DOTNET_NOLOGO": "1", "ASPNETCORE_ENVIRONMENT": "Production" },
+  "files": ["Components/Pages/Home.razor", "Components/Pages/Counter.razor", "Components/App.razor", "Components/Layout/MainLayout.razor", "Program.cs"],
+  "notes": "Blazor Web App on .NET 11.0.0 (ASP.NET Core 11.0.0, SDK 11.0.100; the latest release), the published Release build on Kestrel: one dotnet process. The template's default interactivity (Server, per page): / is static server rendering, /counter has @rendermode InteractiveServer and is the template's Counter page with the contract's text. --empty is the template's own switch that leaves out the sample pages (Counter, Weather), the nav menu and Bootstrap; nothing else was removed, and only Home.razor was edited and Counter.razor added. What the template still sends on BOTH pages: app.css (2,427 bytes, the error and validation styles), Weight.styles.css (scoped styles), an import map, ReconnectModal.razor.js, and _framework/blazor.web.js (246,229 bytes unpacked; .br and .gz copies are published and MapStaticAssets sends them to browsers that accept them). Count: 0 is in the HTML (prerendered); then the page calls /_blazor/initializers and /_blazor/negotiate and opens a WebSocket, /_blazor (SignalR): each click is a message on it. On / the script loads but no circuit opens. Traps for measuring: the layout carries the template's hidden reconnect <dialog> with two more <button>s (Retry, Resume) and five more <p>, and the blazor-error-ui <div>: the counter's are the FIRST <p> and FIRST <button> in the document. In the HTML the button's text is written &#x2B;1 (Blazor encodes the +); the browser shows +1. It must run from out/ (its content root; hence env -C out), or the static files come back empty. No database, no cookies on a plain GET. ASP.NET Core's Data Protection writes its key to the home folder by default (~/.aspnet/DataProtection-Keys/key-*.xml), outside the repository: left as the default. app.UseHttpsRedirection() stays from the template; with only an http URL it logs one warning and does not redirect."
+}

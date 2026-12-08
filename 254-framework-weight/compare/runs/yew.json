@@ -1,0 +1,156 @@
+{
+ "side": "yew",
+ "name": "Yew",
+ "version": "0.23.0",
+ "language": "Rust",
+ "counterKind": "client",
+ "when": "2026-12-08T20:28:28.000Z",
+ "startMs": 31,
+ "idle": 2965504,
+ "idleProcesses": 1,
+ "helloShows": true,
+ "hello": {
+  "requests": 3,
+  "js": 41405,
+  "jsWire": 41405,
+  "wasm": 361325,
+  "wasmWire": 361325,
+  "inlineJs": 258,
+  "html": 803,
+  "htmlWire": 803,
+  "css": 0,
+  "other": 0,
+  "all": 403533,
+  "allWire": 403533,
+  "files": [
+   [
+    "/pages-aeab90d934a0b10a_bg.wasm",
+    361325,
+    361325
+   ],
+   [
+    "/pages-651c004bd5ac20cf.js",
+    41405,
+    41405
+   ]
+  ],
+  "code": 402988,
+  "sockets": []
+ },
+ "helloTitle": "Hello",
+ "counterShows": true,
+ "counter": {
+  "requests": 3,
+  "js": 41405,
+  "jsWire": 41405,
+  "wasm": 361325,
+  "wasmWire": 361325,
+  "inlineJs": 258,
+  "html": 803,
+  "htmlWire": 803,
+  "css": 0,
+  "other": 0,
+  "all": 403533,
+  "allWire": 403533,
+  "files": [
+   [
+    "/pages-aeab90d934a0b10a_bg.wasm",
+    361325,
+    361325
+   ],
+   [
+    "/pages-651c004bd5ac20cf.js",
+    41405,
+    41405
+   ]
+  ],
+  "code": 402988,
+  "sockets": []
+ },
+ "counterWorks": true,
+ "threeClicksMs": 83,
+ "counterAfter": {
+  "requests": 3,
+  "js": 41405,
+  "jsWire": 41405,
+  "wasm": 361325,
+  "wasmWire": 361325,
+  "inlineJs": 258,
+  "html": 803,
+  "htmlWire": 803,
+  "css": 0,
+  "other": 0,
+  "all": 403533,
+  "allWire": 403533,
+  "files": [
+   [
+    "/pages-aeab90d934a0b10a_bg.wasm",
+    361325,
+    361325
+   ],
+   [
+    "/pages-651c004bd5ac20cf.js",
+    41405,
+    41405
+   ]
+  ],
+  "code": 402988,
+  "sockets": []
+ },
+ "clickRequests": [],
+ "clickFrames": 0,
+ "nojs": {
+  "hello": false,
+  "counterShows": false,
+  "button": false,
+  "counterWorks": false,
+  "text": ""
+ },
+ "afterBrowser": 3719168,
+ "load": {
+  "rounds": [
+   {
+    "rps": 26064.3,
+    "requests": 263251,
+    "bad": 0,
+    "errs": "",
+    "latency": "2.50ms",
+    "cpuSeconds": 61.68,
+    "cores": 6.1,
+    "cpuMsPer1000": 234.3,
+    "peak": 14188544,
+    "load": 12.40283203125
+   },
+   {
+    "rps": 26357.8,
+    "requests": 266235,
+    "bad": 0,
+    "errs": "",
+    "latency": "2.51ms",
+    "cpuSeconds": 66.45,
+    "cores": 6.58,
+    "cpuMsPer1000": 249.6,
+    "peak": 14401536,
+    "load": 14.912109375
+   },
+   {
+    "rps": 25186.31,
+    "requests": 254461,
+    "bad": 0,
+    "errs": "",
+    "latency": "2.65ms",
+    "cpuSeconds": 59.22,
+    "cores": 5.86,
+    "cpuMsPer1000": 232.7,
+    "peak": 14188544,
+    "load": 17.1513671875
+   }
+  ],
+  "rps": 26064.3,
+  "cores": 6.1,
+  "cpuMsPer1000": 234.3,
+  "peak": 14401536,
+  "bad": 0,
+  "processes": 1
+ }
+}

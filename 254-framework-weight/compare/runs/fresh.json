@@ -1,0 +1,155 @@
+{
+ "side": "fresh",
+ "name": "Fresh",
+ "version": "2.3.3",
+ "language": "TypeScript",
+ "counterKind": "client",
+ "when": "2026-12-08T20:06:53.661Z",
+ "startMs": 288,
+ "idle": 35995648,
+ "idleProcesses": 1,
+ "helloShows": true,
+ "hello": {
+  "requests": 1,
+  "js": 0,
+  "jsWire": 0,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 220,
+  "htmlWire": 220,
+  "css": 0,
+  "other": 0,
+  "all": 220,
+  "allWire": 220,
+  "files": [],
+  "code": 0,
+  "sockets": []
+ },
+ "helloTitle": "Hello",
+ "counterShows": true,
+ "counter": {
+  "requests": 4,
+  "js": 46967,
+  "jsWire": 46967,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 176,
+  "html": 542,
+  "htmlWire": 542,
+  "css": 0,
+  "other": 0,
+  "all": 47509,
+  "allWire": 47509,
+  "files": [
+   [
+    "/assets/fresh-island__Counter-B3uNZp9K.js",
+    586,
+    586
+   ],
+   [
+    "/assets/client-entry-DxDQoj4a.js",
+    25536,
+    25536
+   ],
+   [
+    "/assets/signals.module-BSL93OfT.js",
+    20845,
+    20845
+   ]
+  ],
+  "code": 47143,
+  "sockets": []
+ },
+ "counterWorks": true,
+ "threeClicksMs": 101,
+ "counterAfter": {
+  "requests": 4,
+  "js": 46967,
+  "jsWire": 46967,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 176,
+  "html": 542,
+  "htmlWire": 542,
+  "css": 0,
+  "other": 0,
+  "all": 47509,
+  "allWire": 47509,
+  "files": [
+   [
+    "/assets/fresh-island__Counter-B3uNZp9K.js",
+    586,
+    586
+   ],
+   [
+    "/assets/client-entry-DxDQoj4a.js",
+    25536,
+    25536
+   ],
+   [
+    "/assets/signals.module-BSL93OfT.js",
+    20845,
+    20845
+   ]
+  ],
+  "code": 47143,
+  "sockets": []
+ },
+ "clickRequests": [],
+ "clickFrames": 0,
+ "nojs": {
+  "hello": true,
+  "counterShows": true,
+  "button": true,
+  "counterWorks": false,
+  "text": "Counter Count: 0 +1"
+ },
+ "afterBrowser": 43565056,
+ "load": {
+  "rounds": [
+   {
+    "rps": 26286.58,
+    "requests": 263464,
+    "bad": 0,
+    "errs": "",
+    "latency": "2.80ms",
+    "cpuSeconds": 10.86,
+    "cores": 1.08,
+    "cpuMsPer1000": 41.2,
+    "peak": 162349056,
+    "load": 13.646484375
+   },
+   {
+    "rps": 50841.75,
+    "requests": 513601,
+    "bad": 0,
+    "errs": "",
+    "latency": "1.32ms",
+    "cpuSeconds": 13.57,
+    "cores": 1.34,
+    "cpuMsPer1000": 26.4,
+    "peak": 157319168,
+    "load": 12.2490234375
+   },
+   {
+    "rps": 56845.7,
+    "requests": 574333,
+    "bad": 0,
+    "errs": "",
+    "latency": "1.13ms",
+    "cpuSeconds": 13.88,
+    "cores": 1.37,
+    "cpuMsPer1000": 24.2,
+    "peak": 157089792,
+    "load": 10.97412109375
+   }
+  ],
+  "rps": 50841.75,
+  "cores": 1.34,
+  "cpuMsPer1000": 26.4,
+  "peak": 162349056,
+  "bad": 0,
+  "processes": 1
+ }
+}

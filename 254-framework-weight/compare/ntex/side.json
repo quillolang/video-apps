@@ -1,0 +1,17 @@
+{
+  "name": "ntex",
+  "version": "4.12.4",
+  "language": "Rust",
+  "starter": "cargo new, then the framework's README hello-world (no project generator)",
+  "counter": "form",
+  "build": [
+    "CARGO_TARGET_DIR=$BUILD cargo build --release"
+  ],
+  "start": "$BUILD/release/app",
+  "env": {},
+  "files": [
+    "src/main.rs",
+    "Cargo.toml"
+  ],
+  "notes": "As ntex's README hello-world has it: no runtime feature, so ntex uses its native single-threaded runtime per worker (polling reactor on macOS; io_uring on Linux 6.1+), with HttpServer's default workers (one per CPU core). Not tokio: that is an opt-in feature in ntex 4. Dependencies: ntex, serde (for the form). HTML is written with format!, no template crate; the only value put into it is the parsed integer. No hand-written JavaScript."
+}

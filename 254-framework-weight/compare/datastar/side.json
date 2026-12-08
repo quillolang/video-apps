@@ -1,0 +1,12 @@
+{
+  "name": "Datastar",
+  "version": "1.0.5",
+  "language": "Go",
+  "starter": "none: Datastar is one script file (bundles/datastar.js at the v1.0.5 tag, hosted by the app as its guide recommends) and its Go SDK added to a go mod init project",
+  "counter": "server",
+  "build": ["mkdir -p $BUILD && $ROOT/.cache/go.sh build -o $BUILD/server ."],
+  "start": "$BUILD/server",
+  "env": {},
+  "files": ["main.go"],
+  "notes": "Datastar 1.0.5 (static/datastar.js, 35,673 bytes, the same file as video 249) with its Go SDK github.com/starfederation/datastar-go 1.2.2 on Go 1.27.4 and net/http. Written from the guide (Reactive Signals, Backend Requests): the count is a signal on the page (data-signals:count=\"0\"), the <p> shows it with data-text, and the button's data-on:click=\"@post('/counter/add')\" sends the signals to the server, which reads them with datastar.ReadSignals, adds one and answers a datastar-patch-signals event (MarshalAndPatchSignals). So each click is one request and the server keeps no state; Datastar's own Templ Counter example keeps the count on the server and patches the element instead. (A click could also count in the browser alone with data-on:click=\"$count++\", no request; the server way is used because Datastar calls itself backend-driven.) The Hello page has nothing interactive, so it does not load datastar.js; only /counter does. The text is in the HTML (<p data-text=...>Count: 0</p>). The data-* attributes are Datastar's, not hand-written JavaScript files, but they are expressions the browser evaluates. One process, default GOMAXPROCS. The static file is served by http.FileServer from the side's folder, uncompressed (net/http does not compress)."
+}

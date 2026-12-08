@@ -1,0 +1,15 @@
+<div>
+	<p id="count">Count: 0</p>
+	<button id="add">+1</button>
+</div>
+
+<script>
+	const text = document.querySelector('#count');
+	const button = document.querySelector('#add');
+	let count = 0;
+
+	button?.addEventListener('click', () => {
+		count += 1;
+		if (text) text.textContent = `Count: ${count}`;
+	});
+</script>

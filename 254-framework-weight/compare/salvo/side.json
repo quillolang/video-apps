@@ -1,0 +1,17 @@
+{
+  "name": "Salvo",
+  "version": "1.3.0",
+  "language": "Rust",
+  "starter": "cargo new, then the framework's README hello-world (no project generator)",
+  "counter": "form",
+  "build": [
+    "CARGO_TARGET_DIR=$BUILD cargo build --release"
+  ],
+  "start": "$BUILD/release/app",
+  "env": {},
+  "files": [
+    "src/main.rs",
+    "Cargo.toml"
+  ],
+  "notes": "tokio multi-thread runtime with default workers, as Salvo's hello-world has it. The form field is read with Salvo's own req.form(), so no serde. Dependencies: salvo, tokio. HTML is written with format!, no template crate; the only value put into it is the parsed integer. No hand-written JavaScript."
+}

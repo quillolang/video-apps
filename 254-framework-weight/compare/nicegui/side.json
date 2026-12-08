@@ -1,0 +1,12 @@
+{
+  "name": "NiceGUI",
+  "version": "4.1.0",
+  "language": "Python",
+  "starter": "none: NiceGUI has no project generator; its docs start from one main.py (pip install nicegui, python main.py)",
+  "counter": "server",
+  "build": ["uv venv --clear -p 3.15 .venv", "uv pip install -p .venv/bin/python -r requirements.txt"],
+  "start": ".venv/bin/python main.py",
+  "env": {},
+  "files": ["main.py"],
+  "notes": "Python 3.15.2. Two @ui.page functions; ui.html(text, tag='h1'|'p') gives the exact h1 and p; the count is a dict bound with bind_content_from, changed by the button's on_click on the server over NiceGUI's socket (socket.io). ui.run(host='127.0.0.1', port=PORT, reload=False, show=False): reload=False is NiceGUI's production setting (the default is the auto-reloading dev server), show=False stops it opening a browser, and host is set because the default is 0.0.0.0. One uvicorn process, NiceGUI's default. Everything else is default: Vue, Quasar and Tailwind are sent because NiceGUI sends them (tailwind=True is the default), and its own favicon. The text is NOT in the HTML as tags: the page carries the elements as JSON in a script and the browser draws them (checked in Chromium: <h1>Hello, world</h1>, <p>Count: 0</p>, then Count: 2 after two clicks). The button is Quasar's <button class=\"q-btn ...\">."
+}

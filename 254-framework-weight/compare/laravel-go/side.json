@@ -1,0 +1,24 @@
+{
+  "name": "Laravel for Go",
+  "version": "0.2.0",
+  "language": "Go",
+  "starter": "laravel new example-app --go (the application the CLI downloads: github.com/laravel/go at tag v0.2.0, taken with git because the CLI's installer is a curl-pipe-sh; then .env from .env.example, npm install, key:generate, as the CLI does)",
+  "counter": "client",
+  "build": [
+    "npm ci",
+    "npm run build",
+    "mkdir -p $BUILD && $ROOT/.cache/go.sh build -o $BUILD/app .",
+    "cp .env.example .env && $BUILD/app key:generate",
+    "APP_ENV=production $BUILD/app migrate --force"
+  ],
+  "start": "$BUILD/app",
+  "env": {
+    "APP_ENV": "production",
+    "APP_DEBUG": "false",
+    "APP_URL": "http://127.0.0.1:$PORT",
+    "SERVER_HOST": "127.0.0.1",
+    "SERVER_PORT": "$PORT"
+  },
+  "files": ["routes/web.go", "handlers/pages/pages.go", "resources/js/pages/Hello.tsx", "resources/js/pages/Counter.tsx", "resources/views/app.html", "resources/js/app.tsx"],
+  "notes": "Laravel for Go 0.2.0 (2026-12-04; module go.laravel.com, github.com/laravel/go-framework; video 253 used a pre-release commit of 2026-11-24; the docs still call it a beta, 0.2.0 is its newest tagged release), Go 1.27.4. Its starter comes with Inertia 3 (@inertiajs/react 3.11.0), React 19.3.1, TypeScript, Tailwind and Vite Plus 1.8.0, so the counter is a React useState page rendered through inertia.Render: client-side, no form post. There is no Livewire-like server-driven component in the module. Taken out of the starter: the Welcome page with its WebGPU terrain (vgpu, @vgpu/wgsl), images, favicon.ico, the fonts.bunny.net links, Tailwind (@tailwindcss/vite, tailwindcss, resources/css/app.css), the starter's README, LICENSE, AGENTS.md, CLAUDE.md and .agents; the Error page is cut down to one <p>. Left as the starter has them: the whole web middleware group (encrypted cookies, session, CSRF, auth.Session, inertia.Middleware with its shared props), sessions in the database, Inertia's progress bar, serverHead, the api and channel routes, models, jobs, migrations. So every GET sets two cookies (XSRF-TOKEN and laravel_session, about 900 bytes of headers) and writes a session row. Changed: the database is SQLite (storage/database.sqlite) in place of the default PostgreSQL, the way the installation guide gives (sqlite.Driver in bootstrap/app.go, DATABASE_URL in .env.example), so the side needs no database server. The title: head.Merge with TitleTemplate \"%s\", because the default template makes it 'Hello · Laravel'. Production as the deployment guide: npm run build, go build, the binary run with APP_ENV=production and APP_DEBUG=false, from the side's folder (it reads public/ and storage/ there). Inertia SSR is off by default (INERTIA_SSR=false), so the text is NOT in the HTML: the page is a 0.9 kB shell with the page as JSON and <div id=\"app\">, and React draws <h1>Hello, world</h1>, <p>Count: 0</p>, <button>+1</button> (checked in Chromium: Count: 2 after two clicks). The binary is 50.7 MB; the JavaScript is one 357 kB app chunk (111 kB gzip) plus small page chunks."
+}

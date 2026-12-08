@@ -1,0 +1,15 @@
+{
+  "name": "Sycamore",
+  "version": "0.9.4",
+  "language": "Rust",
+  "starter": "by hand, as Sycamore's book does (Introduction, Your first app): cargo new, cargo add sycamore, the book's index.html; plus cargo add sycamore-router for the two paths",
+  "counter": "client",
+  "build": [
+    "PATH=$ROOT/.cache/rust-tools/bin:$PATH CARGO_TARGET_DIR=$BUILD trunk build --release --dist $BUILD/dist",
+    "CARGO_TARGET_DIR=$BUILD cargo build --release --manifest-path server/Cargo.toml"
+  ],
+  "start": "$BUILD/release/static-server $BUILD/dist",
+  "env": {},
+  "files": ["src/main.rs", "index.html", "Cargo.toml"],
+  "notes": "Client-side only: Sycamore draws both pages in the browser, so the HTML of / and /counter is the same index.html (about 0.8 kB) with an empty <body>; the text is not in the HTML. Built by Trunk 0.22.2 in release mode with Cargo's default release profile (no size settings): about 26 kB of JavaScript and 87 kB of wasm before compression. sycamore-router 0.9.4 chooses the page by the path. Each page sets document.title itself; index.html says Hello. Sycamore's docs have a chapter and examples on server-side rendering but no starter for it, so this is the book's client-side set-up. Sycamore has no server of its own: server/ is a small Axum 0.8.9 program with tower-http 0.7.1 that serves Trunk's dist folder, and index.html for any other path, without compression; it is not part of Sycamore and is not listed in files."
+}

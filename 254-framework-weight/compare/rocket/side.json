@@ -1,0 +1,21 @@
+{
+  "name": "Rocket",
+  "version": "0.5.4",
+  "language": "Rust",
+  "starter": "cargo new, then the framework's README hello-world (no project generator)",
+  "counter": "form",
+  "build": [
+    "CARGO_TARGET_DIR=$BUILD cargo build --release"
+  ],
+  "start": "$BUILD/release/app",
+  "env": {
+    "ROCKET_ADDRESS": "127.0.0.1",
+    "ROCKET_PORT": "$PORT",
+    "ROCKET_LOG_LEVEL": "off"
+  },
+  "files": [
+    "src/main.rs",
+    "Cargo.toml"
+  ],
+  "notes": "#[launch], as Rocket's hello-world has it; Rocket's default worker count (one per CPU core). Rocket reads its address and port from ROCKET_ADDRESS and ROCKET_PORT, so env sets them from PORT; ROCKET_LOG_LEVEL=off silences the per-request log that Rocket prints by default. Rocket sends its default security headers (Shield) on every response. Dependency: rocket alone (FromForm is its own). HTML is written with format!, no template crate; the only value put into it is the parsed integer. No hand-written JavaScript."
+}

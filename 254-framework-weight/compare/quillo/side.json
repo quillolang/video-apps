@@ -1,0 +1,12 @@
+{
+  "name": "Quillo",
+  "version": "0.8.27",
+  "language": "Quillo",
+  "starter": "none: one file, main.qwe",
+  "counter": "client",
+  "build": ["sh ../../app/get-quillo.sh"],
+  "start": "../../app/.quillo/bin/quillo run ../../app/main.qwe --port $PORT",
+  "env": {},
+  "files": ["../../app/main.qwe"],
+  "notes": "quillo run, as shipped: one process. The counter is a component: made on the server, resumed in the browser when the page is idle or touched."
+}

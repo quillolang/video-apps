@@ -1,0 +1,186 @@
+{
+ "side": "solidstart",
+ "name": "SolidStart",
+ "version": "2.2.4",
+ "language": "TypeScript",
+ "counterKind": "client",
+ "when": "2026-12-08T20:23:38.154Z",
+ "startMs": 77,
+ "idle": 62750720,
+ "idleProcesses": 1,
+ "helloShows": true,
+ "hello": {
+  "requests": 5,
+  "js": 44065,
+  "jsWire": 44065,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 366,
+  "html": 1170,
+  "htmlWire": 1183,
+  "css": 0,
+  "other": 0,
+  "all": 45235,
+  "allWire": 45248,
+  "files": [
+   [
+    "/_build/assets/index-C1phIeNx.js",
+    194,
+    194
+   ],
+   [
+    "/_build/assets/HttpStatusCode-Ucc3x8Nw.js",
+    29,
+    29
+   ],
+   [
+    "/_build/assets/dist-8XdKFZPr.js",
+    25659,
+    25659
+   ],
+   [
+    "/_build/assets/entry-client-BTa1PtEX.js",
+    18183,
+    18183
+   ]
+  ],
+  "code": 44431,
+  "sockets": []
+ },
+ "helloTitle": "Hello",
+ "counterShows": true,
+ "counter": {
+  "requests": 5,
+  "js": 44276,
+  "jsWire": 44276,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 716,
+  "html": 1593,
+  "htmlWire": 1606,
+  "css": 0,
+  "other": 0,
+  "all": 45869,
+  "allWire": 45882,
+  "files": [
+   [
+    "/_build/assets/HttpStatusCode-Ucc3x8Nw.js",
+    29,
+    29
+   ],
+   [
+    "/_build/assets/counter-DGbUuHaY.js",
+    405,
+    405
+   ],
+   [
+    "/_build/assets/entry-client-BTa1PtEX.js",
+    18183,
+    18183
+   ],
+   [
+    "/_build/assets/dist-8XdKFZPr.js",
+    25659,
+    25659
+   ]
+  ],
+  "code": 44992,
+  "sockets": []
+ },
+ "counterWorks": true,
+ "threeClicksMs": 115,
+ "counterAfter": {
+  "requests": 5,
+  "js": 44276,
+  "jsWire": 44276,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 716,
+  "html": 1593,
+  "htmlWire": 1606,
+  "css": 0,
+  "other": 0,
+  "all": 45869,
+  "allWire": 45882,
+  "files": [
+   [
+    "/_build/assets/HttpStatusCode-Ucc3x8Nw.js",
+    29,
+    29
+   ],
+   [
+    "/_build/assets/counter-DGbUuHaY.js",
+    405,
+    405
+   ],
+   [
+    "/_build/assets/entry-client-BTa1PtEX.js",
+    18183,
+    18183
+   ],
+   [
+    "/_build/assets/dist-8XdKFZPr.js",
+    25659,
+    25659
+   ]
+  ],
+  "code": 44992,
+  "sockets": []
+ },
+ "clickRequests": [],
+ "clickFrames": 0,
+ "nojs": {
+  "hello": true,
+  "counterShows": true,
+  "button": true,
+  "counterWorks": false,
+  "text": "Counter Count: 0 +1"
+ },
+ "afterBrowser": 58195968,
+ "load": {
+  "rounds": [
+   {
+    "rps": 21133,
+    "requests": 212081,
+    "bad": 0,
+    "errs": "",
+    "latency": "3.08ms",
+    "cpuSeconds": 15.7,
+    "cores": 1.56,
+    "cpuMsPer1000": 74,
+    "peak": 304300032,
+    "load": 7.51953125
+   },
+   {
+    "rps": 20992.2,
+    "requests": 210505,
+    "bad": 0,
+    "errs": "",
+    "latency": "3.12ms",
+    "cpuSeconds": 15.49,
+    "cores": 1.54,
+    "cpuMsPer1000": 73.6,
+    "peak": 305004544,
+    "load": 6.97802734375
+   },
+   {
+    "rps": 20319.57,
+    "requests": 205384,
+    "bad": 0,
+    "errs": "",
+    "latency": "3.22ms",
+    "cpuSeconds": 15.73,
+    "cores": 1.56,
+    "cpuMsPer1000": 76.6,
+    "peak": 289472512,
+    "load": 6.51953125
+   }
+  ],
+  "rps": 20992.2,
+  "cores": 1.56,
+  "cpuMsPer1000": 74,
+  "peak": 305004544,
+  "bad": 0,
+  "processes": 1
+ }
+}

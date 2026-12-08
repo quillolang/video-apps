@@ -1,0 +1,15 @@
+{
+  "name": "Yew",
+  "version": "0.23.0",
+  "language": "Rust",
+  "starter": "by hand, as Yew's docs do (Getting started, Build a sample app): cargo new, cargo add yew --features csr, the docs' index.html; plus cargo add yew-router for the two paths",
+  "counter": "client",
+  "build": [
+    "PATH=$ROOT/.cache/rust-tools/bin:$PATH CARGO_TARGET_DIR=$BUILD trunk build --release --dist $BUILD/dist",
+    "CARGO_TARGET_DIR=$BUILD cargo build --release --manifest-path server/Cargo.toml"
+  ],
+  "start": "$BUILD/release/static-server $BUILD/dist",
+  "env": {},
+  "files": ["src/main.rs", "index.html", "Cargo.toml"],
+  "notes": "Client-side only: Yew draws both pages in the browser, so the HTML of / and /counter is the same index.html (about 0.8 kB) with an empty <body>; the text is not in the HTML. Built by Trunk 0.22.2 in release mode with Cargo's default release profile (no size settings, no wasm-opt asked for): about 41 kB of JavaScript and 361 kB of wasm before compression. yew-router 0.20.0 chooses the page by the path. Yew has no way to set the page title, so each page sets document.title in an effect (gloo-utils); index.html says Hello. Yew has no server of its own: server/ is a small Axum 0.8.9 program with tower-http 0.7.1 that serves Trunk's dist folder, and index.html for any other path, without compression; it is not part of Yew and is not listed in files. Yew's docs also offer a template through cargo-generate, which is not installed here."
+}

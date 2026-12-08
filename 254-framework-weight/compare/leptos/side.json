@@ -1,0 +1,18 @@
+{
+  "name": "Leptos",
+  "version": "0.8.23",
+  "language": "Rust",
+  "starter": "cargo leptos new --git https://github.com/leptos-rs/start-axum (nightly features: No)",
+  "counter": "client",
+  "build": ["PATH=$ROOT/.cache/rust-tools/bin:$PATH CARGO_TARGET_DIR=$BUILD LEPTOS_SITE_ROOT=$BUILD/site cargo leptos build --release"],
+  "start": "$BUILD/release/pages",
+  "env": {
+    "LEPTOS_OUTPUT_NAME": "pages",
+    "LEPTOS_SITE_ROOT": "$BUILD/site",
+    "LEPTOS_SITE_PKG_DIR": "pkg",
+    "LEPTOS_SITE_ADDR": "127.0.0.1:$PORT",
+    "LEPTOS_ENV": "PROD"
+  },
+  "files": ["src/app.rs", "src/main.rs", "src/lib.rs", "Cargo.toml"],
+  "notes": "Server-side rendering with hydration (Axum 0.8 server, leptos_axum 0.8.10, leptos_router, leptos_meta), built by cargo-leptos 0.3.12 (the copy in .cache/rust-tools; 0.3.13 is the newest) with the starter's wasm-release profile (opt-level z, LTO). Both pages' text is in the HTML; every page, the plain one too, loads the hydration script, pages.js (about 20 kB) and pages.wasm (about 304 kB before compression; the server does not compress). Removed from the starter: the welcome page, style/main.scss and its <Stylesheet>, public/favicon.ico, the end2end Playwright tests, LICENSE, README. The package is named pages because a crate named leptos (the folder's name) would clash with the leptos dependency. The server reads its address and site folder from the LEPTOS_* variables, as cargo-leptos documents for running the binary without cargo-leptos. LEPTOS_SITE_ROOT at build time puts the site in $BUILD/site in place of target/site."
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Hono",
+  "version": "5.0.0",
+  "language": "TypeScript",
+  "starter": "honojs/examples hono-vite-jsx (the example Hono's Client Components guide links to), with its packages raised to today's releases",
+  "counter": "client",
+  "build": [
+    "npm ci",
+    "npm run build"
+  ],
+  "start": "node dist/index.js",
+  "env": {
+    "NODE_ENV": "production"
+  },
+  "files": [
+    "src/index.tsx",
+    "src/client.tsx",
+    "vite.config.ts"
+  ],
+  "notes": "Hono 5.0.0 on Node with @hono/node-server 2.1.11, built by Vite 8.4.2 with @hono/vite-build 1.13.0. `npm create hono` has no template with a client side, so this starts from honojs/examples/hono-vite-jsx, which Hono's Client Components guide (docs/guides/jsx-dom) links to as its full counter example: the server renders JSX to HTML, and one client script (src/client.tsx, hono/jsx/dom, built to /static/client.js) draws the counter into <div id=\"root\">. So / is all in the HTML with no script at all, and on /counter the <h1> is in the HTML but 'Count: 0' and the +1 button are drawn by the browser (no server rendering or hydration of the counter, as in the guide). The counter uses useState, as the guide's Counter example does; Hono 5's docs recommend the newer hono/jsx/signal for new code but mark it Experimental, so it is not used. Removed from the example: the simple.css stylesheet link, the viewport meta, the /api/clock route and its button, the Cloudflare types in tsconfig. One addition in vite.config.ts: @hono/vite-build/node ends the server with serve({ fetch, port: 3000 }), a port fixed at build time on every interface, so its entryContentAfterHooks option is used to read PORT and listen on 127.0.0.1. c.html() of JSX sends no <!DOCTYPE html>, as in the example."
+}

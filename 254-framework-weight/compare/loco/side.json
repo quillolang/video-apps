@@ -1,0 +1,12 @@
+{
+  "name": "Loco",
+  "version": "1.4.0",
+  "language": "Rust",
+  "starter": "loco new --name pages --db none --bg async --assets serverside",
+  "counter": "form",
+  "build": ["CARGO_TARGET_DIR=$BUILD cargo build --release"],
+  "start": "$BUILD/release/pages-cli start --environment production",
+  "env": { "BINDING": "127.0.0.1", "HOST": "http://127.0.0.1" },
+  "files": ["src/controllers/page.rs", "assets/views/base.html", "assets/views/hello.html", "assets/views/counter.html"],
+  "notes": "Server-rendered Tera views on Axum, no database, no JavaScript: the counter is a plain HTML form whose POST answers the page with the count one higher. Loco has no client side of its own (its other starter serves a separate React front end). The generator's default choice is the SaaS starter with SQLite, users and JWT sign-in; this is the same server-rendered starter generated without a database (--db none), with in-process background workers (--bg async). The loco generator is not installed here: it was built from its crates.io source (loco 1.4.0) into a cache folder and run once, without cargo install. config/production.yaml is as generated: it reads PORT, BINDING (0.0.0.0 unless set) and HOST (required) from the environment, logs every request as JSON at level info, serves assets/static at /static, and has forgery_protection on, which refuses cross-site form posts by the browser's request headers, so the form needs no token. Removed from the starter: the demo page assets/views/home/hello.html with assets/static/image.png, the i18n demo strings (assets/i18n, assets/shared.ftl; the view engine initializer runs without them), tests/, README.md, AGENTS.md and the agent skill folders, .github. Kept as generated: the /api home controller, the sample download worker, the default routes /_ping, /_health and /_readiness, and the compression feature. The server runs from the side's folder, where it reads config/ and assets/."
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hono",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --mode client && vite build",
+    "start": "node ./dist/index.js"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.11",
+    "hono": "^5.0.0"
+  },
+  "devDependencies": {
+    "@hono/vite-build": "^1.13.0",
+    "@hono/vite-dev-server": "^0.26.1",
+    "@types/node": "^24",
+    "vite": "^8.4.2"
+  }
+}

@@ -1,0 +1,11 @@
+{% extends "pages/base.html" %}
+{% block title %}Counter{% endblock %}
+{% block body %}
+        <h1>Counter</h1>
+        <p>Count: {{ count }}</p>
+        <form method="post" action="/counter">
+            {% csrf_token %}
+            <input type="hidden" name="count" value="{{ count }}">
+            <button>+1</button>
+        </form>
+{% endblock %}

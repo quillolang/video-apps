@@ -1,0 +1,17 @@
+{
+  "name": "Tide",
+  "version": "0.16.0",
+  "language": "Rust",
+  "starter": "cargo new, then the framework's README hello-world (no project generator)",
+  "counter": "form",
+  "build": [
+    "CARGO_TARGET_DIR=$BUILD cargo build --release"
+  ],
+  "start": "$BUILD/release/app",
+  "env": {},
+  "files": [
+    "src/main.rs",
+    "Cargo.toml"
+  ],
+  "notes": "On async-std (#[async_std::main]), as Tide's README has it; tide::new() keeps its default logging middleware (silent, since no logger is started). Tide's latest release is 0.16.0, from 2021. Dependencies: tide, async-std, serde (for the form). HTML is written with format!, no template crate; the only value put into it is the parsed integer. No hand-written JavaScript."
+}

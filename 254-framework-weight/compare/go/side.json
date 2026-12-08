@@ -1,0 +1,12 @@
+{
+  "name": "Go",
+  "version": "1.27.4",
+  "language": "Go",
+  "starter": "none: go mod init pages and one main.go (the standard library has no project generator)",
+  "counter": "form",
+  "build": ["mkdir -p $BUILD && $ROOT/.cache/go.sh build -o $BUILD/server ."],
+  "start": "$BUILD/server",
+  "env": {},
+  "files": ["main.go"],
+  "notes": "Go 1.27.4, the standard library only: net/http's ServeMux (method and path patterns) and html/template; no dependency, go.mod has no require. No client side of its own, so the counter is the contract's plain form: POST /counter reads the hidden count and answers the page with one more; no JavaScript at all on either page. The text is in the HTML (/ is 169 bytes, /counter 259). One process, Go's default GOMAXPROCS (every core). No sessions, cookies or CSRF token: net/http adds none. The binary is 12.8 MB."
+}

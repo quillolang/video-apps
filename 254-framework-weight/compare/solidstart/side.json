@@ -1,0 +1,23 @@
+{
+  "name": "SolidStart",
+  "version": "2.2.4",
+  "language": "TypeScript",
+  "starter": "npx create-solid@0.13.0 -p solidstart -s --v2 -t basic --ts",
+  "counter": "client",
+  "build": [
+    "npm install",
+    "npm run build"
+  ],
+  "start": "node .output/server/index.mjs",
+  "env": {
+    "NODE_ENV": "production",
+    "HOST": "127.0.0.1"
+  },
+  "files": [
+    "src/app.tsx",
+    "src/entry-server.tsx",
+    "src/routes/index.tsx",
+    "src/routes/counter.tsx"
+  ],
+  "notes": "@solidjs/start 2.2.4 as create-solid's SolidStart v2 'basic' template sets it up: solid-js 1.9.20 (SolidStart 2.2.4's peer range is solid-js ^1.9.15, not Solid 2.0), @solidjs/router 1.0.3, @solidjs/meta 0.29.8, Vite 8.4.2, and Nitro 3.0.260610-beta as the server (the template pins a Nitro 3 beta; Nitro 3 has no stable release yet). Server-rendered and hydrated: both pages' text is in the HTML (the count is wrapped in hydration comments: Count: <!--$-->0<!--/-->). Removed from the template: app.css, Counter.css, the nav links and default title in app.tsx, the about page, the favicon and its <link>, README, and the pnpm lock file (npm is used). The catch-all 404 route is the template's, without its link. entry-client.tsx is the template's, unchanged. The counter is a createSignal in the route. Build uses npm install, not npm ci: npm ci refuses its own lock file here (\"Missing: ocache@0.1.5 from lock file\"; nitro asks for ocache ^0.1.5 while h3 has an optional peer ocache >=0.3.0). The Nitro server reads HOST and PORT."
+}

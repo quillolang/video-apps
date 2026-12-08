@@ -1,0 +1,12 @@
+{
+  "name": "Angular",
+  "version": "22.3.2",
+  "language": "TypeScript",
+  "starter": "npx @angular/cli@22.3.0 new angular --ssr --defaults --skip-git --package-manager npm --ai-config none",
+  "counter": "client",
+  "build": ["PATH=$ROOT/.cache/node26/bin:$PATH npm ci", "PATH=$ROOT/.cache/node26/bin:$PATH npm run build"],
+  "start": "node dist/angular/server/server.mjs",
+  "env": { "NODE_ENV": "production", "NG_ALLOWED_HOSTS": "127.0.0.1,localhost" },
+  "files": ["src/app/app.ts", "src/app/app.routes.ts", "src/app/home.ts", "src/app/counter-page.ts", "src/app/counter.ts"],
+  "notes": "Angular CLI 22.3.0, `ng new --ssr` with its defaults; the lock file has @angular/core 22.3.2 and @angular/ssr 22.3.0, Express 5.3.0. The CLI needs Node 24.15 or newer, so the build runs with Node 26 (.cache/node26); the built server runs on the machine's Node 24 like the other Node sides. Served by the starter's own src/server.ts (Express with AngularNodeAppEngine), `node dist/angular/server/server.mjs`; it reads PORT. One edit there: app.listen is given '127.0.0.1' (the starter listens on every interface). Angular's server answers 400 (\"Header host ... is not allowed\") to any host name it was not told about, 127.0.0.1 included; NG_ALLOWED_HOSTS in env names the allowed hosts, as a deployment would name its domain. The starter's app.routes.server.ts is kept: every route has RenderMode.Prerender, so both pages are made into HTML at build time and the server sends that HTML, then the browser hydrates it (provideClientHydration, the default). The text is in the HTML. Zoneless, as new projects are by default. Removed: the welcome template (app.html, 20 KB), app.css, app.spec.ts, favicon.ico and its link, .vscode. The counter is a standalone component with a signal, as the docs write it."
+}

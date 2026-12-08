@@ -1,0 +1,156 @@
+{
+ "side": "nuxt",
+ "name": "Nuxt",
+ "version": "4.7.1",
+ "language": "TypeScript",
+ "counterKind": "client",
+ "when": "2026-12-08T20:15:44.279Z",
+ "startMs": 109,
+ "idle": 75022336,
+ "idleProcesses": 1,
+ "helloShows": true,
+ "hello": {
+  "requests": 3,
+  "js": 189901,
+  "jsWire": 189901,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 153,
+  "html": 912,
+  "htmlWire": 912,
+  "css": 0,
+  "other": 0,
+  "all": 190813,
+  "allWire": 190813,
+  "files": [
+   [
+    "/_nuxt/Br9e4hjY.js",
+    281,
+    281
+   ],
+   [
+    "/_nuxt/C3J29PnC.js",
+    189620,
+    189620
+   ]
+  ],
+  "code": 190054,
+  "sockets": []
+ },
+ "helloTitle": "Hello",
+ "counterShows": true,
+ "counter": {
+  "requests": 3,
+  "js": 189958,
+  "jsWire": 189958,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 153,
+  "html": 919,
+  "htmlWire": 919,
+  "css": 0,
+  "other": 0,
+  "all": 190877,
+  "allWire": 190877,
+  "files": [
+   [
+    "/_nuxt/CFrNd2Fq.js",
+    338,
+    338
+   ],
+   [
+    "/_nuxt/C3J29PnC.js",
+    189620,
+    189620
+   ]
+  ],
+  "code": 190111,
+  "sockets": []
+ },
+ "counterWorks": true,
+ "threeClicksMs": 92,
+ "counterAfter": {
+  "requests": 3,
+  "js": 189958,
+  "jsWire": 189958,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 153,
+  "html": 919,
+  "htmlWire": 919,
+  "css": 0,
+  "other": 0,
+  "all": 190877,
+  "allWire": 190877,
+  "files": [
+   [
+    "/_nuxt/CFrNd2Fq.js",
+    338,
+    338
+   ],
+   [
+    "/_nuxt/C3J29PnC.js",
+    189620,
+    189620
+   ]
+  ],
+  "code": 190111,
+  "sockets": []
+ },
+ "clickRequests": [],
+ "clickFrames": 0,
+ "nojs": {
+  "hello": true,
+  "counterShows": true,
+  "button": true,
+  "counterWorks": false,
+  "text": "Counter Count: 0 +1"
+ },
+ "afterBrowser": 77398016,
+ "load": {
+  "rounds": [
+   {
+    "rps": 9297.17,
+    "requests": 93489,
+    "bad": 0,
+    "errs": "",
+    "latency": "7.07ms",
+    "cpuSeconds": 14.2,
+    "cores": 1.41,
+    "cpuMsPer1000": 151.9,
+    "peak": 605667328,
+    "load": 7.91015625
+   },
+   {
+    "rps": 7805.81,
+    "requests": 78720,
+    "bad": 0,
+    "errs": "",
+    "latency": "10.78ms",
+    "cpuSeconds": 13.22,
+    "cores": 1.31,
+    "cpuMsPer1000": 167.9,
+    "peak": 605667328,
+    "load": 10.05029296875
+   },
+   {
+    "rps": 8039.83,
+    "requests": 81030,
+    "bad": 0,
+    "errs": "",
+    "latency": "8.44ms",
+    "cpuSeconds": 13.99,
+    "cores": 1.39,
+    "cpuMsPer1000": 172.7,
+    "peak": 397885440,
+    "load": 9.1259765625
+   }
+  ],
+  "rps": 8039.83,
+  "cores": 1.39,
+  "cpuMsPer1000": 167.9,
+  "peak": 605667328,
+  "bad": 0,
+  "processes": 1
+ }
+}

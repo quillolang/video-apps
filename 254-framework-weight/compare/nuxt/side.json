@@ -1,0 +1,12 @@
+{
+  "name": "Nuxt",
+  "version": "4.7.1",
+  "language": "TypeScript",
+  "starter": "npx create-nuxt@4.1.1 nuxt --template=minimal --packageManager=npm --no-gitInit --modules=",
+  "counter": "client",
+  "build": ["npm ci", "npm run build"],
+  "start": "node .output/server/index.mjs",
+  "env": { "NODE_ENV": "production", "HOST": "127.0.0.1" },
+  "files": ["app/app.vue", "app/pages/index.vue", "app/pages/counter.vue"],
+  "notes": "Nuxt 4.7.1 with Vue 3.5.47 and Nitro (nitropack) 2.14.0. Server-rendered by Nitro's node-server preset (the default) and hydrated: both pages' text is in the HTML. Removed from the minimal starter: the NuxtWelcome page (app.vue keeps the starter's <NuxtRouteAnnouncer /> and has <NuxtPage /> in place of <NuxtWelcome />), favicon.ico, robots.txt, README. nuxt.config.ts is the starter's, unchanged (devtools: enabled only acts in dev). The counter is a ref in the page. Each page has one root <div>, as Nuxt's docs ask of pages. The Nitro server reads HOST and PORT (or NITRO_HOST, NITRO_PORT)."
+}

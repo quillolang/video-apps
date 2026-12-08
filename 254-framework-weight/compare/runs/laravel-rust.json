@@ -1,0 +1,186 @@
+{
+ "side": "laravel-rust",
+ "name": "Laravel for Rust",
+ "version": "0.2.0",
+ "language": "Rust",
+ "counterKind": "client",
+ "when": "2026-12-08T20:10:54.780Z",
+ "startMs": 68,
+ "idle": 28540928,
+ "idleProcesses": 1,
+ "helloShows": true,
+ "hello": {
+  "requests": 5,
+  "js": 346194,
+  "jsWire": 346194,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 873,
+  "htmlWire": 873,
+  "css": 0,
+  "other": 0,
+  "all": 347067,
+  "allWire": 347067,
+  "files": [
+   [
+    "/build/assets/rolldown-runtime-WkwZ5CU-.js",
+    599,
+    599
+   ],
+   [
+    "/build/assets/jsx-runtime-BZi9cxqW.js",
+    435,
+    435
+   ],
+   [
+    "/build/assets/Hello-3TFPWjWt.js",
+    227,
+    227
+   ],
+   [
+    "/build/assets/app-DzqTpxU_.js",
+    344933,
+    344933
+   ]
+  ],
+  "code": 346194,
+  "sockets": []
+ },
+ "helloTitle": "Hello",
+ "counterShows": true,
+ "counter": {
+  "requests": 5,
+  "js": 346354,
+  "jsWire": 346354,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 888,
+  "htmlWire": 888,
+  "css": 0,
+  "other": 0,
+  "all": 347242,
+  "allWire": 347242,
+  "files": [
+   [
+    "/build/assets/Counter-BV4Bo8WA.js",
+    387,
+    387
+   ],
+   [
+    "/build/assets/rolldown-runtime-WkwZ5CU-.js",
+    599,
+    599
+   ],
+   [
+    "/build/assets/jsx-runtime-BZi9cxqW.js",
+    435,
+    435
+   ],
+   [
+    "/build/assets/app-DzqTpxU_.js",
+    344933,
+    344933
+   ]
+  ],
+  "code": 346354,
+  "sockets": []
+ },
+ "counterWorks": true,
+ "threeClicksMs": 91,
+ "counterAfter": {
+  "requests": 5,
+  "js": 346354,
+  "jsWire": 346354,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 888,
+  "htmlWire": 888,
+  "css": 0,
+  "other": 0,
+  "all": 347242,
+  "allWire": 347242,
+  "files": [
+   [
+    "/build/assets/Counter-BV4Bo8WA.js",
+    387,
+    387
+   ],
+   [
+    "/build/assets/rolldown-runtime-WkwZ5CU-.js",
+    599,
+    599
+   ],
+   [
+    "/build/assets/jsx-runtime-BZi9cxqW.js",
+    435,
+    435
+   ],
+   [
+    "/build/assets/app-DzqTpxU_.js",
+    344933,
+    344933
+   ]
+  ],
+  "code": 346354,
+  "sockets": []
+ },
+ "clickRequests": [],
+ "clickFrames": 0,
+ "nojs": {
+  "hello": false,
+  "counterShows": false,
+  "button": false,
+  "counterWorks": false,
+  "text": ""
+ },
+ "afterBrowser": 22904832,
+ "load": {
+  "rounds": [
+   {
+    "rps": 1891.56,
+    "requests": 19014,
+    "bad": 0,
+    "errs": "",
+    "latency": "89.46ms",
+    "cpuSeconds": 5.33,
+    "cores": 0.53,
+    "cpuMsPer1000": 280.3,
+    "peak": 46612480,
+    "load": 27.96142578125
+   },
+   {
+    "rps": 1998.03,
+    "requests": 20065,
+    "bad": 0,
+    "errs": "",
+    "latency": "91.48ms",
+    "cpuSeconds": 5.58,
+    "cores": 0.56,
+    "cpuMsPer1000": 278.1,
+    "peak": 48971776,
+    "load": 24.197265625
+   },
+   {
+    "rps": 1998.66,
+    "requests": 20081,
+    "bad": 0,
+    "errs": "",
+    "latency": "98.25ms",
+    "cpuSeconds": 5.83,
+    "cores": 0.58,
+    "cpuMsPer1000": 290.3,
+    "peak": 51396608,
+    "load": 21.09814453125
+   }
+  ],
+  "rps": 1998.03,
+  "cores": 0.56,
+  "cpuMsPer1000": 280.3,
+  "peak": 51396608,
+  "bad": 0,
+  "processes": 1
+ }
+}

@@ -1,0 +1,9 @@
+[package]
+name = "app"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+warp = { version = "0.4.4", features = ["server"] }
+tokio = { version = "1.54", features = ["rt-multi-thread", "macros"] }
+serde = { version = "1", features = ["derive"] }

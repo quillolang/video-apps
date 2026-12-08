@@ -1,0 +1,141 @@
+{
+ "side": "angular",
+ "name": "Angular",
+ "version": "22.3.2",
+ "language": "TypeScript",
+ "counterKind": "client",
+ "when": "2026-12-08T20:01:22.499Z",
+ "startMs": 112,
+ "idle": 74055680,
+ "idleProcesses": 1,
+ "helloShows": true,
+ "hello": {
+  "requests": 3,
+  "js": 235419,
+  "jsWire": 235419,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 163,
+  "html": 922,
+  "htmlWire": 922,
+  "css": 0,
+  "other": 0,
+  "all": 236341,
+  "allWire": 236341,
+  "files": [
+   [
+    "/main-PLXYJBQE.js",
+    235419,
+    235419
+   ]
+  ],
+  "code": 235582,
+  "sockets": []
+ },
+ "helloTitle": "Hello",
+ "counterShows": true,
+ "counter": {
+  "requests": 3,
+  "js": 235419,
+  "jsWire": 235419,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 700,
+  "html": 1629,
+  "htmlWire": 1629,
+  "css": 0,
+  "other": 0,
+  "all": 237048,
+  "allWire": 237048,
+  "files": [
+   [
+    "/main-PLXYJBQE.js",
+    235419,
+    235419
+   ]
+  ],
+  "code": 236119,
+  "sockets": []
+ },
+ "counterWorks": true,
+ "threeClicksMs": 165,
+ "counterAfter": {
+  "requests": 3,
+  "js": 235419,
+  "jsWire": 235419,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 700,
+  "html": 1629,
+  "htmlWire": 1629,
+  "css": 0,
+  "other": 0,
+  "all": 237048,
+  "allWire": 237048,
+  "files": [
+   [
+    "/main-PLXYJBQE.js",
+    235419,
+    235419
+   ]
+  ],
+  "code": 236119,
+  "sockets": []
+ },
+ "clickRequests": [],
+ "clickFrames": 0,
+ "nojs": {
+  "hello": true,
+  "counterShows": true,
+  "button": true,
+  "counterWorks": false,
+  "text": "Counter Count: 0 +1"
+ },
+ "afterBrowser": 65421312,
+ "load": {
+  "rounds": [
+   {
+    "rps": 26128.67,
+    "requests": 263980,
+    "bad": 0,
+    "errs": "",
+    "latency": "2.84ms",
+    "cpuSeconds": 11.67,
+    "cores": 1.15,
+    "cpuMsPer1000": 44.2,
+    "peak": 515145728,
+    "load": 6.28125
+   },
+   {
+    "rps": 24541.07,
+    "requests": 248011,
+    "bad": 0,
+    "errs": "",
+    "latency": "3.39ms",
+    "cpuSeconds": 11.41,
+    "cores": 1.13,
+    "cpuMsPer1000": 46,
+    "peak": 670400512,
+    "load": 5.7763671875
+   },
+   {
+    "rps": 25383.61,
+    "requests": 256439,
+    "bad": 0,
+    "errs": "",
+    "latency": "4.33ms",
+    "cpuSeconds": 11.83,
+    "cores": 1.17,
+    "cpuMsPer1000": 46.1,
+    "peak": 950779904,
+    "load": 5.42919921875
+   }
+  ],
+  "rps": 25383.61,
+  "cores": 1.15,
+  "cpuMsPer1000": 46,
+  "peak": 950779904,
+  "bad": 0,
+  "processes": 1
+ }
+}

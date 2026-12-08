@@ -1,0 +1,15 @@
+async fn hello() -> Html<&'static str> {
+    Html(HELLO)
+}
+
+async fn counter() -> Html<String> {
+    Html(page(0))
+}
+
+async fn add(Form(c): Form<Count>) -> Html<String> {
+    Html(page(c.count + 1))
+}
+
+#[tokio::main]
+async fn main() {
+    let app = Router::new().route("/", get(hello)).route("/counter", get(counter).post(add));

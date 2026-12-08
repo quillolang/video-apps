@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block title %}Counter{% endblock title %}
+
+{% block content %}
+<h1>Counter</h1>
+<p>Count: {{ count }}</p>
+<form method="post" action="/counter"><input type="hidden" name="count" value="{{ count }}"><button>+1</button></form>
+{% endblock content %}

@@ -1,0 +1,17 @@
+{
+  "name": "Poem",
+  "version": "3.1.12",
+  "language": "Rust",
+  "starter": "cargo new, then the framework's README hello-world (no project generator)",
+  "counter": "form",
+  "build": [
+    "CARGO_TARGET_DIR=$BUILD cargo build --release"
+  ],
+  "start": "$BUILD/release/app",
+  "env": {},
+  "files": [
+    "src/main.rs",
+    "Cargo.toml"
+  ],
+  "notes": "tokio multi-thread runtime with default workers, as Poem's README example has it. Dependencies: poem, tokio, serde (for the form). HTML is written with format!, no template crate; the only value put into it is the parsed integer. No hand-written JavaScript."
+}

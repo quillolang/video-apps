@@ -1,0 +1,23 @@
+{
+  "name": "Qwik",
+  "version": "1.20.5",
+  "language": "TypeScript",
+  "starter": "npx create-qwik@1.20.5 empty qwik --installDeps && npm run qwik -- add express --skipConfirmation=true",
+  "counter": "client",
+  "build": [
+    "npm ci",
+    "npm run build"
+  ],
+  "start": "node server/entry.express",
+  "env": {
+    "NODE_ENV": "production"
+  },
+  "files": [
+    "src/routes/index.tsx",
+    "src/routes/counter/index.tsx",
+    "src/root.tsx",
+    "src/components/router-head/router-head.tsx",
+    "vite.config.ts"
+  ],
+  "notes": "Qwik 1.20.5 with Qwik City 1.20.5 (the stable line; Qwik 2.0, @qwik.dev/core, is still a release candidate), Vite 7.3.7, served by Express 4.22.0 through the adapter `qwik add express` writes, as Qwik's Node deployment docs describe. Server-rendered and resumable: both pages' text is in the HTML, and Qwik loads the click handler's code only when it is needed, so the counter page starts with little JavaScript. Removed from the 'empty' starter: the welcome text and meta description, favicon.svg and its <link>, manifest.json and its <link>, robots.txt, README, .vscode. router-head.tsx (title, canonical link, viewport) and the empty global.css are the starter's. One edit to the generated src/entry.express.tsx: app.listen(PORT) listens on every interface, so it is now app.listen(Number(PORT), \"127.0.0.1\"). One edit to vite.config.ts: qwikCity({ trailingSlash: false }), because Qwik City's default answers /counter with a 301 to /counter/ and the contract asks /counter for a 200. The adapter leaves gzip (compression) commented out, as generated. The counter is a useSignal in the route. `npm run build` also type-checks and lints."
+}

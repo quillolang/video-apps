@@ -1,0 +1,276 @@
+{
+ "side": "sveltekit",
+ "name": "SvelteKit",
+ "version": "3.5.2",
+ "language": "TypeScript",
+ "counterKind": "client",
+ "when": "2026-12-08T20:25:19.158Z",
+ "startMs": 67,
+ "idle": 52248576,
+ "idleProcesses": 1,
+ "helloShows": true,
+ "hello": {
+  "requests": 11,
+  "js": 84601,
+  "jsWire": 29958,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 532,
+  "html": 1766,
+  "htmlWire": 1766,
+  "css": 0,
+  "other": 0,
+  "all": 86367,
+  "allWire": 31724,
+  "files": [
+   [
+    "/_app/immutable/entry/start.Dx78-t2C.js",
+    522,
+    304
+   ],
+   [
+    "/_app/immutable/chunks/eLqsRZVe.js",
+    4439,
+    1779
+   ],
+   [
+    "/_app/immutable/chunks/DUTjbZNf.js",
+    1732,
+    765
+   ],
+   [
+    "/_app/immutable/entry/payload.DSmR2FwN.js",
+    65,
+    60
+   ],
+   [
+    "/_app/immutable/chunks/BGNZ_jiZ.js",
+    37555,
+    12579
+   ],
+   [
+    "/_app/immutable/chunks/CiFNw0ht.js",
+    38388,
+    13462
+   ],
+   [
+    "/_app/immutable/entry/app.DfrtMWMV.js",
+    1186,
+    523
+   ],
+   [
+    "/_app/immutable/nodes/0.DqBU210_.js",
+    146,
+    118
+   ],
+   [
+    "/_app/immutable/nodes/2.D9XLCsnT.js",
+    246,
+    167
+   ],
+   [
+    "/_app/immutable/nodes/1.Bt-Jxf0v.js",
+    322,
+    201
+   ]
+  ],
+  "code": 85133,
+  "sockets": []
+ },
+ "helloTitle": "Hello",
+ "counterShows": true,
+ "counter": {
+  "requests": 11,
+  "js": 84771,
+  "jsWire": 30051,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 532,
+  "html": 1767,
+  "htmlWire": 1767,
+  "css": 0,
+  "other": 0,
+  "all": 86538,
+  "allWire": 31818,
+  "files": [
+   [
+    "/_app/immutable/entry/start.Dx78-t2C.js",
+    522,
+    304
+   ],
+   [
+    "/_app/immutable/chunks/DUTjbZNf.js",
+    1732,
+    765
+   ],
+   [
+    "/_app/immutable/entry/payload.DSmR2FwN.js",
+    65,
+    60
+   ],
+   [
+    "/_app/immutable/chunks/eLqsRZVe.js",
+    4439,
+    1779
+   ],
+   [
+    "/_app/immutable/entry/app.DfrtMWMV.js",
+    1186,
+    523
+   ],
+   [
+    "/_app/immutable/chunks/BGNZ_jiZ.js",
+    37555,
+    12579
+   ],
+   [
+    "/_app/immutable/chunks/CiFNw0ht.js",
+    38388,
+    13462
+   ],
+   [
+    "/_app/immutable/nodes/0.DqBU210_.js",
+    146,
+    118
+   ],
+   [
+    "/_app/immutable/nodes/3.OekJNus5.js",
+    416,
+    260
+   ],
+   [
+    "/_app/immutable/nodes/1.Bt-Jxf0v.js",
+    322,
+    201
+   ]
+  ],
+  "code": 85303,
+  "sockets": []
+ },
+ "counterWorks": true,
+ "threeClicksMs": 104,
+ "counterAfter": {
+  "requests": 11,
+  "js": 84771,
+  "jsWire": 30051,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 532,
+  "html": 1767,
+  "htmlWire": 1767,
+  "css": 0,
+  "other": 0,
+  "all": 86538,
+  "allWire": 31818,
+  "files": [
+   [
+    "/_app/immutable/entry/start.Dx78-t2C.js",
+    522,
+    304
+   ],
+   [
+    "/_app/immutable/chunks/DUTjbZNf.js",
+    1732,
+    765
+   ],
+   [
+    "/_app/immutable/entry/payload.DSmR2FwN.js",
+    65,
+    60
+   ],
+   [
+    "/_app/immutable/chunks/eLqsRZVe.js",
+    4439,
+    1779
+   ],
+   [
+    "/_app/immutable/entry/app.DfrtMWMV.js",
+    1186,
+    523
+   ],
+   [
+    "/_app/immutable/chunks/BGNZ_jiZ.js",
+    37555,
+    12579
+   ],
+   [
+    "/_app/immutable/chunks/CiFNw0ht.js",
+    38388,
+    13462
+   ],
+   [
+    "/_app/immutable/nodes/0.DqBU210_.js",
+    146,
+    118
+   ],
+   [
+    "/_app/immutable/nodes/3.OekJNus5.js",
+    416,
+    260
+   ],
+   [
+    "/_app/immutable/nodes/1.Bt-Jxf0v.js",
+    322,
+    201
+   ]
+  ],
+  "code": 85303,
+  "sockets": []
+ },
+ "clickRequests": [],
+ "clickFrames": 0,
+ "nojs": {
+  "hello": true,
+  "counterShows": true,
+  "button": true,
+  "counterWorks": false,
+  "text": "Counter Count: 0 +1"
+ },
+ "afterBrowser": 57622528,
+ "load": {
+  "rounds": [
+   {
+    "rps": 33050.46,
+    "requests": 333858,
+    "bad": 0,
+    "errs": "",
+    "latency": "2.19ms",
+    "cpuSeconds": 10.76,
+    "cores": 1.06,
+    "cpuMsPer1000": 32.2,
+    "peak": 711442432,
+    "load": 4.08837890625
+   },
+   {
+    "rps": 32482.62,
+    "requests": 328393,
+    "bad": 0,
+    "errs": "",
+    "latency": "2.75ms",
+    "cpuSeconds": 10.96,
+    "cores": 1.08,
+    "cpuMsPer1000": 33.4,
+    "peak": 897630208,
+    "load": 4.29541015625
+   },
+   {
+    "rps": 32886.79,
+    "requests": 332230,
+    "bad": 0,
+    "errs": "",
+    "latency": "1.96ms",
+    "cpuSeconds": 10.55,
+    "cores": 1.04,
+    "cpuMsPer1000": 31.8,
+    "peak": 907870208,
+    "load": 4.32958984375
+   }
+  ],
+  "rps": 32886.79,
+  "cores": 1.06,
+  "cpuMsPer1000": 32.2,
+  "peak": 907870208,
+  "bad": 0,
+  "processes": 1
+ }
+}

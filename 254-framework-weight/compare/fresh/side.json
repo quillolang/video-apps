@@ -1,0 +1,12 @@
+{
+  "name": "Fresh",
+  "version": "2.3.3",
+  "language": "TypeScript",
+  "starter": "deno run -Ar jsr:@fresh/init@2.3.3 fresh",
+  "counter": "client",
+  "build": ["deno install", "deno task build"],
+  "start": "deno serve -A --host 127.0.0.1 --port $PORT _fresh/server.js",
+  "env": {},
+  "files": ["routes/_app.tsx", "routes/index.tsx", "routes/counter.tsx", "islands/Counter.tsx", "main.ts"],
+  "notes": "Fresh 2.3.3 (@fresh/core, with @fresh/plugin-vite 1.1.2 and Vite 7.3.8, the starter's default) on Deno 2.9.8; Preact 10.29.8 and @preact/signals 2.11.4. Served as the starter's `deno task start` does, `deno serve -A _fresh/server.js`, with --host and --port added. Both pages are rendered on the server at each request; the text is in the HTML. The counter is an island (islands/Counter.tsx) with useSignal, so only /counter loads JavaScript: / sends none. Each page sets its title with <Head> from fresh/runtime, as the starter's home page does; routes/_app.tsx is the starter's, unchanged. Removed: the welcome page, the Button component, assets/styles.css and its import in client.ts, static/ (logo and favicon), the sample API route, and the sample middlewares and /api2 route in main.ts. The build's update check prints 'Update check failed: fetch failed' and goes on."
+}

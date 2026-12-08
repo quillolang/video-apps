@@ -1,0 +1,145 @@
+{
+ "side": "quillo",
+ "name": "Quillo",
+ "version": "0.8.27",
+ "language": "Quillo",
+ "counterKind": "client",
+ "when": "2026-12-08T20:18:05.610Z",
+ "startMs": 88,
+ "idle": 20070400,
+ "idleProcesses": 1,
+ "helloShows": true,
+ "hello": {
+  "requests": 1,
+  "js": 0,
+  "jsWire": 0,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 158,
+  "htmlWire": 158,
+  "css": 0,
+  "other": 0,
+  "all": 158,
+  "allWire": 158,
+  "files": [],
+  "code": 0,
+  "sockets": []
+ },
+ "helloTitle": "Hello",
+ "counterShows": true,
+ "counter": {
+  "requests": 3,
+  "js": 22348,
+  "jsWire": 8631,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 3624,
+  "html": 3989,
+  "htmlWire": 1839,
+  "css": 0,
+  "other": 0,
+  "all": 26337,
+  "allWire": 10470,
+  "files": [
+   [
+    "/_quillo/b/ecfb69c14f360c96.js",
+    1122,
+    593
+   ],
+   [
+    "/_quillo/r/45287a4fe6d292db.js",
+    21226,
+    8038
+   ]
+  ],
+  "code": 25972,
+  "sockets": []
+ },
+ "counterWorks": true,
+ "threeClicksMs": 104,
+ "counterAfter": {
+  "requests": 3,
+  "js": 22348,
+  "jsWire": 8631,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 3624,
+  "html": 3989,
+  "htmlWire": 1839,
+  "css": 0,
+  "other": 0,
+  "all": 26337,
+  "allWire": 10470,
+  "files": [
+   [
+    "/_quillo/b/ecfb69c14f360c96.js",
+    1122,
+    593
+   ],
+   [
+    "/_quillo/r/45287a4fe6d292db.js",
+    21226,
+    8038
+   ]
+  ],
+  "code": 25972,
+  "sockets": []
+ },
+ "clickRequests": [],
+ "clickFrames": 0,
+ "nojs": {
+  "hello": true,
+  "counterShows": true,
+  "button": true,
+  "counterWorks": false,
+  "text": "Counter Count: 0 +1"
+ },
+ "afterBrowser": 17334272,
+ "load": {
+  "rounds": [
+   {
+    "rps": 192549.24,
+    "requests": 1945608,
+    "bad": 0,
+    "errs": "",
+    "latency": "423.30us",
+    "cpuSeconds": 9.64,
+    "cores": 0.95,
+    "cpuMsPer1000": 5,
+    "peak": 17448960,
+    "load": 7.17822265625
+   },
+   {
+    "rps": 196159.23,
+    "requests": 1981323,
+    "bad": 0,
+    "errs": "",
+    "latency": "333.96us",
+    "cpuSeconds": 9.95,
+    "cores": 0.98,
+    "cpuMsPer1000": 5,
+    "peak": 16367616,
+    "load": 6.60888671875
+   },
+   {
+    "rps": 210098.97,
+    "requests": 2121916,
+    "bad": 0,
+    "errs": "",
+    "latency": "301.81us",
+    "cpuSeconds": 10.05,
+    "cores": 0.99,
+    "cpuMsPer1000": 4.7,
+    "peak": 16367616,
+    "load": 6.12744140625
+   }
+  ],
+  "rps": 196159.23,
+  "cores": 0.98,
+  "cpuMsPer1000": 5,
+  "peak": 17448960,
+  "bad": 0,
+  "processes": 1
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Actix Web",
+  "version": "4.22.0",
+  "language": "Rust",
+  "starter": "cargo new, then the framework's README hello-world (no project generator)",
+  "counter": "form",
+  "build": [
+    "CARGO_TARGET_DIR=$BUILD cargo build --release"
+  ],
+  "start": "$BUILD/release/app",
+  "env": {},
+  "files": [
+    "src/main.rs",
+    "Cargo.toml"
+  ],
+  "notes": "HttpServer with its default workers (one per CPU core, each a single-thread tokio runtime), as the README's example has it. Dependencies: actix-web, serde (for the form). HTML is written with format!, no template crate; the only value put into it is the parsed integer. No hand-written JavaScript."
+}

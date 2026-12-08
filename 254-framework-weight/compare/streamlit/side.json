@@ -1,0 +1,12 @@
+{
+  "name": "Streamlit",
+  "version": "1.68.0",
+  "language": "Python",
+  "starter": "none: Streamlit has no project generator; its docs start from one script (pip install streamlit, streamlit run app.py)",
+  "counter": "server",
+  "build": ["uv venv --clear -p 3.15 .venv", "uv pip install -p .venv/bin/python -r requirements.txt"],
+  "start": ".venv/bin/streamlit run app.py --server.address 127.0.0.1 --server.port $PORT --server.headless true",
+  "env": {},
+  "files": ["app.py", "pages/hello.py", "pages/counter.py"],
+  "notes": "Python 3.15.2. Two pages the multipage way of the current docs: st.Page + st.navigation in app.py (so Streamlit draws its sidebar with the two page links; that is its default for a multipage app). The counter is st.session_state with a button callback, as the docs write it; each click reruns the script on the server over Streamlit's WebSocket. streamlit run is the only server Streamlit has (no separate production mode); the flags only set the address (default 0.0.0.0), the port, and headless (no browser opened, no e-mail prompt). Usage statistics (browser.gatherUsageStats) are left at the default, on. The text is NOT in the HTML: every path answers the same 7.9 kB shell (200) and the browser draws the page. Tags as Streamlit makes them: st.title gives <h1 id=\"hello-world\"><span>Hello, world</span><span>(anchor link with an svg)</span></h1>, st.write gives a plain <p>This page is plain text.</p> / <p>Count: 0</p> inside its markdown container, st.button a <button kind=\"secondary\"> with the text in nested divs. The browser tab title is the page's title (Hello, Counter). Checked in Chromium: Count: 0, then Count: 2 after two clicks."
+}

@@ -1,0 +1,187 @@
+{
+ "side": "blazor",
+ "name": "Blazor",
+ "version": "11.0.0",
+ "language": "C#",
+ "counterKind": "server",
+ "when": "2026-12-08T20:03:43.922Z",
+ "startMs": 486,
+ "idle": 126500864,
+ "idleProcesses": 1,
+ "helloShows": true,
+ "hello": {
+  "requests": 6,
+  "js": 250999,
+  "jsWire": 58262,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 3935,
+  "htmlWire": 3947,
+  "css": 7198,
+  "other": 0,
+  "all": 262132,
+  "allWire": 64365,
+  "files": [
+   [
+    "/Components/Layout/ReconnectModal.cyz5k529gx.razor.js",
+    2385,
+    579
+   ],
+   [
+    "/Components/Layout/ReconnectModal.cyz5k529gx.razor.js",
+    2385,
+    -336
+   ],
+   [
+    "/_framework/blazor.web.yrew3uaoal.js",
+    246229,
+    58019
+   ]
+  ],
+  "code": 250999,
+  "sockets": []
+ },
+ "helloTitle": "Hello",
+ "counterShows": true,
+ "counter": {
+  "requests": 8,
+  "js": 250999,
+  "jsWire": 58262,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 4955,
+  "htmlWire": 4968,
+  "css": 7198,
+  "other": 318,
+  "all": 263470,
+  "allWire": 65714,
+  "files": [
+   [
+    "/Components/Layout/ReconnectModal.cyz5k529gx.razor.js",
+    2385,
+    -336
+   ],
+   [
+    "/Components/Layout/ReconnectModal.cyz5k529gx.razor.js",
+    2385,
+    579
+   ],
+   [
+    "/_framework/blazor.web.yrew3uaoal.js",
+    246229,
+    58019
+   ]
+  ],
+  "code": 250999,
+  "sockets": [
+   {
+    "url": "/_blazor?id=1N88cM40WAGCB2keKjoJqg",
+    "sent": 5,
+    "received": 6,
+    "sentBytes": 2488,
+    "receivedBytes": 999
+   }
+  ]
+ },
+ "counterWorks": true,
+ "threeClicksMs": 163,
+ "counterAfter": {
+  "requests": 8,
+  "js": 250999,
+  "jsWire": 58262,
+  "wasm": 0,
+  "wasmWire": 0,
+  "inlineJs": 0,
+  "html": 4955,
+  "htmlWire": 4968,
+  "css": 7198,
+  "other": 318,
+  "all": 263470,
+  "allWire": 65714,
+  "files": [
+   [
+    "/Components/Layout/ReconnectModal.cyz5k529gx.razor.js",
+    2385,
+    -336
+   ],
+   [
+    "/Components/Layout/ReconnectModal.cyz5k529gx.razor.js",
+    2385,
+    579
+   ],
+   [
+    "/_framework/blazor.web.yrew3uaoal.js",
+    246229,
+    58019
+   ]
+  ],
+  "code": 250999,
+  "sockets": [
+   {
+    "url": "/_blazor?id=1N88cM40WAGCB2keKjoJqg",
+    "sent": 11,
+    "received": 12,
+    "sentBytes": 3664,
+    "receivedBytes": 1581
+   }
+  ]
+ },
+ "clickRequests": [],
+ "clickFrames": 6,
+ "nojs": {
+  "hello": true,
+  "counterShows": true,
+  "button": true,
+  "counterWorks": false,
+  "text": "Counter Count: 0 +1"
+ },
+ "afterBrowser": 108920832,
+ "load": {
+  "rounds": [
+   {
+    "rps": 85956.97,
+    "requests": 868647,
+    "bad": 0,
+    "errs": "",
+    "latency": "1.12ms",
+    "cpuSeconds": 74.3,
+    "cores": 7.35,
+    "cpuMsPer1000": 85.5,
+    "peak": 208224256,
+    "load": 10.8203125
+   },
+   {
+    "rps": 85788.74,
+    "requests": 859537,
+    "bad": 0,
+    "errs": "",
+    "latency": "1.35ms",
+    "cpuSeconds": 73.35,
+    "cores": 7.32,
+    "cpuMsPer1000": 85.3,
+    "peak": 226476032,
+    "load": 11.548828125
+   },
+   {
+    "rps": 85138.69,
+    "requests": 852408,
+    "bad": 0,
+    "errs": "",
+    "latency": "1.19ms",
+    "cpuSeconds": 73.31,
+    "cores": 7.32,
+    "cpuMsPer1000": 86,
+    "peak": 217088000,
+    "load": 12.31884765625
+   }
+  ],
+  "rps": 85788.74,
+  "cores": 7.32,
+  "cpuMsPer1000": 85.5,
+  "peak": 226476032,
+  "bad": 0,
+  "processes": 1
+ }
+}

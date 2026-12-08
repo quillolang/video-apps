@@ -1,0 +1,12 @@
+{
+  "name": "Reflex",
+  "version": "0.11.0",
+  "language": "Python",
+  "starter": "reflex init --name pages --template blank --no-agents",
+  "counter": "server",
+  "build": ["uv venv --clear -p 3.15 .venv", "uv pip install -p .venv/bin/python -r requirements.txt", ".venv/bin/reflex init --no-agents"],
+  "start": ".venv/bin/reflex run --env prod --single-port --frontend-port $PORT --backend-port $PORT --backend-host 127.0.0.1",
+  "env": { "REFLEX_TELEMETRY_ENABLED": "false" },
+  "files": ["pages/pages.py", "rxconfig.py"],
+  "notes": "Python 3.15.2. From the blank template: the welcome page and assets/favicon.ico taken out, TailwindV4Plugin taken out of rxconfig.py's plugins; SitemapPlugin and RadixThemesPlugin (Reflex's default component library and theme) stay as the template has them. The pages use rx.el.h1 / rx.el.p / rx.el.button so the tags are exactly <h1>, <p>, <button>; the count is an rx.State var changed by an @rx.event handler, as the docs' first counter: each click goes to the Python backend over Reflex's WebSocket. Production: reflex run --env prod, with --single-port so the granian backend also serves the built frontend (React Router, prerendered); the frontend production build runs at every start (about 10 s here, bun and node_modules in .web, made by reflex init), so the server answers only after that. Default workers (one granian worker process plus the parent). TRAP: /counter answers 307 to /counter/ (200); / answers 200. The text IS in the HTML (prerendered): <h1>Hello, world</h1>, <p>This page is plain text.</p>, <p>Count: <!-- -->0</p>, <button>+1</button>. The page also shows Reflex's 'Built with Reflex' badge, a default. Telemetry is switched off by the env variable only so that test runs are not reported; it changes nothing served. Checked in Chromium: Count: 0, then Count: 2 after two clicks."
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Axum",
+  "version": "0.8.9",
+  "language": "Rust",
+  "starter": "cargo new, then the framework's README hello-world (no project generator)",
+  "counter": "form",
+  "build": [
+    "CARGO_TARGET_DIR=$BUILD cargo build --release"
+  ],
+  "start": "$BUILD/release/app",
+  "env": {},
+  "files": [
+    "src/main.rs",
+    "Cargo.toml"
+  ],
+  "notes": "tokio 1.x, multi-thread runtime with its default worker threads (#[tokio::main]), as Axum's README hello-world has it. Dependencies: axum, tokio, serde (for the form). HTML is written with format!, no template crate; the only value put into it is the parsed integer. No hand-written JavaScript."
+}

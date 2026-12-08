@@ -1,0 +1,6783 @@
+{
+ "machine": "Apple M5, 10 cores, darwin 25.6.0",
+ "sides": {
+  "actix": {
+   "side": "actix",
+   "name": "Actix Web",
+   "version": "4.22.0",
+   "language": "Rust",
+   "counterKind": "form",
+   "when": "2026-12-08T20:00:36.974Z",
+   "startMs": 38,
+   "idle": 4472832,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 158,
+    "htmlWire": 158,
+    "css": 0,
+    "other": 0,
+    "all": 158,
+    "allWire": 158,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 247,
+    "htmlWire": 247,
+    "css": 0,
+    "other": 0,
+    "all": 247,
+    "allWire": 247,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 197,
+   "counterAfter": {
+    "requests": 4,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 988,
+    "htmlWire": 988,
+    "css": 0,
+    "other": 0,
+    "all": 988,
+    "allWire": 988,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "clickRequests": [
+    "200 html /counter 247",
+    "200 html /counter 247",
+    "200 html /counter 247"
+   ],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": true,
+    "text": "Counter Count: 1 +1"
+   },
+   "afterBrowser": 3850240,
+   "load": {
+    "rounds": [
+     {
+      "rps": 190535.57,
+      "requests": 1924446,
+      "bad": 0,
+      "errs": "",
+      "latency": "362.69us",
+      "cpuSeconds": 36.78,
+      "cores": 3.64,
+      "cpuMsPer1000": 19.1,
+      "peak": 5898240,
+      "load": 6.4638671875
+     },
+     {
+      "rps": 191420.59,
+      "requests": 1933964,
+      "bad": 0,
+      "errs": "",
+      "latency": "302.93us",
+      "cpuSeconds": 35.92,
+      "cores": 3.55,
+      "cpuMsPer1000": 18.6,
+      "peak": 5914624,
+      "load": 7.70849609375
+     },
+     {
+      "rps": 188286.02,
+      "requests": 1901672,
+      "bad": 0,
+      "errs": "",
+      "latency": "316.73us",
+      "cpuSeconds": 36.95,
+      "cores": 3.66,
+      "cpuMsPer1000": 19.4,
+      "peak": 5799936,
+      "load": 8.2138671875
+     }
+    ],
+    "rps": 190535.57,
+    "cores": 3.64,
+    "cpuMsPer1000": 19.1,
+    "peak": 5914624,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "angular": {
+   "side": "angular",
+   "name": "Angular",
+   "version": "22.3.2",
+   "language": "TypeScript",
+   "counterKind": "client",
+   "when": "2026-12-08T20:01:22.499Z",
+   "startMs": 112,
+   "idle": 74055680,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 3,
+    "js": 235419,
+    "jsWire": 235419,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 163,
+    "html": 922,
+    "htmlWire": 922,
+    "css": 0,
+    "other": 0,
+    "all": 236341,
+    "allWire": 236341,
+    "files": [
+     [
+      "/main-PLXYJBQE.js",
+      235419,
+      235419
+     ]
+    ],
+    "code": 235582,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 3,
+    "js": 235419,
+    "jsWire": 235419,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 700,
+    "html": 1629,
+    "htmlWire": 1629,
+    "css": 0,
+    "other": 0,
+    "all": 237048,
+    "allWire": 237048,
+    "files": [
+     [
+      "/main-PLXYJBQE.js",
+      235419,
+      235419
+     ]
+    ],
+    "code": 236119,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 165,
+   "counterAfter": {
+    "requests": 3,
+    "js": 235419,
+    "jsWire": 235419,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 700,
+    "html": 1629,
+    "htmlWire": 1629,
+    "css": 0,
+    "other": 0,
+    "all": 237048,
+    "allWire": 237048,
+    "files": [
+     [
+      "/main-PLXYJBQE.js",
+      235419,
+      235419
+     ]
+    ],
+    "code": 236119,
+    "sockets": []
+   },
+   "clickRequests": [],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": false,
+    "text": "Counter Count: 0 +1"
+   },
+   "afterBrowser": 65421312,
+   "load": {
+    "rounds": [
+     {
+      "rps": 26128.67,
+      "requests": 263980,
+      "bad": 0,
+      "errs": "",
+      "latency": "2.84ms",
+      "cpuSeconds": 11.67,
+      "cores": 1.15,
+      "cpuMsPer1000": 44.2,
+      "peak": 515145728,
+      "load": 6.28125
+     },
+     {
+      "rps": 24541.07,
+      "requests": 248011,
+      "bad": 0,
+      "errs": "",
+      "latency": "3.39ms",
+      "cpuSeconds": 11.41,
+      "cores": 1.13,
+      "cpuMsPer1000": 46,
+      "peak": 670400512,
+      "load": 5.7763671875
+     },
+     {
+      "rps": 25383.61,
+      "requests": 256439,
+      "bad": 0,
+      "errs": "",
+      "latency": "4.33ms",
+      "cpuSeconds": 11.83,
+      "cores": 1.17,
+      "cpuMsPer1000": 46.1,
+      "peak": 950779904,
+      "load": 5.42919921875
+     }
+    ],
+    "rps": 25383.61,
+    "cores": 1.15,
+    "cpuMsPer1000": 46,
+    "peak": 950779904,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "astro": {
+   "side": "astro",
+   "name": "Astro",
+   "version": "7.4.14",
+   "language": "TypeScript",
+   "counterKind": "client",
+   "when": "2026-12-08T20:02:10.657Z",
+   "startMs": 144,
+   "idle": 80134144,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 256,
+    "htmlWire": 256,
+    "css": 0,
+    "other": 0,
+    "all": 256,
+    "allWire": 256,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 149,
+    "html": 467,
+    "htmlWire": 467,
+    "css": 0,
+    "other": 0,
+    "all": 467,
+    "allWire": 467,
+    "files": [],
+    "code": 149,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 107,
+   "counterAfter": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 149,
+    "html": 467,
+    "htmlWire": 467,
+    "css": 0,
+    "other": 0,
+    "all": 467,
+    "allWire": 467,
+    "files": [],
+    "code": 149,
+    "sockets": []
+   },
+   "clickRequests": [],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": false,
+    "text": "Counter Count: 0 +1"
+   },
+   "afterBrowser": 80625664,
+   "load": {
+    "rounds": [
+     {
+      "rps": 37784.17,
+      "requests": 378262,
+      "bad": 0,
+      "errs": "",
+      "latency": "1.78ms",
+      "cpuSeconds": 24.35,
+      "cores": 2.43,
+      "cpuMsPer1000": 64.4,
+      "peak": 209092608,
+      "load": 5.10009765625
+     },
+     {
+      "rps": 34665.45,
+      "requests": 347388,
+      "bad": 0,
+      "errs": "",
+      "latency": "1.97ms",
+      "cpuSeconds": 24.51,
+      "cores": 2.44,
+      "cpuMsPer1000": 70.6,
+      "peak": 194560000,
+      "load": 5.244140625
+     },
+     {
+      "rps": 31228.03,
+      "requests": 315550,
+      "bad": 0,
+      "errs": "",
+      "latency": "2.21ms",
+      "cpuSeconds": 23.07,
+      "cores": 2.28,
+      "cpuMsPer1000": 73.1,
+      "peak": 176881664,
+      "load": 5.2060546875
+     }
+    ],
+    "rps": 34665.45,
+    "cores": 2.43,
+    "cpuMsPer1000": 70.6,
+    "peak": 209092608,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "axum": {
+   "side": "axum",
+   "name": "Axum",
+   "version": "0.8.9",
+   "language": "Rust",
+   "counterKind": "form",
+   "when": "2026-12-08T20:02:58.451Z",
+   "startMs": 32,
+   "idle": 1507328,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 158,
+    "htmlWire": 158,
+    "css": 0,
+    "other": 0,
+    "all": 158,
+    "allWire": 158,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 247,
+    "htmlWire": 247,
+    "css": 0,
+    "other": 0,
+    "all": 247,
+    "allWire": 247,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 159,
+   "counterAfter": {
+    "requests": 4,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 988,
+    "htmlWire": 988,
+    "css": 0,
+    "other": 0,
+    "all": 988,
+    "allWire": 988,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "clickRequests": [
+    "200 html /counter 247",
+    "200 html /counter 247",
+    "200 html /counter 247"
+   ],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": true,
+    "text": "Counter Count: 1 +1"
+   },
+   "afterBrowser": 2228224,
+   "load": {
+    "rounds": [
+     {
+      "rps": 159290.34,
+      "requests": 1607978,
+      "bad": 0,
+      "errs": "",
+      "latency": "3.11ms",
+      "cpuSeconds": 19.89,
+      "cores": 1.96,
+      "cpuMsPer1000": 12.4,
+      "peak": 5472256,
+      "load": 9.79296875
+     },
+     {
+      "rps": 168385.87,
+      "requests": 1693751,
+      "bad": 0,
+      "errs": "",
+      "latency": "2.50ms",
+      "cpuSeconds": 20.91,
+      "cores": 2.08,
+      "cpuMsPer1000": 12.3,
+      "peak": 5455872,
+      "load": 11.4482421875
+     },
+     {
+      "rps": 165560.45,
+      "requests": 1666583,
+      "bad": 0,
+      "errs": "",
+      "latency": "2.13ms",
+      "cpuSeconds": 21.08,
+      "cores": 2.09,
+      "cpuMsPer1000": 12.6,
+      "peak": 5423104,
+      "load": 12.775390625
+     }
+    ],
+    "rps": 165560.45,
+    "cores": 2.08,
+    "cpuMsPer1000": 12.4,
+    "peak": 5472256,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "blazor": {
+   "side": "blazor",
+   "name": "Blazor",
+   "version": "11.0.0",
+   "language": "C#",
+   "counterKind": "server",
+   "when": "2026-12-08T20:03:43.922Z",
+   "startMs": 486,
+   "idle": 126500864,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 6,
+    "js": 250999,
+    "jsWire": 58262,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 3935,
+    "htmlWire": 3947,
+    "css": 7198,
+    "other": 0,
+    "all": 262132,
+    "allWire": 64365,
+    "files": [
+     [
+      "/Components/Layout/ReconnectModal.cyz5k529gx.razor.js",
+      2385,
+      579
+     ],
+     [
+      "/Components/Layout/ReconnectModal.cyz5k529gx.razor.js",
+      2385,
+      -336
+     ],
+     [
+      "/_framework/blazor.web.yrew3uaoal.js",
+      246229,
+      58019
+     ]
+    ],
+    "code": 250999,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 8,
+    "js": 250999,
+    "jsWire": 58262,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 4955,
+    "htmlWire": 4968,
+    "css": 7198,
+    "other": 318,
+    "all": 263470,
+    "allWire": 65714,
+    "files": [
+     [
+      "/Components/Layout/ReconnectModal.cyz5k529gx.razor.js",
+      2385,
+      -336
+     ],
+     [
+      "/Components/Layout/ReconnectModal.cyz5k529gx.razor.js",
+      2385,
+      579
+     ],
+     [
+      "/_framework/blazor.web.yrew3uaoal.js",
+      246229,
+      58019
+     ]
+    ],
+    "code": 250999,
+    "sockets": [
+     {
+      "url": "/_blazor?id=1N88cM40WAGCB2keKjoJqg",
+      "sent": 5,
+      "received": 6,
+      "sentBytes": 2488,
+      "receivedBytes": 999
+     }
+    ]
+   },
+   "counterWorks": true,
+   "threeClicksMs": 163,
+   "counterAfter": {
+    "requests": 8,
+    "js": 250999,
+    "jsWire": 58262,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 4955,
+    "htmlWire": 4968,
+    "css": 7198,
+    "other": 318,
+    "all": 263470,
+    "allWire": 65714,
+    "files": [
+     [
+      "/Components/Layout/ReconnectModal.cyz5k529gx.razor.js",
+      2385,
+      -336
+     ],
+     [
+      "/Components/Layout/ReconnectModal.cyz5k529gx.razor.js",
+      2385,
+      579
+     ],
+     [
+      "/_framework/blazor.web.yrew3uaoal.js",
+      246229,
+      58019
+     ]
+    ],
+    "code": 250999,
+    "sockets": [
+     {
+      "url": "/_blazor?id=1N88cM40WAGCB2keKjoJqg",
+      "sent": 11,
+      "received": 12,
+      "sentBytes": 3664,
+      "receivedBytes": 1581
+     }
+    ]
+   },
+   "clickRequests": [],
+   "clickFrames": 6,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": false,
+    "text": "Counter Count: 0 +1"
+   },
+   "afterBrowser": 108920832,
+   "load": {
+    "rounds": [
+     {
+      "rps": 85956.97,
+      "requests": 868647,
+      "bad": 0,
+      "errs": "",
+      "latency": "1.12ms",
+      "cpuSeconds": 74.3,
+      "cores": 7.35,
+      "cpuMsPer1000": 85.5,
+      "peak": 208224256,
+      "load": 10.8203125
+     },
+     {
+      "rps": 85788.74,
+      "requests": 859537,
+      "bad": 0,
+      "errs": "",
+      "latency": "1.35ms",
+      "cpuSeconds": 73.35,
+      "cores": 7.32,
+      "cpuMsPer1000": 85.3,
+      "peak": 226476032,
+      "load": 11.548828125
+     },
+     {
+      "rps": 85138.69,
+      "requests": 852408,
+      "bad": 0,
+      "errs": "",
+      "latency": "1.19ms",
+      "cpuSeconds": 73.31,
+      "cores": 7.32,
+      "cpuMsPer1000": 86,
+      "peak": 217088000,
+      "load": 12.31884765625
+     }
+    ],
+    "rps": 85788.74,
+    "cores": 7.32,
+    "cpuMsPer1000": 85.5,
+    "peak": 226476032,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "datastar": {
+   "side": "datastar",
+   "name": "Datastar",
+   "version": "1.0.5",
+   "language": "Go",
+   "counterKind": "server",
+   "when": "2026-12-08T20:04:31.727Z",
+   "startMs": 56,
+   "idle": 11157504,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 169,
+    "htmlWire": 169,
+    "css": 0,
+    "other": 0,
+    "all": 169,
+    "allWire": 169,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 2,
+    "js": 35673,
+    "jsWire": 35673,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 320,
+    "htmlWire": 320,
+    "css": 0,
+    "other": 0,
+    "all": 35993,
+    "allWire": 35993,
+    "files": [
+     [
+      "/static/datastar.js",
+      35673,
+      35673
+     ]
+    ],
+    "code": 35673,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 173,
+   "counterAfter": {
+    "requests": 5,
+    "js": 35673,
+    "jsWire": 35673,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 320,
+    "htmlWire": 320,
+    "css": 0,
+    "other": 174,
+    "all": 36167,
+    "allWire": 36200,
+    "files": [
+     [
+      "/static/datastar.js",
+      35673,
+      35673
+     ]
+    ],
+    "code": 35673,
+    "sockets": []
+   },
+   "clickRequests": [
+    "200 other /counter/add 58",
+    "200 other /counter/add 58",
+    "200 other /counter/add 58"
+   ],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": false,
+    "text": "Counter Count: 0 +1"
+   },
+   "afterBrowser": 13008896,
+   "load": {
+    "rounds": [
+     {
+      "rps": 182693.5,
+      "requests": 1845474,
+      "bad": 0,
+      "errs": "",
+      "latency": "302.57us",
+      "cpuSeconds": 49.68,
+      "cores": 4.92,
+      "cpuMsPer1000": 26.9,
+      "peak": 23461888,
+      "load": 10.77197265625
+     },
+     {
+      "rps": 181542.95,
+      "requests": 1834837,
+      "bad": 0,
+      "errs": "",
+      "latency": "329.55us",
+      "cpuSeconds": 44.8,
+      "cores": 4.43,
+      "cpuMsPer1000": 24.4,
+      "peak": 23363584,
+      "load": 10.8515625
+     },
+     {
+      "rps": 182374.7,
+      "requests": 1842519,
+      "bad": 0,
+      "errs": "",
+      "latency": "338.12us",
+      "cpuSeconds": 45.36,
+      "cores": 4.49,
+      "cpuMsPer1000": 24.6,
+      "peak": 21954560,
+      "load": 10.68798828125
+     }
+    ],
+    "rps": 182374.7,
+    "cores": 4.49,
+    "cpuMsPer1000": 24.6,
+    "peak": 23461888,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "dioxus": {
+   "side": "dioxus",
+   "name": "Dioxus",
+   "version": "0.7.10",
+   "language": "Rust",
+   "counterKind": "client",
+   "when": "2026-12-08T20:05:19.718Z",
+   "startMs": 32,
+   "idle": 7159808,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 3,
+    "js": 64758,
+    "jsWire": 64758,
+    "wasm": 2124933,
+    "wasmWire": 2124933,
+    "inlineJs": 379,
+    "html": 1036,
+    "htmlWire": 1061,
+    "css": 0,
+    "other": 0,
+    "all": 2190727,
+    "allWire": 2190752,
+    "files": [
+     [
+      "/assets/pages-dxhc4183ed8cc5e27f1.js",
+      64758,
+      64758
+     ],
+     [
+      "/assets/pages_bg-dxh81acce964bae61.wasm",
+      2124933,
+      2124933
+     ]
+    ],
+    "code": 2190070,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 3,
+    "js": 64758,
+    "jsWire": 64758,
+    "wasm": 2124933,
+    "wasmWire": 2124933,
+    "inlineJs": 395,
+    "html": 1107,
+    "htmlWire": 1132,
+    "css": 0,
+    "other": 0,
+    "all": 2190798,
+    "allWire": 2190823,
+    "files": [
+     [
+      "/assets/pages-dxhc4183ed8cc5e27f1.js",
+      64758,
+      64758
+     ],
+     [
+      "/assets/pages_bg-dxh81acce964bae61.wasm",
+      2124933,
+      2124933
+     ]
+    ],
+    "code": 2190086,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 78,
+   "counterAfter": {
+    "requests": 3,
+    "js": 64758,
+    "jsWire": 64758,
+    "wasm": 2124933,
+    "wasmWire": 2124933,
+    "inlineJs": 395,
+    "html": 1107,
+    "htmlWire": 1132,
+    "css": 0,
+    "other": 0,
+    "all": 2190798,
+    "allWire": 2190823,
+    "files": [
+     [
+      "/assets/pages-dxhc4183ed8cc5e27f1.js",
+      64758,
+      64758
+     ],
+     [
+      "/assets/pages_bg-dxh81acce964bae61.wasm",
+      2124933,
+      2124933
+     ]
+    ],
+    "code": 2190086,
+    "sockets": []
+   },
+   "clickRequests": [],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": false,
+    "text": "Counter Count: 0 +1"
+   },
+   "afterBrowser": 7700480,
+   "load": {
+    "rounds": [
+     {
+      "rps": 17673.69,
+      "requests": 177588,
+      "bad": 0,
+      "errs": "",
+      "latency": "12.40ms",
+      "cpuSeconds": 14.69,
+      "cores": 1.46,
+      "cpuMsPer1000": 82.7,
+      "peak": 13533184,
+      "load": 25.2470703125
+     },
+     {
+      "rps": 19597.3,
+      "requests": 196663,
+      "bad": 0,
+      "errs": "",
+      "latency": "7.90ms",
+      "cpuSeconds": 19.62,
+      "cores": 1.95,
+      "cpuMsPer1000": 99.8,
+      "peak": 14106624,
+      "load": 24.32470703125
+     },
+     {
+      "rps": 26256.89,
+      "requests": 265341,
+      "bad": 0,
+      "errs": "",
+      "latency": "3.04ms",
+      "cpuSeconds": 29.3,
+      "cores": 2.89,
+      "cpuMsPer1000": 110.4,
+      "peak": 14204928,
+      "load": 23.92529296875
+     }
+    ],
+    "rps": 19597.3,
+    "cores": 1.95,
+    "cpuMsPer1000": 99.8,
+    "peak": 14204928,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "django": {
+   "side": "django",
+   "name": "Django",
+   "version": "6.1.4",
+   "language": "Python",
+   "counterKind": "form",
+   "when": "2026-12-08T20:29:44.630Z",
+   "startMs": 242,
+   "idle": 79429632,
+   "idleProcesses": 2,
+   "helloShows": true,
+   "hello": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 213,
+    "htmlWire": 213,
+    "css": 0,
+    "other": 0,
+    "all": 213,
+    "allWire": 213,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 480,
+    "htmlWire": 480,
+    "css": 0,
+    "other": 0,
+    "all": 480,
+    "allWire": 480,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 172,
+   "counterAfter": {
+    "requests": 4,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 1920,
+    "htmlWire": 1920,
+    "css": 0,
+    "other": 0,
+    "all": 1920,
+    "allWire": 1920,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "clickRequests": [
+    "200 html /counter 480",
+    "200 html /counter 480",
+    "200 html /counter 480"
+   ],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": true,
+    "text": "Counter Count: 1 +1"
+   },
+   "afterBrowser": 79577088,
+   "load": {
+    "rounds": [
+     {
+      "rps": 3881.79,
+      "requests": 39234,
+      "bad": 0,
+      "errs": "",
+      "latency": "16.71ms",
+      "cpuSeconds": 11.82,
+      "cores": 1.17,
+      "cpuMsPer1000": 301.3,
+      "peak": 81412096,
+      "load": 10.76611328125
+     },
+     {
+      "rps": 3887.05,
+      "requests": 38935,
+      "bad": 0,
+      "errs": "",
+      "latency": "16.92ms",
+      "cpuSeconds": 11.71,
+      "cores": 1.17,
+      "cpuMsPer1000": 300.8,
+      "peak": 81412096,
+      "load": 9.5654296875
+     },
+     {
+      "rps": 3526.49,
+      "requests": 35360,
+      "bad": 0,
+      "errs": "",
+      "latency": "18.44ms",
+      "cpuSeconds": 11.52,
+      "cores": 1.15,
+      "cpuMsPer1000": 325.8,
+      "peak": 81461248,
+      "load": 8.64208984375
+     }
+    ],
+    "rps": 3881.79,
+    "cores": 1.17,
+    "cpuMsPer1000": 301.3,
+    "peak": 81461248,
+    "bad": 0,
+    "processes": 2
+   }
+  },
+  "fresh": {
+   "side": "fresh",
+   "name": "Fresh",
+   "version": "2.3.3",
+   "language": "TypeScript",
+   "counterKind": "client",
+   "when": "2026-12-08T20:06:53.661Z",
+   "startMs": 288,
+   "idle": 35995648,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 220,
+    "htmlWire": 220,
+    "css": 0,
+    "other": 0,
+    "all": 220,
+    "allWire": 220,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 4,
+    "js": 46967,
+    "jsWire": 46967,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 176,
+    "html": 542,
+    "htmlWire": 542,
+    "css": 0,
+    "other": 0,
+    "all": 47509,
+    "allWire": 47509,
+    "files": [
+     [
+      "/assets/fresh-island__Counter-B3uNZp9K.js",
+      586,
+      586
+     ],
+     [
+      "/assets/client-entry-DxDQoj4a.js",
+      25536,
+      25536
+     ],
+     [
+      "/assets/signals.module-BSL93OfT.js",
+      20845,
+      20845
+     ]
+    ],
+    "code": 47143,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 101,
+   "counterAfter": {
+    "requests": 4,
+    "js": 46967,
+    "jsWire": 46967,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 176,
+    "html": 542,
+    "htmlWire": 542,
+    "css": 0,
+    "other": 0,
+    "all": 47509,
+    "allWire": 47509,
+    "files": [
+     [
+      "/assets/fresh-island__Counter-B3uNZp9K.js",
+      586,
+      586
+     ],
+     [
+      "/assets/client-entry-DxDQoj4a.js",
+      25536,
+      25536
+     ],
+     [
+      "/assets/signals.module-BSL93OfT.js",
+      20845,
+      20845
+     ]
+    ],
+    "code": 47143,
+    "sockets": []
+   },
+   "clickRequests": [],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": false,
+    "text": "Counter Count: 0 +1"
+   },
+   "afterBrowser": 43565056,
+   "load": {
+    "rounds": [
+     {
+      "rps": 26286.58,
+      "requests": 263464,
+      "bad": 0,
+      "errs": "",
+      "latency": "2.80ms",
+      "cpuSeconds": 10.86,
+      "cores": 1.08,
+      "cpuMsPer1000": 41.2,
+      "peak": 162349056,
+      "load": 13.646484375
+     },
+     {
+      "rps": 50841.75,
+      "requests": 513601,
+      "bad": 0,
+      "errs": "",
+      "latency": "1.32ms",
+      "cpuSeconds": 13.57,
+      "cores": 1.34,
+      "cpuMsPer1000": 26.4,
+      "peak": 157319168,
+      "load": 12.2490234375
+     },
+     {
+      "rps": 56845.7,
+      "requests": 574333,
+      "bad": 0,
+      "errs": "",
+      "latency": "1.13ms",
+      "cpuSeconds": 13.88,
+      "cores": 1.37,
+      "cpuMsPer1000": 24.2,
+      "peak": 157089792,
+      "load": 10.97412109375
+     }
+    ],
+    "rps": 50841.75,
+    "cores": 1.34,
+    "cpuMsPer1000": 26.4,
+    "peak": 162349056,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "go": {
+   "side": "go",
+   "name": "Go",
+   "version": "1.27.4",
+   "language": "Go",
+   "counterKind": "form",
+   "when": "2026-12-08T20:07:41.650Z",
+   "startMs": 28,
+   "idle": 12763136,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 169,
+    "htmlWire": 169,
+    "css": 0,
+    "other": 0,
+    "all": 169,
+    "allWire": 169,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 259,
+    "htmlWire": 259,
+    "css": 0,
+    "other": 0,
+    "all": 259,
+    "allWire": 259,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 146,
+   "counterAfter": {
+    "requests": 4,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 1036,
+    "htmlWire": 1036,
+    "css": 0,
+    "other": 0,
+    "all": 1036,
+    "allWire": 1036,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "clickRequests": [
+    "200 html /counter 259",
+    "200 html /counter 259",
+    "200 html /counter 259"
+   ],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": true,
+    "text": "Counter Count: 1 +1"
+   },
+   "afterBrowser": 13402112,
+   "load": {
+    "rounds": [
+     {
+      "rps": 179041.5,
+      "requests": 1791134,
+      "bad": 0,
+      "errs": "",
+      "latency": "307.55us",
+      "cpuSeconds": 47.92,
+      "cores": 4.78,
+      "cpuMsPer1000": 26.8,
+      "peak": 25411584,
+      "load": 11.0224609375
+     },
+     {
+      "rps": 177679.72,
+      "requests": 1782967,
+      "bad": 0,
+      "errs": "",
+      "latency": "481.72us",
+      "cpuSeconds": 46.27,
+      "cores": 4.61,
+      "cpuMsPer1000": 26,
+      "peak": 25559040,
+      "load": 11.38671875
+     },
+     {
+      "rps": 156079.41,
+      "requests": 1570951,
+      "bad": 0,
+      "errs": "",
+      "latency": "5.46ms",
+      "cpuSeconds": 35.3,
+      "cores": 3.5,
+      "cpuMsPer1000": 22.5,
+      "peak": 23707648,
+      "load": 13.1494140625
+     }
+    ],
+    "rps": 177679.72,
+    "cores": 4.61,
+    "cpuMsPer1000": 26,
+    "peak": 25559040,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "hono": {
+   "side": "hono",
+   "name": "Hono",
+   "version": "5.0.0",
+   "language": "TypeScript",
+   "counterKind": "client",
+   "when": "2026-12-08T20:08:26.451Z",
+   "startMs": 107,
+   "idle": 59899904,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 144,
+    "htmlWire": 144,
+    "css": 0,
+    "other": 0,
+    "all": 144,
+    "allWire": 144,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 2,
+    "js": 30123,
+    "jsWire": 30123,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 186,
+    "htmlWire": 186,
+    "css": 0,
+    "other": 0,
+    "all": 30309,
+    "allWire": 30309,
+    "files": [
+     [
+      "/static/client.js",
+      30123,
+      30123
+     ]
+    ],
+    "code": 30123,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 152,
+   "counterAfter": {
+    "requests": 2,
+    "js": 30123,
+    "jsWire": 30123,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 186,
+    "htmlWire": 186,
+    "css": 0,
+    "other": 0,
+    "all": 30309,
+    "allWire": 30309,
+    "files": [
+     [
+      "/static/client.js",
+      30123,
+      30123
+     ]
+    ],
+    "code": 30123,
+    "sockets": []
+   },
+   "clickRequests": [],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": false,
+    "button": false,
+    "counterWorks": false,
+    "text": "Counter"
+   },
+   "afterBrowser": 53051392,
+   "load": {
+    "rounds": [
+     {
+      "rps": 12882.52,
+      "requests": 129618,
+      "bad": 0,
+      "errs": "",
+      "latency": "8.82ms",
+      "cpuSeconds": 4.49,
+      "cores": 0.45,
+      "cpuMsPer1000": 34.6,
+      "peak": 88244224,
+      "load": 44.56494140625
+     },
+     {
+      "rps": 12587.59,
+      "requests": 126863,
+      "bad": 0,
+      "errs": "",
+      "latency": "7.36ms",
+      "cpuSeconds": 4.51,
+      "cores": 0.45,
+      "cpuMsPer1000": 35.6,
+      "peak": 96780288,
+      "load": 44.66357421875
+     },
+     {
+      "rps": 13670.82,
+      "requests": 137640,
+      "bad": 0,
+      "errs": "",
+      "latency": "7.17ms",
+      "cpuSeconds": 4.73,
+      "cores": 0.47,
+      "cpuMsPer1000": 34.4,
+      "peak": 89407488,
+      "load": 45.1865234375
+     }
+    ],
+    "rps": 12882.52,
+    "cores": 0.45,
+    "cpuMsPer1000": 34.6,
+    "peak": 96780288,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "laravel": {
+   "side": "laravel",
+   "name": "Laravel + Livewire",
+   "version": "13.46.0 + Livewire 4.4.12",
+   "language": "PHP",
+   "counterKind": "server",
+   "when": "2026-12-08T20:09:15.169Z",
+   "startMs": 621,
+   "idle": 59146240,
+   "idleProcesses": 5,
+   "helloShows": true,
+   "hello": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 217,
+    "htmlWire": 228,
+    "css": 0,
+    "other": 0,
+    "all": 217,
+    "allWire": 228,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 2,
+    "js": 262250,
+    "jsWire": 262250,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 2794,
+    "htmlWire": 2806,
+    "css": 0,
+    "other": 0,
+    "all": 265044,
+    "allWire": 265056,
+    "files": [
+     [
+      "/livewire-54ac54c5/livewire.min.js?id=030a0116",
+      262250,
+      262250
+     ]
+    ],
+    "code": 262250,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 286,
+   "counterAfter": {
+    "requests": 5,
+    "js": 262250,
+    "jsWire": 262250,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 2794,
+    "htmlWire": 2806,
+    "css": 0,
+    "other": 2031,
+    "all": 267075,
+    "allWire": 267123,
+    "files": [
+     [
+      "/livewire-54ac54c5/livewire.min.js?id=030a0116",
+      262250,
+      262250
+     ]
+    ],
+    "code": 262250,
+    "sockets": []
+   },
+   "clickRequests": [
+    "200 other /livewire-54ac54c5/update 677",
+    "200 other /livewire-54ac54c5/update 677",
+    "200 other /livewire-54ac54c5/update 677"
+   ],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": false,
+    "text": "Counter Count: 0 +1"
+   },
+   "afterBrowser": 78364672,
+   "load": {
+    "rounds": [
+     {
+      "rps": 670.5,
+      "requests": 6771,
+      "bad": 0,
+      "errs": "",
+      "latency": "95.80ms",
+      "cpuSeconds": 22.58,
+      "cores": 2.23,
+      "cpuMsPer1000": 3334.8,
+      "peak": 149569536,
+      "load": 56.49609375
+     },
+     {
+      "rps": 576.31,
+      "requests": 5819,
+      "bad": 0,
+      "errs": "",
+      "latency": "111.41ms",
+      "cpuSeconds": 23.46,
+      "cores": 2.31,
+      "cpuMsPer1000": 4031.6,
+      "peak": 143065088,
+      "load": 57.36376953125
+     },
+     {
+      "rps": 518.99,
+      "requests": 5245,
+      "bad": 0,
+      "errs": "",
+      "latency": "125.59ms",
+      "cpuSeconds": 23.99,
+      "cores": 2.37,
+      "cpuMsPer1000": 4573.9,
+      "peak": 143867904,
+      "load": 57.69482421875
+     }
+    ],
+    "rps": 576.31,
+    "cores": 2.31,
+    "cpuMsPer1000": 4031.6,
+    "peak": 149569536,
+    "bad": 0,
+    "processes": 8
+   }
+  },
+  "laravel-go": {
+   "side": "laravel-go",
+   "name": "Laravel for Go",
+   "version": "0.2.0",
+   "language": "Go",
+   "counterKind": "client",
+   "when": "2026-12-08T20:10:03.854Z",
+   "startMs": 97,
+   "idle": 24084480,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 5,
+    "js": 358624,
+    "jsWire": 358624,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 871,
+    "htmlWire": 871,
+    "css": 0,
+    "other": 0,
+    "all": 359495,
+    "allWire": 359495,
+    "files": [
+     [
+      "/build/assets/rolldown-runtime-WkwZ5CU-.js",
+      599,
+      599
+     ],
+     [
+      "/build/assets/jsx-runtime-BZi9cxqW.js",
+      435,
+      435
+     ],
+     [
+      "/build/assets/Hello-3TFPWjWt.js",
+      227,
+      227
+     ],
+     [
+      "/build/assets/app-BF6vk4Ta.js",
+      357363,
+      357363
+     ]
+    ],
+    "code": 358624,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 5,
+    "js": 358784,
+    "jsWire": 358784,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 886,
+    "htmlWire": 886,
+    "css": 0,
+    "other": 0,
+    "all": 359670,
+    "allWire": 359670,
+    "files": [
+     [
+      "/build/assets/rolldown-runtime-WkwZ5CU-.js",
+      599,
+      599
+     ],
+     [
+      "/build/assets/jsx-runtime-BZi9cxqW.js",
+      435,
+      435
+     ],
+     [
+      "/build/assets/Counter-BzD2yYIt.js",
+      387,
+      387
+     ],
+     [
+      "/build/assets/app-BF6vk4Ta.js",
+      357363,
+      357363
+     ]
+    ],
+    "code": 358784,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 101,
+   "counterAfter": {
+    "requests": 5,
+    "js": 358784,
+    "jsWire": 358784,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 886,
+    "htmlWire": 886,
+    "css": 0,
+    "other": 0,
+    "all": 359670,
+    "allWire": 359670,
+    "files": [
+     [
+      "/build/assets/rolldown-runtime-WkwZ5CU-.js",
+      599,
+      599
+     ],
+     [
+      "/build/assets/jsx-runtime-BZi9cxqW.js",
+      435,
+      435
+     ],
+     [
+      "/build/assets/Counter-BzD2yYIt.js",
+      387,
+      387
+     ],
+     [
+      "/build/assets/app-BF6vk4Ta.js",
+      357363,
+      357363
+     ]
+    ],
+    "code": 358784,
+    "sockets": []
+   },
+   "clickRequests": [],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": false,
+    "counterShows": false,
+    "button": false,
+    "counterWorks": false,
+    "text": ""
+   },
+   "afterBrowser": 25559040,
+   "load": {
+    "rounds": [
+     {
+      "rps": 6711.22,
+      "requests": 67331,
+      "bad": 0,
+      "errs": "",
+      "latency": "22.89ms",
+      "cpuSeconds": 14.39,
+      "cores": 1.43,
+      "cpuMsPer1000": 213.7,
+      "peak": 52707328,
+      "load": 52.322265625
+     },
+     {
+      "rps": 6068,
+      "requests": 60914,
+      "bad": 0,
+      "errs": "",
+      "latency": "28.03ms",
+      "cpuSeconds": 13.29,
+      "cores": 1.32,
+      "cpuMsPer1000": 218.2,
+      "peak": 53379072,
+      "load": 44.41259765625
+     },
+     {
+      "rps": 6965.2,
+      "requests": 69954,
+      "bad": 0,
+      "errs": "",
+      "latency": "22.83ms",
+      "cpuSeconds": 15.3,
+      "cores": 1.52,
+      "cpuMsPer1000": 218.7,
+      "peak": 53772288,
+      "load": 39.291015625
+     }
+    ],
+    "rps": 6711.22,
+    "cores": 1.43,
+    "cpuMsPer1000": 218.2,
+    "peak": 53772288,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "laravel-rust": {
+   "side": "laravel-rust",
+   "name": "Laravel for Rust",
+   "version": "0.2.0",
+   "language": "Rust",
+   "counterKind": "client",
+   "when": "2026-12-08T20:10:54.780Z",
+   "startMs": 68,
+   "idle": 28540928,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 5,
+    "js": 346194,
+    "jsWire": 346194,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 873,
+    "htmlWire": 873,
+    "css": 0,
+    "other": 0,
+    "all": 347067,
+    "allWire": 347067,
+    "files": [
+     [
+      "/build/assets/rolldown-runtime-WkwZ5CU-.js",
+      599,
+      599
+     ],
+     [
+      "/build/assets/jsx-runtime-BZi9cxqW.js",
+      435,
+      435
+     ],
+     [
+      "/build/assets/Hello-3TFPWjWt.js",
+      227,
+      227
+     ],
+     [
+      "/build/assets/app-DzqTpxU_.js",
+      344933,
+      344933
+     ]
+    ],
+    "code": 346194,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 5,
+    "js": 346354,
+    "jsWire": 346354,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 888,
+    "htmlWire": 888,
+    "css": 0,
+    "other": 0,
+    "all": 347242,
+    "allWire": 347242,
+    "files": [
+     [
+      "/build/assets/Counter-BV4Bo8WA.js",
+      387,
+      387
+     ],
+     [
+      "/build/assets/rolldown-runtime-WkwZ5CU-.js",
+      599,
+      599
+     ],
+     [
+      "/build/assets/jsx-runtime-BZi9cxqW.js",
+      435,
+      435
+     ],
+     [
+      "/build/assets/app-DzqTpxU_.js",
+      344933,
+      344933
+     ]
+    ],
+    "code": 346354,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 91,
+   "counterAfter": {
+    "requests": 5,
+    "js": 346354,
+    "jsWire": 346354,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 888,
+    "htmlWire": 888,
+    "css": 0,
+    "other": 0,
+    "all": 347242,
+    "allWire": 347242,
+    "files": [
+     [
+      "/build/assets/Counter-BV4Bo8WA.js",
+      387,
+      387
+     ],
+     [
+      "/build/assets/rolldown-runtime-WkwZ5CU-.js",
+      599,
+      599
+     ],
+     [
+      "/build/assets/jsx-runtime-BZi9cxqW.js",
+      435,
+      435
+     ],
+     [
+      "/build/assets/app-DzqTpxU_.js",
+      344933,
+      344933
+     ]
+    ],
+    "code": 346354,
+    "sockets": []
+   },
+   "clickRequests": [],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": false,
+    "counterShows": false,
+    "button": false,
+    "counterWorks": false,
+    "text": ""
+   },
+   "afterBrowser": 22904832,
+   "load": {
+    "rounds": [
+     {
+      "rps": 1891.56,
+      "requests": 19014,
+      "bad": 0,
+      "errs": "",
+      "latency": "89.46ms",
+      "cpuSeconds": 5.33,
+      "cores": 0.53,
+      "cpuMsPer1000": 280.3,
+      "peak": 46612480,
+      "load": 27.96142578125
+     },
+     {
+      "rps": 1998.03,
+      "requests": 20065,
+      "bad": 0,
+      "errs": "",
+      "latency": "91.48ms",
+      "cpuSeconds": 5.58,
+      "cores": 0.56,
+      "cpuMsPer1000": 278.1,
+      "peak": 48971776,
+      "load": 24.197265625
+     },
+     {
+      "rps": 1998.66,
+      "requests": 20081,
+      "bad": 0,
+      "errs": "",
+      "latency": "98.25ms",
+      "cpuSeconds": 5.83,
+      "cores": 0.58,
+      "cpuMsPer1000": 290.3,
+      "peak": 51396608,
+      "load": 21.09814453125
+     }
+    ],
+    "rps": 1998.03,
+    "cores": 0.56,
+    "cpuMsPer1000": 280.3,
+    "peak": 51396608,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "leptos": {
+   "side": "leptos",
+   "name": "Leptos",
+   "version": "0.8.23",
+   "language": "Rust",
+   "counterKind": "client",
+   "when": "2026-12-08T20:11:45.565Z",
+   "startMs": 61,
+   "idle": 4456448,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 3,
+    "js": 20564,
+    "jsWire": 20564,
+    "wasm": 303906,
+    "wasmWire": 303906,
+    "inlineJs": 652,
+    "html": 1249,
+    "htmlWire": 1261,
+    "css": 0,
+    "other": 0,
+    "all": 325719,
+    "allWire": 325731,
+    "files": [
+     [
+      "/pkg/pages.js",
+      20564,
+      20564
+     ],
+     [
+      "/pkg/pages.wasm",
+      303906,
+      303906
+     ]
+    ],
+    "code": 325122,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 3,
+    "js": 20564,
+    "jsWire": 20564,
+    "wasm": 303906,
+    "wasmWire": 303906,
+    "inlineJs": 652,
+    "html": 1252,
+    "htmlWire": 1264,
+    "css": 0,
+    "other": 0,
+    "all": 325722,
+    "allWire": 325734,
+    "files": [
+     [
+      "/pkg/pages.js",
+      20564,
+      20564
+     ],
+     [
+      "/pkg/pages.wasm",
+      303906,
+      303906
+     ]
+    ],
+    "code": 325122,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 102,
+   "counterAfter": {
+    "requests": 3,
+    "js": 20564,
+    "jsWire": 20564,
+    "wasm": 303906,
+    "wasmWire": 303906,
+    "inlineJs": 652,
+    "html": 1252,
+    "htmlWire": 1264,
+    "css": 0,
+    "other": 0,
+    "all": 325722,
+    "allWire": 325734,
+    "files": [
+     [
+      "/pkg/pages.js",
+      20564,
+      20564
+     ],
+     [
+      "/pkg/pages.wasm",
+      303906,
+      303906
+     ]
+    ],
+    "code": 325122,
+    "sockets": []
+   },
+   "clickRequests": [],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": false,
+    "text": "Counter Count: 0 +1"
+   },
+   "afterBrowser": 5603328,
+   "load": {
+    "rounds": [
+     {
+      "rps": 101374.54,
+      "requests": 1023948,
+      "bad": 0,
+      "errs": "",
+      "latency": "774.13us",
+      "cpuSeconds": 62.82,
+      "cores": 6.22,
+      "cpuMsPer1000": 61.4,
+      "peak": 9076736,
+      "load": 17.06298828125
+     },
+     {
+      "rps": 100921.72,
+      "requests": 1019785,
+      "bad": 0,
+      "errs": "",
+      "latency": "0.88ms",
+      "cpuSeconds": 62.71,
+      "cores": 6.2,
+      "cpuMsPer1000": 61.5,
+      "peak": 9191424,
+      "load": 17.6005859375
+     },
+     {
+      "rps": 109286.8,
+      "requests": 1104049,
+      "bad": 0,
+      "errs": "",
+      "latency": "675.93us",
+      "cpuSeconds": 69.31,
+      "cores": 6.86,
+      "cpuMsPer1000": 62.8,
+      "peak": 9191424,
+      "load": 17.84716796875
+     }
+    ],
+    "rps": 101374.54,
+    "cores": 6.22,
+    "cpuMsPer1000": 61.5,
+    "peak": 9191424,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "loco": {
+   "side": "loco",
+   "name": "Loco",
+   "version": "1.4.0",
+   "language": "Rust",
+   "counterKind": "form",
+   "when": "2026-12-08T20:12:33.507Z",
+   "startMs": 60,
+   "idle": 14139392,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 191,
+    "htmlWire": 191,
+    "css": 0,
+    "other": 0,
+    "all": 191,
+    "allWire": 191,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 281,
+    "htmlWire": 281,
+    "css": 0,
+    "other": 0,
+    "all": 281,
+    "allWire": 281,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 163,
+   "counterAfter": {
+    "requests": 4,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 1124,
+    "htmlWire": 1124,
+    "css": 0,
+    "other": 0,
+    "all": 1124,
+    "allWire": 1124,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "clickRequests": [
+    "200 html /counter 281",
+    "200 html /counter 281",
+    "200 html /counter 281"
+   ],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": true,
+    "text": "Counter Count: 1 +1"
+   },
+   "afterBrowser": 14532608,
+   "load": {
+    "rounds": [
+     {
+      "rps": 128882.25,
+      "requests": 1302375,
+      "bad": 0,
+      "errs": "",
+      "latency": "574.26us",
+      "cpuSeconds": 56.96,
+      "cores": 5.63,
+      "cpuMsPer1000": 43.7,
+      "peak": 18448384,
+      "load": 16.5439453125
+     },
+     {
+      "rps": 132516.6,
+      "requests": 1338509,
+      "bad": 0,
+      "errs": "",
+      "latency": "630.21us",
+      "cpuSeconds": 59.23,
+      "cores": 5.86,
+      "cpuMsPer1000": 44.3,
+      "peak": 16089088,
+      "load": 16.8408203125
+     },
+     {
+      "rps": 139182.24,
+      "requests": 1405748,
+      "bad": 0,
+      "errs": "",
+      "latency": "549.64us",
+      "cpuSeconds": 63.63,
+      "cores": 6.29,
+      "cpuMsPer1000": 45.3,
+      "peak": 16089088,
+      "load": 15.9619140625
+     }
+    ],
+    "rps": 132516.6,
+    "cores": 5.86,
+    "cpuMsPer1000": 44.3,
+    "peak": 18448384,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "nextjs": {
+   "side": "nextjs",
+   "name": "Next.js",
+   "version": "16.5.1",
+   "language": "TypeScript",
+   "counterKind": "client",
+   "when": "2026-12-08T20:13:18.810Z",
+   "startMs": 324,
+   "idle": 116637696,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 6,
+    "js": 460500,
+    "jsWire": 137339,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 3833,
+    "html": 4809,
+    "htmlWire": 1722,
+    "css": 0,
+    "other": 0,
+    "all": 465309,
+    "allWire": 139061,
+    "files": [
+     [
+      "/_next/static/chunks/3pmskfzhbn7tr.js",
+      16946,
+      6033
+     ],
+     [
+      "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+      10548,
+      4183
+     ],
+     [
+      "/_next/static/chunks/0gk3ae6i43vv1.js",
+      14030,
+      3619
+     ],
+     [
+      "/_next/static/chunks/114l5_sojeglc.js",
+      189349,
+      51153
+     ],
+     [
+      "/_next/static/chunks/1j98trl6rv5du.js",
+      229627,
+      72351
+     ]
+    ],
+    "code": 464333,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 7,
+    "js": 460859,
+    "jsWire": 137698,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 4508,
+    "html": 5590,
+    "htmlWire": 1809,
+    "css": 0,
+    "other": 0,
+    "all": 466449,
+    "allWire": 139507,
+    "files": [
+     [
+      "/_next/static/chunks/3pmskfzhbn7tr.js",
+      16946,
+      6033
+     ],
+     [
+      "/_next/static/chunks/1-9rnsvrxbdb6.js",
+      359,
+      359
+     ],
+     [
+      "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+      10548,
+      4183
+     ],
+     [
+      "/_next/static/chunks/0gk3ae6i43vv1.js",
+      14030,
+      3619
+     ],
+     [
+      "/_next/static/chunks/114l5_sojeglc.js",
+      189349,
+      51153
+     ],
+     [
+      "/_next/static/chunks/1j98trl6rv5du.js",
+      229627,
+      72351
+     ]
+    ],
+    "code": 465367,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 80,
+   "counterAfter": {
+    "requests": 7,
+    "js": 460859,
+    "jsWire": 137698,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 4508,
+    "html": 5590,
+    "htmlWire": 1809,
+    "css": 0,
+    "other": 0,
+    "all": 466449,
+    "allWire": 139507,
+    "files": [
+     [
+      "/_next/static/chunks/3pmskfzhbn7tr.js",
+      16946,
+      6033
+     ],
+     [
+      "/_next/static/chunks/1-9rnsvrxbdb6.js",
+      359,
+      359
+     ],
+     [
+      "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+      10548,
+      4183
+     ],
+     [
+      "/_next/static/chunks/0gk3ae6i43vv1.js",
+      14030,
+      3619
+     ],
+     [
+      "/_next/static/chunks/114l5_sojeglc.js",
+      189349,
+      51153
+     ],
+     [
+      "/_next/static/chunks/1j98trl6rv5du.js",
+      229627,
+      72351
+     ]
+    ],
+    "code": 465367,
+    "sockets": []
+   },
+   "clickRequests": [],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": false,
+    "text": "Counter Count: 0 +1"
+   },
+   "afterBrowser": 105381888,
+   "load": {
+    "rounds": [
+     {
+      "rps": 11786.59,
+      "requests": 119081,
+      "bad": 0,
+      "errs": "",
+      "latency": "5.80ms",
+      "cpuSeconds": 10.99,
+      "cores": 1.09,
+      "cpuMsPer1000": 92.3,
+      "peak": 394264576,
+      "load": 12.69580078125
+     },
+     {
+      "rps": 7216.08,
+      "requests": 72865,
+      "bad": 0,
+      "errs": "",
+      "latency": "17.77ms",
+      "cpuSeconds": 7.58,
+      "cores": 0.75,
+      "cpuMsPer1000": 104,
+      "peak": 320684032,
+      "load": 12.02099609375
+     },
+     {
+      "rps": 13658.47,
+      "requests": 136901,
+      "bad": 0,
+      "errs": "",
+      "latency": "5.35ms",
+      "cpuSeconds": 11.38,
+      "cores": 1.13,
+      "cpuMsPer1000": 83.1,
+      "peak": 323993600,
+      "load": 10.86083984375
+     }
+    ],
+    "rps": 11786.59,
+    "cores": 1.09,
+    "cpuMsPer1000": 92.3,
+    "peak": 394264576,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "nicegui": {
+   "side": "nicegui",
+   "name": "NiceGUI",
+   "version": "4.1.0",
+   "language": "Python",
+   "counterKind": "server",
+   "when": "2026-12-08T20:14:07.198Z",
+   "startMs": 479,
+   "idle": 105103360,
+   "idleProcesses": 2,
+   "helloShows": true,
+   "hello": {
+    "requests": 14,
+    "js": 1175105,
+    "jsWire": 357889,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 2964,
+    "html": 9101,
+    "htmlWire": 3294,
+    "css": 308456,
+    "other": 34668,
+    "all": 1527330,
+    "allWire": 442613,
+    "files": [
+     [
+      "/_nicegui/4.1.0/components/e2b1a9c5f7643ebd1a021f50c0cf5af1/html.js",
+      586,
+      272
+     ],
+     [
+      "/_nicegui/4.1.0/static/vue.esm-browser.prod.js",
+      175436,
+      63814
+     ],
+     [
+      "/_nicegui/4.1.0/static/socket.io.min.js",
+      47295,
+      14792
+     ],
+     [
+      "/_nicegui/4.1.0/static/lang/en-US.umd.prod.js",
+      3007,
+      1467
+     ],
+     [
+      "/_nicegui/4.1.0/static/nicegui.js",
+      22703,
+      6973
+     ],
+     [
+      "/_nicegui/4.1.0/static/dompurify.mjs",
+      35356,
+      12341
+     ],
+     [
+      "/_nicegui/4.1.0/static/tailwindcss.min.js",
+      287024,
+      74953
+     ],
+     [
+      "/_nicegui/4.1.0/static/quasar.umd.prod.js",
+      603698,
+      183277
+     ]
+    ],
+    "code": 1178069,
+    "sockets": [
+     {
+      "url": "/_nicegui_ws/socket.io/?client_id=37d69a15-778f-443a-a1dc-81479312f3c4&next_message_id=0&implicit_handshake=true&document_id=6f46f136-11a4-4d38-b0a8-2a967f455ea1&tab_id=8dbfc72e-fc55-40ef-b2a6-2052d1b9124b&old_tab_id=null&EIO=4&transport=websocket",
+      "sent": 2,
+      "received": 2,
+      "sentBytes": 84,
+      "receivedBytes": 137
+     }
+    ]
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 14,
+    "js": 1175105,
+    "jsWire": 357889,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 3214,
+    "html": 9353,
+    "htmlWire": 3346,
+    "css": 308456,
+    "other": 34668,
+    "all": 1527582,
+    "allWire": 442665,
+    "files": [
+     [
+      "/_nicegui/4.1.0/components/e2b1a9c5f7643ebd1a021f50c0cf5af1/html.js",
+      586,
+      272
+     ],
+     [
+      "/_nicegui/4.1.0/static/vue.esm-browser.prod.js",
+      175436,
+      63814
+     ],
+     [
+      "/_nicegui/4.1.0/static/socket.io.min.js",
+      47295,
+      14792
+     ],
+     [
+      "/_nicegui/4.1.0/static/lang/en-US.umd.prod.js",
+      3007,
+      1467
+     ],
+     [
+      "/_nicegui/4.1.0/static/nicegui.js",
+      22703,
+      6973
+     ],
+     [
+      "/_nicegui/4.1.0/static/dompurify.mjs",
+      35356,
+      12341
+     ],
+     [
+      "/_nicegui/4.1.0/static/tailwindcss.min.js",
+      287024,
+      74953
+     ],
+     [
+      "/_nicegui/4.1.0/static/quasar.umd.prod.js",
+      603698,
+      183277
+     ]
+    ],
+    "code": 1178319,
+    "sockets": [
+     {
+      "url": "/_nicegui_ws/socket.io/?client_id=43ec874a-9839-45fa-8ac6-950d9bfa7c13&next_message_id=0&implicit_handshake=true&document_id=648bfc79-0e04-4502-bef5-366ace3aa220&tab_id=63e6bd7e-04d3-4dd3-847a-e751bf37e759&old_tab_id=null&EIO=4&transport=websocket",
+      "sent": 2,
+      "received": 2,
+      "sentBytes": 84,
+      "receivedBytes": 137
+     }
+    ]
+   },
+   "counterWorks": true,
+   "threeClicksMs": 458,
+   "counterAfter": {
+    "requests": 14,
+    "js": 1175105,
+    "jsWire": 357889,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 3214,
+    "html": 9353,
+    "htmlWire": 3346,
+    "css": 308456,
+    "other": 34668,
+    "all": 1527582,
+    "allWire": 442665,
+    "files": [
+     [
+      "/_nicegui/4.1.0/components/e2b1a9c5f7643ebd1a021f50c0cf5af1/html.js",
+      586,
+      272
+     ],
+     [
+      "/_nicegui/4.1.0/static/vue.esm-browser.prod.js",
+      175436,
+      63814
+     ],
+     [
+      "/_nicegui/4.1.0/static/socket.io.min.js",
+      47295,
+      14792
+     ],
+     [
+      "/_nicegui/4.1.0/static/lang/en-US.umd.prod.js",
+      3007,
+      1467
+     ],
+     [
+      "/_nicegui/4.1.0/static/nicegui.js",
+      22703,
+      6973
+     ],
+     [
+      "/_nicegui/4.1.0/static/dompurify.mjs",
+      35356,
+      12341
+     ],
+     [
+      "/_nicegui/4.1.0/static/tailwindcss.min.js",
+      287024,
+      74953
+     ],
+     [
+      "/_nicegui/4.1.0/static/quasar.umd.prod.js",
+      603698,
+      183277
+     ]
+    ],
+    "code": 1178319,
+    "sockets": [
+     {
+      "url": "/_nicegui_ws/socket.io/?client_id=43ec874a-9839-45fa-8ac6-950d9bfa7c13&next_message_id=0&implicit_handshake=true&document_id=648bfc79-0e04-4502-bef5-366ace3aa220&tab_id=63e6bd7e-04d3-4dd3-847a-e751bf37e759&old_tab_id=null&EIO=4&transport=websocket",
+      "sent": 6,
+      "received": 7,
+      "sentBytes": 487,
+      "receivedBytes": 583
+     }
+    ]
+   },
+   "clickRequests": [],
+   "clickFrames": 4,
+   "nojs": {
+    "hello": false,
+    "counterShows": false,
+    "button": false,
+    "counterWorks": false,
+    "text": "This page needs JavaScript. Please allow scripts for this site or use a modern browser."
+   },
+   "afterBrowser": 109281280,
+   "load": {
+    "rounds": [
+     {
+      "rps": 1012.08,
+      "requests": 10218,
+      "bad": 0,
+      "errs": "",
+      "latency": "111.71ms",
+      "cpuSeconds": 10.1,
+      "cores": 1,
+      "cpuMsPer1000": 988.5,
+      "peak": 803110912,
+      "load": 7.48095703125
+     },
+     {
+      "rps": 569.1,
+      "requests": 5752,
+      "bad": 0,
+      "errs": "",
+      "latency": "193.56ms",
+      "cpuSeconds": 10.06,
+      "cores": 0.99,
+      "cpuMsPer1000": 1749,
+      "peak": 994099200,
+      "load": 6.63818359375
+     },
+     {
+      "rps": 356.19,
+      "requests": 3572,
+      "bad": 0,
+      "errs": "",
+      "latency": "261.43ms",
+      "cpuSeconds": 9.95,
+      "cores": 0.99,
+      "cpuMsPer1000": 2785.6,
+      "peak": 1125203968,
+      "load": 5.9248046875
+     }
+    ],
+    "rps": 569.1,
+    "cores": 0.99,
+    "cpuMsPer1000": 1749,
+    "peak": 1125203968,
+    "bad": 0,
+    "processes": 2
+   }
+  },
+  "ntex": {
+   "side": "ntex",
+   "name": "ntex",
+   "version": "4.12.4",
+   "language": "Rust",
+   "counterKind": "form",
+   "when": "2026-12-08T20:14:59.053Z",
+   "startMs": 49,
+   "idle": 5226496,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 158,
+    "htmlWire": 158,
+    "css": 0,
+    "other": 0,
+    "all": 158,
+    "allWire": 158,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 247,
+    "htmlWire": 247,
+    "css": 0,
+    "other": 0,
+    "all": 247,
+    "allWire": 247,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 157,
+   "counterAfter": {
+    "requests": 4,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 988,
+    "htmlWire": 988,
+    "css": 0,
+    "other": 0,
+    "all": 988,
+    "allWire": 988,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "clickRequests": [
+    "200 html /counter 247",
+    "200 html /counter 247",
+    "200 html /counter 247"
+   ],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": true,
+    "text": "Counter Count: 1 +1"
+   },
+   "afterBrowser": 5439488,
+   "load": {
+    "rounds": [
+     {
+      "rps": 179388.6,
+      "requests": 1804297,
+      "bad": 0,
+      "errs": "",
+      "latency": "1.41ms",
+      "cpuSeconds": 27.04,
+      "cores": 2.69,
+      "cpuMsPer1000": 15,
+      "peak": 7995392,
+      "load": 8.38330078125
+     },
+     {
+      "rps": 187265.34,
+      "requests": 1891303,
+      "bad": 0,
+      "errs": "",
+      "latency": "285.56us",
+      "cpuSeconds": 36.05,
+      "cores": 3.57,
+      "cpuMsPer1000": 19.1,
+      "peak": 7553024,
+      "load": 9.68212890625
+     },
+     {
+      "rps": 181761.97,
+      "requests": 1825616,
+      "bad": 0,
+      "errs": "",
+      "latency": "675.29us",
+      "cpuSeconds": 31.9,
+      "cores": 3.17,
+      "cpuMsPer1000": 17.5,
+      "peak": 7585792,
+      "load": 10.09912109375
+     }
+    ],
+    "rps": 181761.97,
+    "cores": 3.17,
+    "cpuMsPer1000": 17.5,
+    "peak": 7995392,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "nuxt": {
+   "side": "nuxt",
+   "name": "Nuxt",
+   "version": "4.7.1",
+   "language": "TypeScript",
+   "counterKind": "client",
+   "when": "2026-12-08T20:15:44.279Z",
+   "startMs": 109,
+   "idle": 75022336,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 3,
+    "js": 189901,
+    "jsWire": 189901,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 153,
+    "html": 912,
+    "htmlWire": 912,
+    "css": 0,
+    "other": 0,
+    "all": 190813,
+    "allWire": 190813,
+    "files": [
+     [
+      "/_nuxt/Br9e4hjY.js",
+      281,
+      281
+     ],
+     [
+      "/_nuxt/C3J29PnC.js",
+      189620,
+      189620
+     ]
+    ],
+    "code": 190054,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 3,
+    "js": 189958,
+    "jsWire": 189958,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 153,
+    "html": 919,
+    "htmlWire": 919,
+    "css": 0,
+    "other": 0,
+    "all": 190877,
+    "allWire": 190877,
+    "files": [
+     [
+      "/_nuxt/CFrNd2Fq.js",
+      338,
+      338
+     ],
+     [
+      "/_nuxt/C3J29PnC.js",
+      189620,
+      189620
+     ]
+    ],
+    "code": 190111,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 92,
+   "counterAfter": {
+    "requests": 3,
+    "js": 189958,
+    "jsWire": 189958,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 153,
+    "html": 919,
+    "htmlWire": 919,
+    "css": 0,
+    "other": 0,
+    "all": 190877,
+    "allWire": 190877,
+    "files": [
+     [
+      "/_nuxt/CFrNd2Fq.js",
+      338,
+      338
+     ],
+     [
+      "/_nuxt/C3J29PnC.js",
+      189620,
+      189620
+     ]
+    ],
+    "code": 190111,
+    "sockets": []
+   },
+   "clickRequests": [],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": false,
+    "text": "Counter Count: 0 +1"
+   },
+   "afterBrowser": 77398016,
+   "load": {
+    "rounds": [
+     {
+      "rps": 9297.17,
+      "requests": 93489,
+      "bad": 0,
+      "errs": "",
+      "latency": "7.07ms",
+      "cpuSeconds": 14.2,
+      "cores": 1.41,
+      "cpuMsPer1000": 151.9,
+      "peak": 605667328,
+      "load": 7.91015625
+     },
+     {
+      "rps": 7805.81,
+      "requests": 78720,
+      "bad": 0,
+      "errs": "",
+      "latency": "10.78ms",
+      "cpuSeconds": 13.22,
+      "cores": 1.31,
+      "cpuMsPer1000": 167.9,
+      "peak": 605667328,
+      "load": 10.05029296875
+     },
+     {
+      "rps": 8039.83,
+      "requests": 81030,
+      "bad": 0,
+      "errs": "",
+      "latency": "8.44ms",
+      "cpuSeconds": 13.99,
+      "cores": 1.39,
+      "cpuMsPer1000": 172.7,
+      "peak": 397885440,
+      "load": 9.1259765625
+     }
+    ],
+    "rps": 8039.83,
+    "cores": 1.39,
+    "cpuMsPer1000": 167.9,
+    "peak": 605667328,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "phoenix": {
+   "side": "phoenix",
+   "name": "Phoenix LiveView",
+   "version": "1.8.17 + LiveView 1.2.15",
+   "language": "Elixir",
+   "counterKind": "server",
+   "when": "2026-12-08T20:16:32.561Z",
+   "startMs": 524,
+   "idle": 110526464,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 2,
+    "js": 153144,
+    "jsWire": 47344,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 517,
+    "htmlWire": 368,
+    "css": 0,
+    "other": 0,
+    "all": 153661,
+    "allWire": 47712,
+    "files": [
+     [
+      "/assets/js/app-c4dfb677564ef06ac1f4fd5bb373b5ee.js?vsn=d",
+      153144,
+      47344
+     ]
+    ],
+    "code": 153144,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 2,
+    "js": 153144,
+    "jsWire": 47344,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 1191,
+    "htmlWire": 800,
+    "css": 0,
+    "other": 0,
+    "all": 154335,
+    "allWire": 48144,
+    "files": [
+     [
+      "/assets/js/app-c4dfb677564ef06ac1f4fd5bb373b5ee.js?vsn=d",
+      153144,
+      47344
+     ]
+    ],
+    "code": 153144,
+    "sockets": [
+     {
+      "url": "/live/websocket?_csrf_token=JHZvKxMtCiw_IwdlA0M5V080fxc9OwswBC8IQwbfPbVQ7uSz8Z5FxuGo&_track_static%5B0%5D=http%3A%2F%2F127.0.0.1%3A8754%2Fassets%2Fjs%2Fapp-c4dfb677564ef06ac1f4fd5bb373b5ee.js%3Fvsn%3Dd&_mounts=0&_mount_attempts=0&_live_referer=undefined&vsn=2.0.0",
+      "sent": 2,
+      "received": 2,
+      "sentBytes": 937,
+      "receivedBytes": 315
+     }
+    ]
+   },
+   "counterWorks": true,
+   "threeClicksMs": 172,
+   "counterAfter": {
+    "requests": 2,
+    "js": 153144,
+    "jsWire": 47344,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 1191,
+    "htmlWire": 800,
+    "css": 0,
+    "other": 0,
+    "all": 154335,
+    "allWire": 48144,
+    "files": [
+     [
+      "/assets/js/app-c4dfb677564ef06ac1f4fd5bb373b5ee.js?vsn=d",
+      153144,
+      47344
+     ]
+    ],
+    "code": 153144,
+    "sockets": [
+     {
+      "url": "/live/websocket?_csrf_token=JHZvKxMtCiw_IwdlA0M5V080fxc9OwswBC8IQwbfPbVQ7uSz8Z5FxuGo&_track_static%5B0%5D=http%3A%2F%2F127.0.0.1%3A8754%2Fassets%2Fjs%2Fapp-c4dfb677564ef06ac1f4fd5bb373b5ee.js%3Fvsn%3Dd&_mounts=0&_mount_attempts=0&_live_referer=undefined&vsn=2.0.0",
+      "sent": 5,
+      "received": 5,
+      "sentBytes": 1225,
+      "receivedBytes": 597
+     }
+    ]
+   },
+   "clickRequests": [],
+   "clickFrames": 3,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": false,
+    "text": "Counter Count: 0 +1"
+   },
+   "afterBrowser": 44154880,
+   "load": {
+    "rounds": [
+     {
+      "rps": 54905.6,
+      "requests": 549528,
+      "bad": 0,
+      "errs": "",
+      "latency": "31.81ms",
+      "cpuSeconds": 48.29,
+      "cores": 4.82,
+      "cpuMsPer1000": 87.9,
+      "peak": 125337600,
+      "load": 11.5732421875
+     },
+     {
+      "rps": 67647.66,
+      "requests": 683327,
+      "bad": 0,
+      "errs": "",
+      "latency": "1.01ms",
+      "cpuSeconds": 66.9,
+      "cores": 6.62,
+      "cpuMsPer1000": 97.9,
+      "peak": 88408064,
+      "load": 11.8994140625
+     },
+     {
+      "rps": 67024.5,
+      "requests": 677492,
+      "bad": 0,
+      "errs": "",
+      "latency": "1.68ms",
+      "cpuSeconds": 64.18,
+      "cores": 6.35,
+      "cpuMsPer1000": 94.7,
+      "peak": 120422400,
+      "load": 12.57763671875
+     }
+    ],
+    "rps": 67024.5,
+    "cores": 6.35,
+    "cpuMsPer1000": 94.7,
+    "peak": 125337600,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "poem": {
+   "side": "poem",
+   "name": "Poem",
+   "version": "3.1.12",
+   "language": "Rust",
+   "counterKind": "form",
+   "when": "2026-12-08T20:17:20.483Z",
+   "startMs": 34,
+   "idle": 3751936,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 158,
+    "htmlWire": 158,
+    "css": 0,
+    "other": 0,
+    "all": 158,
+    "allWire": 158,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 247,
+    "htmlWire": 247,
+    "css": 0,
+    "other": 0,
+    "all": 247,
+    "allWire": 247,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 194,
+   "counterAfter": {
+    "requests": 4,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 988,
+    "htmlWire": 988,
+    "css": 0,
+    "other": 0,
+    "all": 988,
+    "allWire": 988,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "clickRequests": [
+    "200 html /counter 247",
+    "200 html /counter 247",
+    "200 html /counter 247"
+   ],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": true,
+    "text": "Counter Count: 1 +1"
+   },
+   "afterBrowser": 3276800,
+   "load": {
+    "rounds": [
+     {
+      "rps": 186979.48,
+      "requests": 1888435,
+      "bad": 0,
+      "errs": "",
+      "latency": "288.63us",
+      "cpuSeconds": 41.54,
+      "cores": 4.11,
+      "cpuMsPer1000": 22,
+      "peak": 7028736,
+      "load": 10.61767578125
+     },
+     {
+      "rps": 186916.19,
+      "requests": 1887858,
+      "bad": 0,
+      "errs": "",
+      "latency": "289.91us",
+      "cpuSeconds": 41.16,
+      "cores": 4.07,
+      "cpuMsPer1000": 21.8,
+      "peak": 7028736,
+      "load": 9.95654296875
+     },
+     {
+      "rps": 186600.64,
+      "requests": 1884625,
+      "bad": 0,
+      "errs": "",
+      "latency": "290.01us",
+      "cpuSeconds": 41.33,
+      "cores": 4.09,
+      "cpuMsPer1000": 21.9,
+      "peak": 6979584,
+      "load": 9.6552734375
+     }
+    ],
+    "rps": 186916.19,
+    "cores": 4.09,
+    "cpuMsPer1000": 21.9,
+    "peak": 7028736,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "quillo": {
+   "side": "quillo",
+   "name": "Quillo",
+   "version": "0.8.27",
+   "language": "Quillo",
+   "counterKind": "client",
+   "when": "2026-12-08T20:18:05.610Z",
+   "startMs": 88,
+   "idle": 20070400,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 158,
+    "htmlWire": 158,
+    "css": 0,
+    "other": 0,
+    "all": 158,
+    "allWire": 158,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 3,
+    "js": 22348,
+    "jsWire": 8631,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 3624,
+    "html": 3989,
+    "htmlWire": 1839,
+    "css": 0,
+    "other": 0,
+    "all": 26337,
+    "allWire": 10470,
+    "files": [
+     [
+      "/_quillo/b/ecfb69c14f360c96.js",
+      1122,
+      593
+     ],
+     [
+      "/_quillo/r/45287a4fe6d292db.js",
+      21226,
+      8038
+     ]
+    ],
+    "code": 25972,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 104,
+   "counterAfter": {
+    "requests": 3,
+    "js": 22348,
+    "jsWire": 8631,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 3624,
+    "html": 3989,
+    "htmlWire": 1839,
+    "css": 0,
+    "other": 0,
+    "all": 26337,
+    "allWire": 10470,
+    "files": [
+     [
+      "/_quillo/b/ecfb69c14f360c96.js",
+      1122,
+      593
+     ],
+     [
+      "/_quillo/r/45287a4fe6d292db.js",
+      21226,
+      8038
+     ]
+    ],
+    "code": 25972,
+    "sockets": []
+   },
+   "clickRequests": [],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": false,
+    "text": "Counter Count: 0 +1"
+   },
+   "afterBrowser": 17334272,
+   "load": {
+    "rounds": [
+     {
+      "rps": 192549.24,
+      "requests": 1945608,
+      "bad": 0,
+      "errs": "",
+      "latency": "423.30us",
+      "cpuSeconds": 9.64,
+      "cores": 0.95,
+      "cpuMsPer1000": 5,
+      "peak": 17448960,
+      "load": 7.17822265625
+     },
+     {
+      "rps": 196159.23,
+      "requests": 1981323,
+      "bad": 0,
+      "errs": "",
+      "latency": "333.96us",
+      "cpuSeconds": 9.95,
+      "cores": 0.98,
+      "cpuMsPer1000": 5,
+      "peak": 16367616,
+      "load": 6.60888671875
+     },
+     {
+      "rps": 210098.97,
+      "requests": 2121916,
+      "bad": 0,
+      "errs": "",
+      "latency": "301.81us",
+      "cpuSeconds": 10.05,
+      "cores": 0.99,
+      "cpuMsPer1000": 4.7,
+      "peak": 16367616,
+      "load": 6.12744140625
+     }
+    ],
+    "rps": 196159.23,
+    "cores": 0.98,
+    "cpuMsPer1000": 5,
+    "peak": 17448960,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "qwik": {
+   "side": "qwik",
+   "name": "Qwik",
+   "version": "1.20.5",
+   "language": "TypeScript",
+   "counterKind": "client",
+   "when": "2026-12-08T20:18:53.738Z",
+   "startMs": 179,
+   "idle": 83673088,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 6,
+    "js": 59206,
+    "jsWire": 59206,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 576,
+    "html": 2164,
+    "htmlWire": 2183,
+    "css": 0,
+    "other": 1083,
+    "all": 62453,
+    "allWire": 62472,
+    "files": [
+     [
+      "/build/q-BKZ00VYc.js",
+      3729,
+      3729
+     ],
+     [
+      "/build/q-naDMFAHy.js",
+      3100,
+      3100
+     ],
+     [
+      "/build/q-DRcbWKsa.js",
+      50140,
+      50140
+     ],
+     [
+      "/build/q-BoUwlUgV.js",
+      2237,
+      2237
+     ]
+    ],
+    "code": 59782,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 7,
+    "js": 59891,
+    "jsWire": 59891,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 619,
+    "html": 2337,
+    "htmlWire": 2356,
+    "css": 0,
+    "other": 1083,
+    "all": 63311,
+    "allWire": 63330,
+    "files": [
+     [
+      "/build/q-naDMFAHy.js",
+      3100,
+      3100
+     ],
+     [
+      "/build/q-BKZ00VYc.js",
+      3729,
+      3729
+     ],
+     [
+      "/build/q-DRcbWKsa.js",
+      50140,
+      50140
+     ],
+     [
+      "/build/q-BoUwlUgV.js",
+      2237,
+      2237
+     ],
+     [
+      "/build/q-GDlPFKT-.js",
+      685,
+      685
+     ]
+    ],
+    "code": 60510,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 193,
+   "counterAfter": {
+    "requests": 7,
+    "js": 59891,
+    "jsWire": 59891,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 619,
+    "html": 2337,
+    "htmlWire": 2356,
+    "css": 0,
+    "other": 1083,
+    "all": 63311,
+    "allWire": 63330,
+    "files": [
+     [
+      "/build/q-naDMFAHy.js",
+      3100,
+      3100
+     ],
+     [
+      "/build/q-BKZ00VYc.js",
+      3729,
+      3729
+     ],
+     [
+      "/build/q-DRcbWKsa.js",
+      50140,
+      50140
+     ],
+     [
+      "/build/q-BoUwlUgV.js",
+      2237,
+      2237
+     ],
+     [
+      "/build/q-GDlPFKT-.js",
+      685,
+      685
+     ]
+    ],
+    "code": 60510,
+    "sockets": []
+   },
+   "clickRequests": [],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": false,
+    "text": "Counter Count: 0 +1"
+   },
+   "afterBrowser": 78348288,
+   "load": {
+    "rounds": [
+     {
+      "rps": 10390.11,
+      "requests": 105004,
+      "bad": 0,
+      "errs": "",
+      "latency": "6.26ms",
+      "cpuSeconds": 11.93,
+      "cores": 1.18,
+      "cpuMsPer1000": 113.6,
+      "peak": 386056192,
+      "load": 4.58740234375
+     },
+     {
+      "rps": 10369.4,
+      "requests": 104796,
+      "bad": 0,
+      "errs": "",
+      "latency": "6.28ms",
+      "cpuSeconds": 11.93,
+      "cores": 1.18,
+      "cpuMsPer1000": 113.8,
+      "peak": 345751552,
+      "load": 4.41015625
+     },
+     {
+      "rps": 10296.48,
+      "requests": 103050,
+      "bad": 0,
+      "errs": "",
+      "latency": "6.36ms",
+      "cpuSeconds": 11.78,
+      "cores": 1.18,
+      "cpuMsPer1000": 114.3,
+      "peak": 344915968,
+      "load": 4.3466796875
+     }
+    ],
+    "rps": 10369.4,
+    "cores": 1.18,
+    "cpuMsPer1000": 113.8,
+    "peak": 386056192,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "rails": {
+   "side": "rails",
+   "name": "Rails + Hotwire",
+   "version": "8.1.4.1",
+   "language": "Ruby",
+   "counterKind": "client",
+   "when": "2026-12-08T20:19:42.794Z",
+   "startMs": 1050,
+   "idle": 97615872,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 9,
+    "js": 155479,
+    "jsWire": 155479,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 20,
+    "html": 1810,
+    "htmlWire": 1810,
+    "css": 491,
+    "other": 0,
+    "all": 157780,
+    "allWire": 157780,
+    "files": [
+     [
+      "/assets/controllers/application-3affb389.js",
+      218,
+      218
+     ],
+     [
+      "/assets/stimulus-loading-1fc53fe7.js",
+      3315,
+      3315
+     ],
+     [
+      "/assets/application-bfcdf840.js",
+      157,
+      157
+     ],
+     [
+      "/assets/stimulus.min-4b1e420e.js",
+      45657,
+      45657
+     ],
+     [
+      "/assets/controllers/counter_controller-6be14650.js",
+      281,
+      281
+     ],
+     [
+      "/assets/controllers/index-ee64e1f1.js",
+      272,
+      272
+     ],
+     [
+      "/assets/turbo.min-9fd88cd5.js",
+      105579,
+      105579
+     ]
+    ],
+    "code": 155499,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 9,
+    "js": 155479,
+    "jsWire": 155479,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 20,
+    "html": 1956,
+    "htmlWire": 1956,
+    "css": 491,
+    "other": 0,
+    "all": 157926,
+    "allWire": 157926,
+    "files": [
+     [
+      "/assets/stimulus.min-4b1e420e.js",
+      45657,
+      45657
+     ],
+     [
+      "/assets/stimulus-loading-1fc53fe7.js",
+      3315,
+      3315
+     ],
+     [
+      "/assets/turbo.min-9fd88cd5.js",
+      105579,
+      105579
+     ],
+     [
+      "/assets/controllers/application-3affb389.js",
+      218,
+      218
+     ],
+     [
+      "/assets/application-bfcdf840.js",
+      157,
+      157
+     ],
+     [
+      "/assets/controllers/index-ee64e1f1.js",
+      272,
+      272
+     ],
+     [
+      "/assets/controllers/counter_controller-6be14650.js",
+      281,
+      281
+     ]
+    ],
+    "code": 155499,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 81,
+   "counterAfter": {
+    "requests": 9,
+    "js": 155479,
+    "jsWire": 155479,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 20,
+    "html": 1956,
+    "htmlWire": 1956,
+    "css": 491,
+    "other": 0,
+    "all": 157926,
+    "allWire": 157926,
+    "files": [
+     [
+      "/assets/stimulus.min-4b1e420e.js",
+      45657,
+      45657
+     ],
+     [
+      "/assets/stimulus-loading-1fc53fe7.js",
+      3315,
+      3315
+     ],
+     [
+      "/assets/turbo.min-9fd88cd5.js",
+      105579,
+      105579
+     ],
+     [
+      "/assets/controllers/application-3affb389.js",
+      218,
+      218
+     ],
+     [
+      "/assets/application-bfcdf840.js",
+      157,
+      157
+     ],
+     [
+      "/assets/controllers/index-ee64e1f1.js",
+      272,
+      272
+     ],
+     [
+      "/assets/controllers/counter_controller-6be14650.js",
+      281,
+      281
+     ]
+    ],
+    "code": 155499,
+    "sockets": []
+   },
+   "clickRequests": [],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": false,
+    "text": "Counter Count: 0 +1"
+   },
+   "afterBrowser": 89784320,
+   "load": {
+    "rounds": [
+     {
+      "rps": 2940.81,
+      "requests": 29486,
+      "bad": 0,
+      "errs": "",
+      "latency": "22.62ms",
+      "cpuSeconds": 10.17,
+      "cores": 1.01,
+      "cpuMsPer1000": 344.9,
+      "peak": 107741184,
+      "load": 4.13623046875
+     },
+     {
+      "rps": 3966.21,
+      "requests": 40094,
+      "bad": 0,
+      "errs": "",
+      "latency": "16.01ms",
+      "cpuSeconds": 11.16,
+      "cores": 1.1,
+      "cpuMsPer1000": 278.3,
+      "peak": 108462080,
+      "load": 3.9755859375
+     },
+     {
+      "rps": 3855.36,
+      "requests": 38963,
+      "bad": 0,
+      "errs": "",
+      "latency": "16.49ms",
+      "cpuSeconds": 11.13,
+      "cores": 1.1,
+      "cpuMsPer1000": 285.7,
+      "peak": 111099904,
+      "load": 4.15869140625
+     }
+    ],
+    "rps": 3855.36,
+    "cores": 1.1,
+    "cpuMsPer1000": 285.7,
+    "peak": 111099904,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "react-router": {
+   "side": "react-router",
+   "name": "React Router",
+   "version": "8.5.3",
+   "language": "TypeScript",
+   "counterKind": "client",
+   "when": "2026-12-08T20:20:30.766Z",
+   "startMs": 188,
+   "idle": 94830592,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 5,
+    "js": 358338,
+    "jsWire": 115455,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 2525,
+    "html": 3146,
+    "htmlWire": 1155,
+    "css": 0,
+    "other": 0,
+    "all": 361484,
+    "allWire": 116610,
+    "files": [
+     [
+      "/assets/home-BlQe91NG.js",
+      286,
+      286
+     ],
+     [
+      "/assets/root-uJ9AuOSn.js",
+      11187,
+      4544
+     ],
+     [
+      "/assets/jsx-runtime-BzzgAr6z.js",
+      124351,
+      41008
+     ],
+     [
+      "/assets/entry.client-C0kVxj5u.js",
+      222514,
+      69617
+     ]
+    ],
+    "code": 360863,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 5,
+    "js": 358503,
+    "jsWire": 115620,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 2993,
+    "html": 3636,
+    "htmlWire": 1271,
+    "css": 0,
+    "other": 0,
+    "all": 362139,
+    "allWire": 116891,
+    "files": [
+     [
+      "/assets/counter-CGgE4tPC.js",
+      451,
+      451
+     ],
+     [
+      "/assets/root-uJ9AuOSn.js",
+      11187,
+      4544
+     ],
+     [
+      "/assets/jsx-runtime-BzzgAr6z.js",
+      124351,
+      41008
+     ],
+     [
+      "/assets/entry.client-C0kVxj5u.js",
+      222514,
+      69617
+     ]
+    ],
+    "code": 361496,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 97,
+   "counterAfter": {
+    "requests": 5,
+    "js": 358503,
+    "jsWire": 115620,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 2993,
+    "html": 3636,
+    "htmlWire": 1271,
+    "css": 0,
+    "other": 0,
+    "all": 362139,
+    "allWire": 116891,
+    "files": [
+     [
+      "/assets/counter-CGgE4tPC.js",
+      451,
+      451
+     ],
+     [
+      "/assets/root-uJ9AuOSn.js",
+      11187,
+      4544
+     ],
+     [
+      "/assets/jsx-runtime-BzzgAr6z.js",
+      124351,
+      41008
+     ],
+     [
+      "/assets/entry.client-C0kVxj5u.js",
+      222514,
+      69617
+     ]
+    ],
+    "code": 361496,
+    "sockets": []
+   },
+   "clickRequests": [],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": false,
+    "text": "Counter Count: 0 +1"
+   },
+   "afterBrowser": 70778880,
+   "load": {
+    "rounds": [
+     {
+      "rps": 7043.54,
+      "requests": 70621,
+      "bad": 0,
+      "errs": "",
+      "latency": "10.16ms",
+      "cpuSeconds": 11.86,
+      "cores": 1.18,
+      "cpuMsPer1000": 167.9,
+      "peak": 383549440,
+      "load": 5.47607421875
+     },
+     {
+      "rps": 8733.97,
+      "requests": 87534,
+      "bad": 0,
+      "errs": "",
+      "latency": "7.62ms",
+      "cpuSeconds": 11.18,
+      "cores": 1.11,
+      "cpuMsPer1000": 127.7,
+      "peak": 413138944,
+      "load": 5.39599609375
+     },
+     {
+      "rps": 9507.51,
+      "requests": 95306,
+      "bad": 0,
+      "errs": "",
+      "latency": "7.06ms",
+      "cpuSeconds": 11.33,
+      "cores": 1.13,
+      "cpuMsPer1000": 118.9,
+      "peak": 415662080,
+      "load": 5.2548828125
+     }
+    ],
+    "rps": 8733.97,
+    "cores": 1.13,
+    "cpuMsPer1000": 127.7,
+    "peak": 415662080,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "reflex": {
+   "side": "reflex",
+   "name": "Reflex",
+   "version": "0.11.0",
+   "language": "Python",
+   "counterKind": "server",
+   "when": "2026-12-08T20:21:20.263Z",
+   "startMs": 1829,
+   "idle": 174014464,
+   "idleProcesses": 3,
+   "helloShows": true,
+   "hello": {
+    "requests": 12,
+    "js": 796128,
+    "jsWire": 240342,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 3349,
+    "html": 7198,
+    "htmlWire": 2909,
+    "css": 698265,
+    "other": 0,
+    "all": 1501591,
+    "allWire": 325826,
+    "files": [
+     [
+      "/assets/react-dom-C1Trl0Td.js",
+      3863,
+      1390
+     ],
+     [
+      "/assets/manifest-8baced14.js",
+      2018,
+      482
+     ],
+     [
+      "/assets/errorBoundaries-DJAbRMkv.js",
+      32072,
+      11172
+     ],
+     [
+      "/assets/components-BkVO-4Gy.js",
+      86795,
+      28413
+     ],
+     [
+      "/assets/emotion-react.browser.esm-Df3cQleM.js",
+      20706,
+      8053
+     ],
+     [
+      "/assets/_index-bnqsQjQp.js",
+      392,
+      283
+     ],
+     [
+      "/assets/reflex-env-D5AbI9dq.js",
+      330,
+      222
+     ],
+     [
+      "/assets/entry.client-DMqNtF3h.js",
+      210909,
+      65420
+     ],
+     [
+      "/assets/context-CWIwbgtG.js",
+      106974,
+      32694
+     ],
+     [
+      "/assets/root-mtOLJfbW.js",
+      332069,
+      92213
+     ]
+    ],
+    "code": 799477,
+    "sockets": [
+     {
+      "url": "/_event/?token=97fad8de-ad8e-4e27-efca-1ace55d372fc&EIO=4&transport=websocket",
+      "sent": 1,
+      "received": 4,
+      "sentBytes": 321,
+      "receivedBytes": 1997
+     }
+    ]
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 13,
+    "js": 796579,
+    "jsWire": 240524,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 3369,
+    "html": 7236,
+    "htmlWire": 2923,
+    "css": 698265,
+    "other": 0,
+    "all": 1502080,
+    "allWire": 326022,
+    "files": [
+     [
+      "/assets/manifest-8baced14.js",
+      2018,
+      482
+     ],
+     [
+      "/assets/react-dom-C1Trl0Td.js",
+      3863,
+      1390
+     ],
+     [
+      "/assets/errorBoundaries-DJAbRMkv.js",
+      32072,
+      11172
+     ],
+     [
+      "/assets/components-BkVO-4Gy.js",
+      86795,
+      28413
+     ],
+     [
+      "/assets/entry.client-DMqNtF3h.js",
+      210909,
+      65420
+     ],
+     [
+      "/assets/_counter_._index-RSAS4tVr.js",
+      843,
+      465
+     ],
+     [
+      "/assets/reflex-env-D5AbI9dq.js",
+      330,
+      222
+     ],
+     [
+      "/assets/context-CWIwbgtG.js",
+      106974,
+      32694
+     ],
+     [
+      "/assets/emotion-react.browser.esm-Df3cQleM.js",
+      20706,
+      8053
+     ],
+     [
+      "/assets/root-mtOLJfbW.js",
+      332069,
+      92213
+     ]
+    ],
+    "code": 799948,
+    "sockets": [
+     {
+      "url": "/_event/?token=77e4213f-e772-458e-e56b-2c7351196304&EIO=4&transport=websocket",
+      "sent": 1,
+      "received": 4,
+      "sentBytes": 337,
+      "receivedBytes": 2035
+     }
+    ]
+   },
+   "counterWorks": true,
+   "threeClicksMs": 197,
+   "counterAfter": {
+    "requests": 13,
+    "js": 796579,
+    "jsWire": 240524,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 3369,
+    "html": 7236,
+    "htmlWire": 2923,
+    "css": 698265,
+    "other": 0,
+    "all": 1502080,
+    "allWire": 326022,
+    "files": [
+     [
+      "/assets/manifest-8baced14.js",
+      2018,
+      482
+     ],
+     [
+      "/assets/react-dom-C1Trl0Td.js",
+      3863,
+      1390
+     ],
+     [
+      "/assets/errorBoundaries-DJAbRMkv.js",
+      32072,
+      11172
+     ],
+     [
+      "/assets/components-BkVO-4Gy.js",
+      86795,
+      28413
+     ],
+     [
+      "/assets/entry.client-DMqNtF3h.js",
+      210909,
+      65420
+     ],
+     [
+      "/assets/_counter_._index-RSAS4tVr.js",
+      843,
+      465
+     ],
+     [
+      "/assets/reflex-env-D5AbI9dq.js",
+      330,
+      222
+     ],
+     [
+      "/assets/context-CWIwbgtG.js",
+      106974,
+      32694
+     ],
+     [
+      "/assets/emotion-react.browser.esm-Df3cQleM.js",
+      20706,
+      8053
+     ],
+     [
+      "/assets/root-mtOLJfbW.js",
+      332069,
+      92213
+     ]
+    ],
+    "code": 799948,
+    "sockets": [
+     {
+      "url": "/_event/?token=77e4213f-e772-458e-e56b-2c7351196304&EIO=4&transport=websocket",
+      "sent": 4,
+      "received": 7,
+      "sentBytes": 778,
+      "receivedBytes": 2341
+     }
+    ]
+   },
+   "clickRequests": [],
+   "clickFrames": 3,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": false,
+    "text": "Counter Count: 0 +1"
+   },
+   "afterBrowser": 124076032,
+   "load": {
+    "rounds": [
+     {
+      "rps": 2884.94,
+      "requests": 28932,
+      "bad": 0,
+      "errs": "",
+      "latency": "22.15ms",
+      "cpuSeconds": 22.51,
+      "cores": 2.24,
+      "cpuMsPer1000": 778,
+      "peak": 91865088,
+      "load": 4.89111328125
+     },
+     {
+      "rps": 3122.13,
+      "requests": 31313,
+      "bad": 0,
+      "errs": "",
+      "latency": "20.46ms",
+      "cpuSeconds": 22.49,
+      "cores": 2.24,
+      "cpuMsPer1000": 718.2,
+      "peak": 98811904,
+      "load": 4.67333984375
+     },
+     {
+      "rps": 3154.83,
+      "requests": 31626,
+      "bad": 0,
+      "errs": "",
+      "latency": "20.25ms",
+      "cpuSeconds": 22.22,
+      "cores": 2.22,
+      "cpuMsPer1000": 702.6,
+      "peak": 72433664,
+      "load": 5.55908203125
+     }
+    ],
+    "rps": 3122.13,
+    "cores": 2.24,
+    "cpuMsPer1000": 718.2,
+    "peak": 98811904,
+    "bad": 0,
+    "processes": 3
+   }
+  },
+  "rocket": {
+   "side": "rocket",
+   "name": "Rocket",
+   "version": "0.5.4",
+   "language": "Rust",
+   "counterKind": "form",
+   "when": "2026-12-08T20:22:08.145Z",
+   "startMs": 30,
+   "idle": 4390912,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 158,
+    "htmlWire": 158,
+    "css": 0,
+    "other": 0,
+    "all": 158,
+    "allWire": 158,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 247,
+    "htmlWire": 247,
+    "css": 0,
+    "other": 0,
+    "all": 247,
+    "allWire": 247,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 147,
+   "counterAfter": {
+    "requests": 4,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 988,
+    "htmlWire": 988,
+    "css": 0,
+    "other": 0,
+    "all": 988,
+    "allWire": 988,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "clickRequests": [
+    "200 html /counter 247",
+    "200 html /counter 247",
+    "200 html /counter 247"
+   ],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": true,
+    "text": "Counter Count: 1 +1"
+   },
+   "afterBrowser": 4112384,
+   "load": {
+    "rounds": [
+     {
+      "rps": 155970.5,
+      "requests": 1563790,
+      "bad": 0,
+      "errs": "",
+      "latency": "502.83us",
+      "cpuSeconds": 40.05,
+      "cores": 3.99,
+      "cpuMsPer1000": 25.6,
+      "peak": 7684096,
+      "load": 7.94091796875
+     },
+     {
+      "rps": 164746.38,
+      "requests": 1664534,
+      "bad": 0,
+      "errs": "",
+      "latency": "363.25us",
+      "cpuSeconds": 43.6,
+      "cores": 4.31,
+      "cpuMsPer1000": 26.2,
+      "peak": 7667712,
+      "load": 9.40673828125
+     },
+     {
+      "rps": 180500.38,
+      "requests": 1823187,
+      "bad": 0,
+      "errs": "",
+      "latency": "321.71us",
+      "cpuSeconds": 49.49,
+      "cores": 4.9,
+      "cpuMsPer1000": 27.1,
+      "peak": 7602176,
+      "load": 9.88525390625
+     }
+    ],
+    "rps": 164746.38,
+    "cores": 4.31,
+    "cpuMsPer1000": 26.2,
+    "peak": 7684096,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "salvo": {
+   "side": "salvo",
+   "name": "Salvo",
+   "version": "1.3.0",
+   "language": "Rust",
+   "counterKind": "form",
+   "when": "2026-12-08T20:22:52.970Z",
+   "startMs": 34,
+   "idle": 3670016,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 158,
+    "htmlWire": 158,
+    "css": 0,
+    "other": 0,
+    "all": 158,
+    "allWire": 158,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 247,
+    "htmlWire": 247,
+    "css": 0,
+    "other": 0,
+    "all": 247,
+    "allWire": 247,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 169,
+   "counterAfter": {
+    "requests": 4,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 988,
+    "htmlWire": 988,
+    "css": 0,
+    "other": 0,
+    "all": 988,
+    "allWire": 988,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "clickRequests": [
+    "200 html /counter 247",
+    "200 html /counter 247",
+    "200 html /counter 247"
+   ],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": true,
+    "text": "Counter Count: 1 +1"
+   },
+   "afterBrowser": 3342336,
+   "load": {
+    "rounds": [
+     {
+      "rps": 185016.82,
+      "requests": 1868594,
+      "bad": 0,
+      "errs": "",
+      "latency": "284.84us",
+      "cpuSeconds": 38.31,
+      "cores": 3.79,
+      "cpuMsPer1000": 20.5,
+      "peak": 6914048,
+      "load": 9.21826171875
+     },
+     {
+      "rps": 181587.61,
+      "requests": 1834124,
+      "bad": 0,
+      "errs": "",
+      "latency": "301.75us",
+      "cpuSeconds": 37.47,
+      "cores": 3.71,
+      "cpuMsPer1000": 20.4,
+      "peak": 6815744,
+      "load": 9.41162109375
+     },
+     {
+      "rps": 176152.47,
+      "requests": 1779160,
+      "bad": 0,
+      "errs": "",
+      "latency": "324.81us",
+      "cpuSeconds": 34.77,
+      "cores": 3.44,
+      "cpuMsPer1000": 19.5,
+      "peak": 6864896,
+      "load": 10.603515625
+     }
+    ],
+    "rps": 181587.61,
+    "cores": 3.71,
+    "cpuMsPer1000": 20.4,
+    "peak": 6914048,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "solidstart": {
+   "side": "solidstart",
+   "name": "SolidStart",
+   "version": "2.2.4",
+   "language": "TypeScript",
+   "counterKind": "client",
+   "when": "2026-12-08T20:23:38.154Z",
+   "startMs": 77,
+   "idle": 62750720,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 5,
+    "js": 44065,
+    "jsWire": 44065,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 366,
+    "html": 1170,
+    "htmlWire": 1183,
+    "css": 0,
+    "other": 0,
+    "all": 45235,
+    "allWire": 45248,
+    "files": [
+     [
+      "/_build/assets/index-C1phIeNx.js",
+      194,
+      194
+     ],
+     [
+      "/_build/assets/HttpStatusCode-Ucc3x8Nw.js",
+      29,
+      29
+     ],
+     [
+      "/_build/assets/dist-8XdKFZPr.js",
+      25659,
+      25659
+     ],
+     [
+      "/_build/assets/entry-client-BTa1PtEX.js",
+      18183,
+      18183
+     ]
+    ],
+    "code": 44431,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 5,
+    "js": 44276,
+    "jsWire": 44276,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 716,
+    "html": 1593,
+    "htmlWire": 1606,
+    "css": 0,
+    "other": 0,
+    "all": 45869,
+    "allWire": 45882,
+    "files": [
+     [
+      "/_build/assets/HttpStatusCode-Ucc3x8Nw.js",
+      29,
+      29
+     ],
+     [
+      "/_build/assets/counter-DGbUuHaY.js",
+      405,
+      405
+     ],
+     [
+      "/_build/assets/entry-client-BTa1PtEX.js",
+      18183,
+      18183
+     ],
+     [
+      "/_build/assets/dist-8XdKFZPr.js",
+      25659,
+      25659
+     ]
+    ],
+    "code": 44992,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 115,
+   "counterAfter": {
+    "requests": 5,
+    "js": 44276,
+    "jsWire": 44276,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 716,
+    "html": 1593,
+    "htmlWire": 1606,
+    "css": 0,
+    "other": 0,
+    "all": 45869,
+    "allWire": 45882,
+    "files": [
+     [
+      "/_build/assets/HttpStatusCode-Ucc3x8Nw.js",
+      29,
+      29
+     ],
+     [
+      "/_build/assets/counter-DGbUuHaY.js",
+      405,
+      405
+     ],
+     [
+      "/_build/assets/entry-client-BTa1PtEX.js",
+      18183,
+      18183
+     ],
+     [
+      "/_build/assets/dist-8XdKFZPr.js",
+      25659,
+      25659
+     ]
+    ],
+    "code": 44992,
+    "sockets": []
+   },
+   "clickRequests": [],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": false,
+    "text": "Counter Count: 0 +1"
+   },
+   "afterBrowser": 58195968,
+   "load": {
+    "rounds": [
+     {
+      "rps": 21133,
+      "requests": 212081,
+      "bad": 0,
+      "errs": "",
+      "latency": "3.08ms",
+      "cpuSeconds": 15.7,
+      "cores": 1.56,
+      "cpuMsPer1000": 74,
+      "peak": 304300032,
+      "load": 7.51953125
+     },
+     {
+      "rps": 20992.2,
+      "requests": 210505,
+      "bad": 0,
+      "errs": "",
+      "latency": "3.12ms",
+      "cpuSeconds": 15.49,
+      "cores": 1.54,
+      "cpuMsPer1000": 73.6,
+      "peak": 305004544,
+      "load": 6.97802734375
+     },
+     {
+      "rps": 20319.57,
+      "requests": 205384,
+      "bad": 0,
+      "errs": "",
+      "latency": "3.22ms",
+      "cpuSeconds": 15.73,
+      "cores": 1.56,
+      "cpuMsPer1000": 76.6,
+      "peak": 289472512,
+      "load": 6.51953125
+     }
+    ],
+    "rps": 20992.2,
+    "cores": 1.56,
+    "cpuMsPer1000": 74,
+    "peak": 305004544,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "streamlit": {
+   "side": "streamlit",
+   "name": "Streamlit",
+   "version": "1.68.0",
+   "language": "Python",
+   "counterKind": "server",
+   "when": "2026-12-08T20:24:27.354Z",
+   "startMs": 423,
+   "idle": 69353472,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 69,
+    "js": 2192251,
+    "jsWire": 2192251,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 41,
+    "html": 7863,
+    "htmlWire": 7863,
+    "css": 27389,
+    "other": 545867,
+    "all": 2773370,
+    "allWire": 2774096,
+    "files": [
+     [
+      "/static/js/rolldown-runtime.BCiCTKAo.js",
+      1301,
+      1301
+     ],
+     [
+      "/static/js/loglevel.DMC__dHv.js",
+      3247,
+      3247
+     ],
+     [
+      "/static/js/emotion-is-prop-valid.esm.CkL99N7j.js",
+      10871,
+      10871
+     ],
+     [
+      "/static/js/emotion-styled.browser.esm.DdOkyKg_.js",
+      21679,
+      21679
+     ],
+     [
+      "/static/js/src.ClCGuae5.js",
+      1177,
+      1177
+     ],
+     [
+      "/static/js/emotion-react.browser.esm.CEUlsMCX.js",
+      1447,
+      1447
+     ],
+     [
+      "/static/js/react-dom.BDXZ-XiQ.js",
+      132685,
+      132685
+     ],
+     [
+      "/static/js/opacities.DhKNnb5h.js",
+      19761,
+      19761
+     ],
+     [
+      "/static/js/index.esm.DXsdF8JE.js",
+      2471,
+      2471
+     ],
+     [
+      "/static/js/isSymbol.CmW3dkoN.js",
+      750,
+      750
+     ],
+     [
+      "/static/js/toString.tRXNBxtF.js",
+      419,
+      419
+     ],
+     [
+      "/static/js/useFloatingOverlay.CP0vnT3Y.js",
+      42028,
+      42028
+     ],
+     [
+      "/static/js/isArrayLike.Crw2F5li.js",
+      668,
+      668
+     ],
+     [
+      "/static/js/_isIterateeCall.BUStsXAd.js",
+      854,
+      854
+     ],
+     [
+      "/static/js/merge.UVaQM33U.js",
+      6505,
+      6505
+     ],
+     [
+      "/static/js/index.B9VuHhD9.js",
+      493740,
+      493740
+     ],
+     [
+      "/static/js/_baseIsEqual.DbgDhXDg.js",
+      3361,
+      3361
+     ],
+     [
+      "/static/js/isArrayLikeObject.B3Zf3PTL.js",
+      9715,
+      9715
+     ],
+     [
+      "/static/js/_baseProperty.BV6HSwpm.js",
+      63,
+      63
+     ],
+     [
+      "/static/js/_baseEach.Djjnd8dk.js",
+      1823,
+      1823
+     ],
+     [
+      "/static/js/_baseFlatten.BT1b7GzZ.js",
+      381,
+      381
+     ],
+     [
+      "/static/js/last.DjMxJDuI.js",
+      284,
+      284
+     ],
+     [
+      "/static/js/preload-helper.DclECHGd.js",
+      1630,
+      1630
+     ],
+     [
+      "/static/js/types.DosXGzv6.js",
+      124,
+      124
+     ],
+     [
+      "/static/js/utils.0NA66_kM.js",
+      761,
+      761
+     ],
+     [
+      "/static/js/utils.B78EbIn7.js",
+      47841,
+      47841
+     ],
+     [
+      "/static/js/Icon.BYKlK623.js",
+      2603,
+      2603
+     ],
+     [
+      "/static/js/FlexContext.D-o3eMJx.js",
+      1195,
+      1195
+     ],
+     [
+      "/static/js/DynamicIcon.DVXbzTTf.js",
+      3387,
+      3387
+     ],
+     [
+      "/static/js/protobuf.BrVScyvG.js",
+      932188,
+      932188
+     ],
+     [
+      "/static/js/useCrossOriginAttribute.54coxih1.js",
+      267,
+      267
+     ],
+     [
+      "/static/js/useEmotionTheme.CMOlE5Fg.js",
+      85,
+      85
+     ],
+     [
+      "/static/js/UriUtil.C29n9yRE.js",
+      19007,
+      19007
+     ],
+     [
+      "/static/js/NumberFormatter.nhsGk7J2.js",
+      1980,
+      1980
+     ],
+     [
+      "/static/js/styled-components.ClXvg8BW.js",
+      73147,
+      73147
+     ],
+     [
+      "/static/js/useLabel.tlTLYN3h.js",
+      734,
+      734
+     ],
+     [
+      "/static/js/number.Df23a8RE.js",
+      880,
+      880
+     ],
+     [
+      "/static/js/ProgressBar.6QA0EMl3.js",
+      1398,
+      1398
+     ],
+     [
+      "/static/js/LiveAnnouncer.DqwBS7wl.js",
+      3832,
+      3832
+     ],
+     [
+      "/static/js/shim.DT7uHSse.js",
+      884,
+      884
+     ],
+     [
+      "/static/js/Text.D70btsHu.js",
+      1418,
+      1418
+     ],
+     [
+      "/static/js/useDescription.BCYC8tDd.js",
+      3611,
+      3611
+     ],
+     [
+      "/static/js/useCollection.1JIuYhOx.js",
+      42905,
+      42905
+     ],
+     [
+      "/static/js/BaseButton.Cgm4HJVd.js",
+      1305,
+      1305
+     ],
+     [
+      "/static/js/Tooltip.BCQPWTDR.js",
+      6091,
+      6091
+     ],
+     [
+      "/static/js/lib.DTkPmFNq.js",
+      2458,
+      2458
+     ],
+     [
+      "/static/js/lib.BsvoAB7F.js",
+      3383,
+      3383
+     ],
+     [
+      "/static/js/lib.BRCtjBvA.js",
+      1404,
+      1404
+     ],
+     [
+      "/static/js/space-separated-tokens.tMK6mh18.js",
+      19061,
+      19061
+     ],
+     [
+      "/static/js/ErrorElement.DS8-NAbb.js",
+      7359,
+      7359
+     ],
+     [
+      "/static/js/useTimeout.odDhD3su.js",
+      649,
+      649
+     ],
+     [
+      "/static/js/FormClearHelper.2Q43D8HU.js",
+      771,
+      771
+     ],
+     [
+      "/static/js/useResizeObserver.CWV4GVHX.js",
+      1311,
+      1311
+     ],
+     [
+      "/static/js/useCopyToClipboard.Cdni2W2w.js",
+      619,
+      619
+     ],
+     [
+      "/static/js/useRequiredContext.fKi1tqMI.js",
+      267,
+      267
+     ],
+     [
+      "/static/js/Check.esm.CeqZ8xvw.js",
+      602,
+      602
+     ],
+     [
+      "/static/js/ContentCopy.esm.qR7CUFED.js",
+      678,
+      678
+     ],
+     [
+      "/static/js/Toolbar.CE-ZIp-g.js",
+      2504,
+      2504
+     ],
+     [
+      "/static/js/StreamlitMarkdown.eCCPkCpI.js",
+      248682,
+      248682
+     ]
+    ],
+    "code": 2192292,
+    "sockets": [
+     {
+      "url": "/_stcore/stream",
+      "sent": 1,
+      "received": 9,
+      "sentBytes": 73,
+      "receivedBytes": 1678
+     }
+    ]
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 72,
+    "js": 2193299,
+    "jsWire": 2193299,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 41,
+    "html": 7863,
+    "htmlWire": 2400,
+    "css": 27389,
+    "other": 545885,
+    "all": 2774436,
+    "allWire": 2769693,
+    "files": [
+     [
+      "/static/js/rolldown-runtime.BCiCTKAo.js",
+      1301,
+      1301
+     ],
+     [
+      "/static/js/emotion-styled.browser.esm.DdOkyKg_.js",
+      21679,
+      21679
+     ],
+     [
+      "/static/js/emotion-is-prop-valid.esm.CkL99N7j.js",
+      10871,
+      10871
+     ],
+     [
+      "/static/js/loglevel.DMC__dHv.js",
+      3247,
+      3247
+     ],
+     [
+      "/static/js/emotion-react.browser.esm.CEUlsMCX.js",
+      1447,
+      1447
+     ],
+     [
+      "/static/js/src.ClCGuae5.js",
+      1177,
+      1177
+     ],
+     [
+      "/static/js/opacities.DhKNnb5h.js",
+      19761,
+      19761
+     ],
+     [
+      "/static/js/react-dom.BDXZ-XiQ.js",
+      132685,
+      132685
+     ],
+     [
+      "/static/js/index.esm.DXsdF8JE.js",
+      2471,
+      2471
+     ],
+     [
+      "/static/js/index.B9VuHhD9.js",
+      493740,
+      493740
+     ],
+     [
+      "/static/js/isSymbol.CmW3dkoN.js",
+      750,
+      750
+     ],
+     [
+      "/static/js/toString.tRXNBxtF.js",
+      419,
+      419
+     ],
+     [
+      "/static/js/useFloatingOverlay.CP0vnT3Y.js",
+      42028,
+      42028
+     ],
+     [
+      "/static/js/_isIterateeCall.BUStsXAd.js",
+      854,
+      854
+     ],
+     [
+      "/static/js/isArrayLike.Crw2F5li.js",
+      668,
+      668
+     ],
+     [
+      "/static/js/isArrayLikeObject.B3Zf3PTL.js",
+      9715,
+      9715
+     ],
+     [
+      "/static/js/merge.UVaQM33U.js",
+      6505,
+      6505
+     ],
+     [
+      "/static/js/_baseIsEqual.DbgDhXDg.js",
+      3361,
+      3361
+     ],
+     [
+      "/static/js/_baseEach.Djjnd8dk.js",
+      1823,
+      1823
+     ],
+     [
+      "/static/js/_baseProperty.BV6HSwpm.js",
+      63,
+      63
+     ],
+     [
+      "/static/js/_baseFlatten.BT1b7GzZ.js",
+      381,
+      381
+     ],
+     [
+      "/static/js/last.DjMxJDuI.js",
+      284,
+      284
+     ],
+     [
+      "/static/js/preload-helper.DclECHGd.js",
+      1630,
+      1630
+     ],
+     [
+      "/static/js/types.DosXGzv6.js",
+      124,
+      124
+     ],
+     [
+      "/static/js/utils.B78EbIn7.js",
+      47841,
+      47841
+     ],
+     [
+      "/static/js/FlexContext.D-o3eMJx.js",
+      1195,
+      1195
+     ],
+     [
+      "/static/js/utils.0NA66_kM.js",
+      761,
+      761
+     ],
+     [
+      "/static/js/Icon.BYKlK623.js",
+      2603,
+      2603
+     ],
+     [
+      "/static/js/DynamicIcon.DVXbzTTf.js",
+      3387,
+      3387
+     ],
+     [
+      "/static/js/protobuf.BrVScyvG.js",
+      932188,
+      932188
+     ],
+     [
+      "/static/js/UriUtil.C29n9yRE.js",
+      19007,
+      19007
+     ],
+     [
+      "/static/js/useLabel.tlTLYN3h.js",
+      734,
+      734
+     ],
+     [
+      "/static/js/useCrossOriginAttribute.54coxih1.js",
+      267,
+      267
+     ],
+     [
+      "/static/js/useEmotionTheme.CMOlE5Fg.js",
+      85,
+      85
+     ],
+     [
+      "/static/js/styled-components.ClXvg8BW.js",
+      73147,
+      73147
+     ],
+     [
+      "/static/js/NumberFormatter.nhsGk7J2.js",
+      1980,
+      1980
+     ],
+     [
+      "/static/js/number.Df23a8RE.js",
+      880,
+      880
+     ],
+     [
+      "/static/js/LiveAnnouncer.DqwBS7wl.js",
+      3832,
+      3832
+     ],
+     [
+      "/static/js/ProgressBar.6QA0EMl3.js",
+      1398,
+      1398
+     ],
+     [
+      "/static/js/shim.DT7uHSse.js",
+      884,
+      884
+     ],
+     [
+      "/static/js/useDescription.BCYC8tDd.js",
+      3611,
+      3611
+     ],
+     [
+      "/static/js/Text.D70btsHu.js",
+      1418,
+      1418
+     ],
+     [
+      "/static/js/Tooltip.BCQPWTDR.js",
+      6091,
+      6091
+     ],
+     [
+      "/static/js/useCollection.1JIuYhOx.js",
+      42905,
+      42905
+     ],
+     [
+      "/static/js/BaseButton.Cgm4HJVd.js",
+      1305,
+      1305
+     ],
+     [
+      "/static/js/lib.DTkPmFNq.js",
+      2458,
+      2458
+     ],
+     [
+      "/static/js/lib.BRCtjBvA.js",
+      1404,
+      1404
+     ],
+     [
+      "/static/js/lib.BsvoAB7F.js",
+      3383,
+      3383
+     ],
+     [
+      "/static/js/ErrorElement.DS8-NAbb.js",
+      7359,
+      7359
+     ],
+     [
+      "/static/js/space-separated-tokens.tMK6mh18.js",
+      19061,
+      19061
+     ],
+     [
+      "/static/js/FormClearHelper.2Q43D8HU.js",
+      771,
+      771
+     ],
+     [
+      "/static/js/useTimeout.odDhD3su.js",
+      649,
+      649
+     ],
+     [
+      "/static/js/useResizeObserver.CWV4GVHX.js",
+      1311,
+      1311
+     ],
+     [
+      "/static/js/useCopyToClipboard.Cdni2W2w.js",
+      619,
+      619
+     ],
+     [
+      "/static/js/Check.esm.CeqZ8xvw.js",
+      602,
+      602
+     ],
+     [
+      "/static/js/ContentCopy.esm.qR7CUFED.js",
+      678,
+      678
+     ],
+     [
+      "/static/js/useRequiredContext.fKi1tqMI.js",
+      267,
+      267
+     ],
+     [
+      "/static/js/Toolbar.CE-ZIp-g.js",
+      2504,
+      2504
+     ],
+     [
+      "/static/js/StreamlitMarkdown.eCCPkCpI.js",
+      248682,
+      248682
+     ],
+     [
+      "/static/js/Button.DRdifTTg.js",
+      1048,
+      1048
+     ]
+    ],
+    "code": 2193340,
+    "sockets": [
+     {
+      "url": "/_stcore/stream",
+      "sent": 1,
+      "received": 9,
+      "sentBytes": 89,
+      "receivedBytes": 1676
+     }
+    ]
+   },
+   "counterWorks": true,
+   "threeClicksMs": 313,
+   "counterAfter": {
+    "requests": 78,
+    "js": 2193299,
+    "jsWire": 2193299,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 41,
+    "html": 7863,
+    "htmlWire": 2400,
+    "css": 27389,
+    "other": 546203,
+    "all": 2774754,
+    "allWire": 2770660,
+    "files": [
+     [
+      "/static/js/rolldown-runtime.BCiCTKAo.js",
+      1301,
+      1301
+     ],
+     [
+      "/static/js/emotion-styled.browser.esm.DdOkyKg_.js",
+      21679,
+      21679
+     ],
+     [
+      "/static/js/emotion-is-prop-valid.esm.CkL99N7j.js",
+      10871,
+      10871
+     ],
+     [
+      "/static/js/loglevel.DMC__dHv.js",
+      3247,
+      3247
+     ],
+     [
+      "/static/js/emotion-react.browser.esm.CEUlsMCX.js",
+      1447,
+      1447
+     ],
+     [
+      "/static/js/src.ClCGuae5.js",
+      1177,
+      1177
+     ],
+     [
+      "/static/js/opacities.DhKNnb5h.js",
+      19761,
+      19761
+     ],
+     [
+      "/static/js/react-dom.BDXZ-XiQ.js",
+      132685,
+      132685
+     ],
+     [
+      "/static/js/index.esm.DXsdF8JE.js",
+      2471,
+      2471
+     ],
+     [
+      "/static/js/index.B9VuHhD9.js",
+      493740,
+      493740
+     ],
+     [
+      "/static/js/isSymbol.CmW3dkoN.js",
+      750,
+      750
+     ],
+     [
+      "/static/js/toString.tRXNBxtF.js",
+      419,
+      419
+     ],
+     [
+      "/static/js/useFloatingOverlay.CP0vnT3Y.js",
+      42028,
+      42028
+     ],
+     [
+      "/static/js/_isIterateeCall.BUStsXAd.js",
+      854,
+      854
+     ],
+     [
+      "/static/js/isArrayLike.Crw2F5li.js",
+      668,
+      668
+     ],
+     [
+      "/static/js/isArrayLikeObject.B3Zf3PTL.js",
+      9715,
+      9715
+     ],
+     [
+      "/static/js/merge.UVaQM33U.js",
+      6505,
+      6505
+     ],
+     [
+      "/static/js/_baseIsEqual.DbgDhXDg.js",
+      3361,
+      3361
+     ],
+     [
+      "/static/js/_baseEach.Djjnd8dk.js",
+      1823,
+      1823
+     ],
+     [
+      "/static/js/_baseProperty.BV6HSwpm.js",
+      63,
+      63
+     ],
+     [
+      "/static/js/_baseFlatten.BT1b7GzZ.js",
+      381,
+      381
+     ],
+     [
+      "/static/js/last.DjMxJDuI.js",
+      284,
+      284
+     ],
+     [
+      "/static/js/preload-helper.DclECHGd.js",
+      1630,
+      1630
+     ],
+     [
+      "/static/js/types.DosXGzv6.js",
+      124,
+      124
+     ],
+     [
+      "/static/js/utils.B78EbIn7.js",
+      47841,
+      47841
+     ],
+     [
+      "/static/js/FlexContext.D-o3eMJx.js",
+      1195,
+      1195
+     ],
+     [
+      "/static/js/utils.0NA66_kM.js",
+      761,
+      761
+     ],
+     [
+      "/static/js/Icon.BYKlK623.js",
+      2603,
+      2603
+     ],
+     [
+      "/static/js/DynamicIcon.DVXbzTTf.js",
+      3387,
+      3387
+     ],
+     [
+      "/static/js/protobuf.BrVScyvG.js",
+      932188,
+      932188
+     ],
+     [
+      "/static/js/UriUtil.C29n9yRE.js",
+      19007,
+      19007
+     ],
+     [
+      "/static/js/useLabel.tlTLYN3h.js",
+      734,
+      734
+     ],
+     [
+      "/static/js/useCrossOriginAttribute.54coxih1.js",
+      267,
+      267
+     ],
+     [
+      "/static/js/useEmotionTheme.CMOlE5Fg.js",
+      85,
+      85
+     ],
+     [
+      "/static/js/styled-components.ClXvg8BW.js",
+      73147,
+      73147
+     ],
+     [
+      "/static/js/NumberFormatter.nhsGk7J2.js",
+      1980,
+      1980
+     ],
+     [
+      "/static/js/number.Df23a8RE.js",
+      880,
+      880
+     ],
+     [
+      "/static/js/LiveAnnouncer.DqwBS7wl.js",
+      3832,
+      3832
+     ],
+     [
+      "/static/js/ProgressBar.6QA0EMl3.js",
+      1398,
+      1398
+     ],
+     [
+      "/static/js/shim.DT7uHSse.js",
+      884,
+      884
+     ],
+     [
+      "/static/js/useDescription.BCYC8tDd.js",
+      3611,
+      3611
+     ],
+     [
+      "/static/js/Text.D70btsHu.js",
+      1418,
+      1418
+     ],
+     [
+      "/static/js/Tooltip.BCQPWTDR.js",
+      6091,
+      6091
+     ],
+     [
+      "/static/js/useCollection.1JIuYhOx.js",
+      42905,
+      42905
+     ],
+     [
+      "/static/js/BaseButton.Cgm4HJVd.js",
+      1305,
+      1305
+     ],
+     [
+      "/static/js/lib.DTkPmFNq.js",
+      2458,
+      2458
+     ],
+     [
+      "/static/js/lib.BRCtjBvA.js",
+      1404,
+      1404
+     ],
+     [
+      "/static/js/lib.BsvoAB7F.js",
+      3383,
+      3383
+     ],
+     [
+      "/static/js/ErrorElement.DS8-NAbb.js",
+      7359,
+      7359
+     ],
+     [
+      "/static/js/space-separated-tokens.tMK6mh18.js",
+      19061,
+      19061
+     ],
+     [
+      "/static/js/FormClearHelper.2Q43D8HU.js",
+      771,
+      771
+     ],
+     [
+      "/static/js/useTimeout.odDhD3su.js",
+      649,
+      649
+     ],
+     [
+      "/static/js/useResizeObserver.CWV4GVHX.js",
+      1311,
+      1311
+     ],
+     [
+      "/static/js/useCopyToClipboard.Cdni2W2w.js",
+      619,
+      619
+     ],
+     [
+      "/static/js/Check.esm.CeqZ8xvw.js",
+      602,
+      602
+     ],
+     [
+      "/static/js/ContentCopy.esm.qR7CUFED.js",
+      678,
+      678
+     ],
+     [
+      "/static/js/useRequiredContext.fKi1tqMI.js",
+      267,
+      267
+     ],
+     [
+      "/static/js/Toolbar.CE-ZIp-g.js",
+      2504,
+      2504
+     ],
+     [
+      "/static/js/StreamlitMarkdown.eCCPkCpI.js",
+      248682,
+      248682
+     ],
+     [
+      "/static/js/Button.DRdifTTg.js",
+      1048,
+      1048
+     ]
+    ],
+    "code": 2193340,
+    "sockets": [
+     {
+      "url": "/_stcore/stream",
+      "sent": 4,
+      "received": 36,
+      "sentBytes": 578,
+      "receivedBytes": 6852
+     }
+    ]
+   },
+   "clickRequests": [
+    "200 other https://webhooks.fivetran.com/webhooks/615b5e5c-9fde-4c75-a034-f642dba74c1f 53",
+    "200 other https://webhooks.fivetran.com/webhooks/615b5e5c-9fde-4c75-a034-f642dba74c1f 53",
+    "200 other https://webhooks.fivetran.com/webhooks/615b5e5c-9fde-4c75-a034-f642dba74c1f 53",
+    "200 other https://webhooks.fivetran.com/webhooks/615b5e5c-9fde-4c75-a034-f642dba74c1f 53",
+    "200 other https://webhooks.fivetran.com/webhooks/615b5e5c-9fde-4c75-a034-f642dba74c1f 53",
+    "200 other https://webhooks.fivetran.com/webhooks/615b5e5c-9fde-4c75-a034-f642dba74c1f 53"
+   ],
+   "clickFrames": 3,
+   "nojs": {
+    "hello": false,
+    "counterShows": false,
+    "button": false,
+    "counterWorks": false,
+    "text": "You need to enable JavaScript to run this app. Reading this without a browser? A Streamlit app can also offer its contents and interactions as JSON over HTTP, the recommended way for AI agents and oth"
+   },
+   "afterBrowser": 69779456,
+   "load": {
+    "rounds": [
+     {
+      "rps": 3262.04,
+      "requests": 32668,
+      "bad": 0,
+      "errs": "",
+      "latency": "19.65ms",
+      "cpuSeconds": 13.35,
+      "cores": 1.33,
+      "cpuMsPer1000": 408.7,
+      "peak": 81084416,
+      "load": 5.3173828125
+     },
+     {
+      "rps": 3249.51,
+      "requests": 32847,
+      "bad": 0,
+      "errs": "",
+      "latency": "19.67ms",
+      "cpuSeconds": 13.32,
+      "cores": 1.32,
+      "cpuMsPer1000": 405.5,
+      "peak": 81166336,
+      "load": 5.126953125
+     },
+     {
+      "rps": 3354.72,
+      "requests": 33898,
+      "bad": 0,
+      "errs": "",
+      "latency": "18.94ms",
+      "cpuSeconds": 13.51,
+      "cores": 1.34,
+      "cpuMsPer1000": 398.5,
+      "peak": 81051648,
+      "load": 5.0400390625
+     }
+    ],
+    "rps": 3262.04,
+    "cores": 1.33,
+    "cpuMsPer1000": 405.5,
+    "peak": 81166336,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "sveltekit": {
+   "side": "sveltekit",
+   "name": "SvelteKit",
+   "version": "3.5.2",
+   "language": "TypeScript",
+   "counterKind": "client",
+   "when": "2026-12-08T20:25:19.158Z",
+   "startMs": 67,
+   "idle": 52248576,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 11,
+    "js": 84601,
+    "jsWire": 29958,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 532,
+    "html": 1766,
+    "htmlWire": 1766,
+    "css": 0,
+    "other": 0,
+    "all": 86367,
+    "allWire": 31724,
+    "files": [
+     [
+      "/_app/immutable/entry/start.Dx78-t2C.js",
+      522,
+      304
+     ],
+     [
+      "/_app/immutable/chunks/eLqsRZVe.js",
+      4439,
+      1779
+     ],
+     [
+      "/_app/immutable/chunks/DUTjbZNf.js",
+      1732,
+      765
+     ],
+     [
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      65,
+      60
+     ],
+     [
+      "/_app/immutable/chunks/BGNZ_jiZ.js",
+      37555,
+      12579
+     ],
+     [
+      "/_app/immutable/chunks/CiFNw0ht.js",
+      38388,
+      13462
+     ],
+     [
+      "/_app/immutable/entry/app.DfrtMWMV.js",
+      1186,
+      523
+     ],
+     [
+      "/_app/immutable/nodes/0.DqBU210_.js",
+      146,
+      118
+     ],
+     [
+      "/_app/immutable/nodes/2.D9XLCsnT.js",
+      246,
+      167
+     ],
+     [
+      "/_app/immutable/nodes/1.Bt-Jxf0v.js",
+      322,
+      201
+     ]
+    ],
+    "code": 85133,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 11,
+    "js": 84771,
+    "jsWire": 30051,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 532,
+    "html": 1767,
+    "htmlWire": 1767,
+    "css": 0,
+    "other": 0,
+    "all": 86538,
+    "allWire": 31818,
+    "files": [
+     [
+      "/_app/immutable/entry/start.Dx78-t2C.js",
+      522,
+      304
+     ],
+     [
+      "/_app/immutable/chunks/DUTjbZNf.js",
+      1732,
+      765
+     ],
+     [
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      65,
+      60
+     ],
+     [
+      "/_app/immutable/chunks/eLqsRZVe.js",
+      4439,
+      1779
+     ],
+     [
+      "/_app/immutable/entry/app.DfrtMWMV.js",
+      1186,
+      523
+     ],
+     [
+      "/_app/immutable/chunks/BGNZ_jiZ.js",
+      37555,
+      12579
+     ],
+     [
+      "/_app/immutable/chunks/CiFNw0ht.js",
+      38388,
+      13462
+     ],
+     [
+      "/_app/immutable/nodes/0.DqBU210_.js",
+      146,
+      118
+     ],
+     [
+      "/_app/immutable/nodes/3.OekJNus5.js",
+      416,
+      260
+     ],
+     [
+      "/_app/immutable/nodes/1.Bt-Jxf0v.js",
+      322,
+      201
+     ]
+    ],
+    "code": 85303,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 104,
+   "counterAfter": {
+    "requests": 11,
+    "js": 84771,
+    "jsWire": 30051,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 532,
+    "html": 1767,
+    "htmlWire": 1767,
+    "css": 0,
+    "other": 0,
+    "all": 86538,
+    "allWire": 31818,
+    "files": [
+     [
+      "/_app/immutable/entry/start.Dx78-t2C.js",
+      522,
+      304
+     ],
+     [
+      "/_app/immutable/chunks/DUTjbZNf.js",
+      1732,
+      765
+     ],
+     [
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      65,
+      60
+     ],
+     [
+      "/_app/immutable/chunks/eLqsRZVe.js",
+      4439,
+      1779
+     ],
+     [
+      "/_app/immutable/entry/app.DfrtMWMV.js",
+      1186,
+      523
+     ],
+     [
+      "/_app/immutable/chunks/BGNZ_jiZ.js",
+      37555,
+      12579
+     ],
+     [
+      "/_app/immutable/chunks/CiFNw0ht.js",
+      38388,
+      13462
+     ],
+     [
+      "/_app/immutable/nodes/0.DqBU210_.js",
+      146,
+      118
+     ],
+     [
+      "/_app/immutable/nodes/3.OekJNus5.js",
+      416,
+      260
+     ],
+     [
+      "/_app/immutable/nodes/1.Bt-Jxf0v.js",
+      322,
+      201
+     ]
+    ],
+    "code": 85303,
+    "sockets": []
+   },
+   "clickRequests": [],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": false,
+    "text": "Counter Count: 0 +1"
+   },
+   "afterBrowser": 57622528,
+   "load": {
+    "rounds": [
+     {
+      "rps": 33050.46,
+      "requests": 333858,
+      "bad": 0,
+      "errs": "",
+      "latency": "2.19ms",
+      "cpuSeconds": 10.76,
+      "cores": 1.06,
+      "cpuMsPer1000": 32.2,
+      "peak": 711442432,
+      "load": 4.08837890625
+     },
+     {
+      "rps": 32482.62,
+      "requests": 328393,
+      "bad": 0,
+      "errs": "",
+      "latency": "2.75ms",
+      "cpuSeconds": 10.96,
+      "cores": 1.08,
+      "cpuMsPer1000": 33.4,
+      "peak": 897630208,
+      "load": 4.29541015625
+     },
+     {
+      "rps": 32886.79,
+      "requests": 332230,
+      "bad": 0,
+      "errs": "",
+      "latency": "1.96ms",
+      "cpuSeconds": 10.55,
+      "cores": 1.04,
+      "cpuMsPer1000": 31.8,
+      "peak": 907870208,
+      "load": 4.32958984375
+     }
+    ],
+    "rps": 32886.79,
+    "cores": 1.06,
+    "cpuMsPer1000": 32.2,
+    "peak": 907870208,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "sycamore": {
+   "side": "sycamore",
+   "name": "Sycamore",
+   "version": "0.9.4",
+   "language": "Rust",
+   "counterKind": "client",
+   "when": "2026-12-08T20:26:07.158Z",
+   "startMs": 32,
+   "idle": 2932736,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 3,
+    "js": 26026,
+    "jsWire": 26026,
+    "wasm": 86817,
+    "wasmWire": 86817,
+    "inlineJs": 258,
+    "html": 803,
+    "htmlWire": 803,
+    "css": 0,
+    "other": 0,
+    "all": 113646,
+    "allWire": 113646,
+    "files": [
+     [
+      "/pages-8763e041a0a7d107_bg.wasm",
+      86817,
+      86817
+     ],
+     [
+      "/pages-cb54489a87d90b00.js",
+      26026,
+      26026
+     ]
+    ],
+    "code": 113101,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 3,
+    "js": 26026,
+    "jsWire": 26026,
+    "wasm": 86817,
+    "wasmWire": 86817,
+    "inlineJs": 258,
+    "html": 803,
+    "htmlWire": 803,
+    "css": 0,
+    "other": 0,
+    "all": 113646,
+    "allWire": 113646,
+    "files": [
+     [
+      "/pages-8763e041a0a7d107_bg.wasm",
+      86817,
+      86817
+     ],
+     [
+      "/pages-cb54489a87d90b00.js",
+      26026,
+      26026
+     ]
+    ],
+    "code": 113101,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 77,
+   "counterAfter": {
+    "requests": 3,
+    "js": 26026,
+    "jsWire": 26026,
+    "wasm": 86817,
+    "wasmWire": 86817,
+    "inlineJs": 258,
+    "html": 803,
+    "htmlWire": 803,
+    "css": 0,
+    "other": 0,
+    "all": 113646,
+    "allWire": 113646,
+    "files": [
+     [
+      "/pages-8763e041a0a7d107_bg.wasm",
+      86817,
+      86817
+     ],
+     [
+      "/pages-cb54489a87d90b00.js",
+      26026,
+      26026
+     ]
+    ],
+    "code": 113101,
+    "sockets": []
+   },
+   "clickRequests": [],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": false,
+    "counterShows": false,
+    "button": false,
+    "counterWorks": false,
+    "text": ""
+   },
+   "afterBrowser": 2506752,
+   "load": {
+    "rounds": [
+     {
+      "rps": 27118.29,
+      "requests": 273898,
+      "bad": 0,
+      "errs": "",
+      "latency": "2.74ms",
+      "cpuSeconds": 64.13,
+      "cores": 6.35,
+      "cpuMsPer1000": 234.1,
+      "peak": 12337152,
+      "load": 7.5888671875
+     },
+     {
+      "rps": 25263.03,
+      "requests": 252787,
+      "bad": 0,
+      "errs": "",
+      "latency": "2.62ms",
+      "cpuSeconds": 39.52,
+      "cores": 3.95,
+      "cpuMsPer1000": 156.3,
+      "peak": 13303808,
+      "load": 9.48388671875
+     },
+     {
+      "rps": 24895.13,
+      "requests": 251442,
+      "bad": 0,
+      "errs": "",
+      "latency": "2.72ms",
+      "cpuSeconds": 40.51,
+      "cores": 4.01,
+      "cpuMsPer1000": 161.1,
+      "peak": 14008320,
+      "load": 12.5830078125
+     }
+    ],
+    "rps": 25263.03,
+    "cores": 4.01,
+    "cpuMsPer1000": 161.1,
+    "peak": 14008320,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "tide": {
+   "side": "tide",
+   "name": "Tide",
+   "version": "0.16.0",
+   "language": "Rust",
+   "counterKind": "form",
+   "when": "2026-12-08T20:26:57.952Z",
+   "startMs": 35,
+   "idle": 7503872,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 158,
+    "htmlWire": 158,
+    "css": 0,
+    "other": 0,
+    "all": 158,
+    "allWire": 158,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 247,
+    "htmlWire": 247,
+    "css": 0,
+    "other": 0,
+    "all": 247,
+    "allWire": 247,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 179,
+   "counterAfter": {
+    "requests": 4,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 988,
+    "htmlWire": 988,
+    "css": 0,
+    "other": 0,
+    "all": 988,
+    "allWire": 988,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "clickRequests": [
+    "200 html /counter 247",
+    "200 html /counter 247",
+    "200 html /counter 247"
+   ],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": true,
+    "text": "Counter Count: 1 +1"
+   },
+   "afterBrowser": 6750208,
+   "load": {
+    "rounds": [
+     {
+      "rps": 107815.71,
+      "requests": 1085003,
+      "bad": 0,
+      "errs": "",
+      "latency": "4.36ms",
+      "cpuSeconds": 31.73,
+      "cores": 3.14,
+      "cpuMsPer1000": 29.2,
+      "peak": 9125888,
+      "load": 14.15673828125
+     },
+     {
+      "rps": 118167.02,
+      "requests": 1192380,
+      "bad": 0,
+      "errs": "",
+      "latency": "1.28ms",
+      "cpuSeconds": 36.37,
+      "cores": 3.6,
+      "cpuMsPer1000": 30.5,
+      "peak": 9207808,
+      "load": 14.85302734375
+     },
+     {
+      "rps": 123209.83,
+      "requests": 1244462,
+      "bad": 0,
+      "errs": "",
+      "latency": "517.23us",
+      "cpuSeconds": 42.41,
+      "cores": 4.2,
+      "cpuMsPer1000": 34.1,
+      "peak": 9322496,
+      "load": 14.7890625
+     }
+    ],
+    "rps": 118167.02,
+    "cores": 3.6,
+    "cpuMsPer1000": 30.5,
+    "peak": 9322496,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "warp": {
+   "side": "warp",
+   "name": "warp",
+   "version": "0.4.4",
+   "language": "Rust",
+   "counterKind": "form",
+   "when": "2026-12-08T20:27:43.063Z",
+   "startMs": 31,
+   "idle": 2834432,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 158,
+    "htmlWire": 158,
+    "css": 0,
+    "other": 0,
+    "all": 158,
+    "allWire": 158,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 1,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 247,
+    "htmlWire": 247,
+    "css": 0,
+    "other": 0,
+    "all": 247,
+    "allWire": 247,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 156,
+   "counterAfter": {
+    "requests": 4,
+    "js": 0,
+    "jsWire": 0,
+    "wasm": 0,
+    "wasmWire": 0,
+    "inlineJs": 0,
+    "html": 988,
+    "htmlWire": 988,
+    "css": 0,
+    "other": 0,
+    "all": 988,
+    "allWire": 988,
+    "files": [],
+    "code": 0,
+    "sockets": []
+   },
+   "clickRequests": [
+    "200 html /counter 247",
+    "200 html /counter 247",
+    "200 html /counter 247"
+   ],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": true,
+    "counterShows": true,
+    "button": true,
+    "counterWorks": true,
+    "text": "Counter Count: 1 +1"
+   },
+   "afterBrowser": 2981888,
+   "load": {
+    "rounds": [
+     {
+      "rps": 189785.65,
+      "requests": 1916777,
+      "bad": 0,
+      "errs": "",
+      "latency": "290.76us",
+      "cpuSeconds": 35.66,
+      "cores": 3.53,
+      "cpuMsPer1000": 18.6,
+      "peak": 5898240,
+      "load": 12.56884765625
+     },
+     {
+      "rps": 176507.35,
+      "requests": 1782957,
+      "bad": 0,
+      "errs": "",
+      "latency": "2.01ms",
+      "cpuSeconds": 32.73,
+      "cores": 3.24,
+      "cpuMsPer1000": 18.4,
+      "peak": 5898240,
+      "load": 13.3681640625
+     },
+     {
+      "rps": 159758.57,
+      "requests": 1609346,
+      "bad": 0,
+      "errs": "",
+      "latency": "5.38ms",
+      "cpuSeconds": 19.31,
+      "cores": 1.91,
+      "cpuMsPer1000": 12,
+      "peak": 5586944,
+      "load": 15.36083984375
+     }
+    ],
+    "rps": 176507.35,
+    "cores": 3.24,
+    "cpuMsPer1000": 18.4,
+    "peak": 5898240,
+    "bad": 0,
+    "processes": 1
+   }
+  },
+  "yew": {
+   "side": "yew",
+   "name": "Yew",
+   "version": "0.23.0",
+   "language": "Rust",
+   "counterKind": "client",
+   "when": "2026-12-08T20:28:28.000Z",
+   "startMs": 31,
+   "idle": 2965504,
+   "idleProcesses": 1,
+   "helloShows": true,
+   "hello": {
+    "requests": 3,
+    "js": 41405,
+    "jsWire": 41405,
+    "wasm": 361325,
+    "wasmWire": 361325,
+    "inlineJs": 258,
+    "html": 803,
+    "htmlWire": 803,
+    "css": 0,
+    "other": 0,
+    "all": 403533,
+    "allWire": 403533,
+    "files": [
+     [
+      "/pages-aeab90d934a0b10a_bg.wasm",
+      361325,
+      361325
+     ],
+     [
+      "/pages-651c004bd5ac20cf.js",
+      41405,
+      41405
+     ]
+    ],
+    "code": 402988,
+    "sockets": []
+   },
+   "helloTitle": "Hello",
+   "counterShows": true,
+   "counter": {
+    "requests": 3,
+    "js": 41405,
+    "jsWire": 41405,
+    "wasm": 361325,
+    "wasmWire": 361325,
+    "inlineJs": 258,
+    "html": 803,
+    "htmlWire": 803,
+    "css": 0,
+    "other": 0,
+    "all": 403533,
+    "allWire": 403533,
+    "files": [
+     [
+      "/pages-aeab90d934a0b10a_bg.wasm",
+      361325,
+      361325
+     ],
+     [
+      "/pages-651c004bd5ac20cf.js",
+      41405,
+      41405
+     ]
+    ],
+    "code": 402988,
+    "sockets": []
+   },
+   "counterWorks": true,
+   "threeClicksMs": 83,
+   "counterAfter": {
+    "requests": 3,
+    "js": 41405,
+    "jsWire": 41405,
+    "wasm": 361325,
+    "wasmWire": 361325,
+    "inlineJs": 258,
+    "html": 803,
+    "htmlWire": 803,
+    "css": 0,
+    "other": 0,
+    "all": 403533,
+    "allWire": 403533,
+    "files": [
+     [
+      "/pages-aeab90d934a0b10a_bg.wasm",
+      361325,
+      361325
+     ],
+     [
+      "/pages-651c004bd5ac20cf.js",
+      41405,
+      41405
+     ]
+    ],
+    "code": 402988,
+    "sockets": []
+   },
+   "clickRequests": [],
+   "clickFrames": 0,
+   "nojs": {
+    "hello": false,
+    "counterShows": false,
+    "button": false,
+    "counterWorks": false,
+    "text": ""
+   },
+   "afterBrowser": 3719168,
+   "load": {
+    "rounds": [
+     {
+      "rps": 26064.3,
+      "requests": 263251,
+      "bad": 0,
+      "errs": "",
+      "latency": "2.50ms",
+      "cpuSeconds": 61.68,
+      "cores": 6.1,
+      "cpuMsPer1000": 234.3,
+      "peak": 14188544,
+      "load": 12.40283203125
+     },
+     {
+      "rps": 26357.8,
+      "requests": 266235,
+      "bad": 0,
+      "errs": "",
+      "latency": "2.51ms",
+      "cpuSeconds": 66.45,
+      "cores": 6.58,
+      "cpuMsPer1000": 249.6,
+      "peak": 14401536,
+      "load": 14.912109375
+     },
+     {
+      "rps": 25186.31,
+      "requests": 254461,
+      "bad": 0,
+      "errs": "",
+      "latency": "2.65ms",
+      "cpuSeconds": 59.22,
+      "cores": 5.86,
+      "cpuMsPer1000": 232.7,
+      "peak": 14188544,
+      "load": 17.1513671875
+     }
+    ],
+    "rps": 26064.3,
+    "cores": 6.1,
+    "cpuMsPer1000": 234.3,
+    "peak": 14401536,
+    "bad": 0,
+    "processes": 1
+   }
+  }
+ }
+}

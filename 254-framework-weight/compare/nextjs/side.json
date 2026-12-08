@@ -1,0 +1,12 @@
+{
+  "name": "Next.js",
+  "version": "16.5.1",
+  "language": "TypeScript",
+  "starter": "npx create-next-app@16.5.1 nextjs --ts --app --no-tailwind --eslint --no-src-dir --import-alias \"@/*\" --use-npm --disable-git --no-agent-feedback --yes",
+  "counter": "client",
+  "build": ["npm ci", "npm run build"],
+  "start": "node node_modules/next/dist/bin/next start -H 127.0.0.1 -p $PORT",
+  "env": { "NODE_ENV": "production" },
+  "files": ["app/layout.tsx", "app/page.tsx", "app/counter/page.tsx", "app/counter/counter.tsx"],
+  "notes": "create-next-app 16.5.1 with its defaults (TypeScript, App Router, ESLint, Turbopack), except Tailwind, which the contract removes (--no-tailwind). React 19.3.1. The starter's next.config.ts is kept as generated: cacheComponents and partialPrefetching are both on by default in this starter. Removed: the welcome page, globals.css, page.module.css, the Geist fonts (next/font), favicon.ico and the public/ SVGs. Both pages are prerendered as static content at build time and served by `next start`; the text of both is in the HTML. The counter is a Client Component (\"use client\", useState), as the docs write it."
+}

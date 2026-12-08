@@ -1,0 +1,11 @@
+import { useSignal } from "@preact/signals";
+
+export default function Counter() {
+  const count = useSignal(0);
+  return (
+    <div>
+      <p>Count: {count}</p>
+      <button type="button" onClick={() => count.value += 1}>+1</button>
+    </div>
+  );
+}
